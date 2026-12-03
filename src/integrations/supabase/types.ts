@@ -10,7 +10,7 @@ export type Database = {
   // Allows to automatically instantiate createClient with right options
   // instead of createClient<Database, { PostgrestVersion: 'XX' }>(URL, KEY)
   __InternalSupabase: {
-    PostgrestVersion: "14.15"
+    PostgrestVersion: "14.18"
   }
   public: {
     Tables: {
@@ -32,6 +32,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           author_id?: string | null
           content?: string
@@ -90,6 +91,7 @@ export type Database = {
           updated_at: string
           website: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -133,6 +135,7 @@ export type Database = {
           phone: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           auth_user_id?: string | null
           budget_max?: number | null
@@ -181,6 +184,7 @@ export type Database = {
           status: Database["public"]["Enums"]["enquiry_status"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           assigned_to?: string | null
           budget?: string | null
@@ -262,6 +266,7 @@ export type Database = {
           status: Database["public"]["Enums"]["listing_status"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           builder_id?: string | null
           city?: string
@@ -335,7 +340,6 @@ export type Database = {
           floor_number: number | null
           furnishing: string | null
           id: string
-          inventory_code: string | null
           is_featured: boolean
           is_luxury: boolean
           is_published: boolean
@@ -367,6 +371,7 @@ export type Database = {
           updated_at: string
           views_count: number
         }
+        ComputedFields: never
         Insert: {
           area_sqft?: number | null
           balconies?: number | null
@@ -385,7 +390,6 @@ export type Database = {
           floor_number?: number | null
           furnishing?: string | null
           id?: string
-          inventory_code?: string | null
           is_featured?: boolean
           is_luxury?: boolean
           is_published?: boolean
@@ -435,7 +439,6 @@ export type Database = {
           floor_number?: number | null
           furnishing?: string | null
           id?: string
-          inventory_code?: string | null
           is_featured?: boolean
           is_luxury?: boolean
           is_published?: boolean
@@ -494,6 +497,7 @@ export type Database = {
           property_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           category?: string
           created_at?: string
@@ -533,6 +537,7 @@ export type Database = {
           sort_order: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           alt_text?: string | null
           created_at?: string
@@ -571,8 +576,9 @@ export type Database = {
           is_public: boolean
           key: string
           updated_at: string
-          value: Json
+          value: NonNullable<Json>
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -580,7 +586,7 @@ export type Database = {
           is_public?: boolean
           key: string
           updated_at?: string
-          value?: Json
+          value?: NonNullable<Json>
         }
         Update: {
           created_at?: string
@@ -589,7 +595,7 @@ export type Database = {
           is_public?: boolean
           key?: string
           updated_at?: string
-          value?: Json
+          value?: NonNullable<Json>
         }
         Relationships: []
       }
@@ -607,6 +613,7 @@ export type Database = {
           sort_order: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           author_name: string
           author_role?: string | null
@@ -650,6 +657,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -675,6 +683,7 @@ export type Database = {
           phone: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           auth_user_id?: string | null
           avatar_url?: string | null
