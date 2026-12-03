@@ -190,6 +190,7 @@ const STATIC_PATHS: StaticPath[] = [
     lastmod: "2026-08-23",
   },
   { path: "/desperate-deals-gurgaon", priority: "0.8" },
+  { path: "/desperate-deal-in-gurgaon-microtek-greenburg", priority: "0.8" },
   {
     path: "/best-areas-gurgaon-property-investment",
     priority: "0.95",

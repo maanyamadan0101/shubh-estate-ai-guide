@@ -429,13 +429,13 @@ function PropertyPage() {
                     {projectIdentity.name} project guide
                   </a>
                 ) : null}
-                <Link
-                  to={corridorHref}
+                <a
+                  href={corridorHref}
                   className="font-semibold text-gold underline-offset-4 hover:underline"
                 >
                   <MapPin className="mr-1 inline size-3.5" aria-hidden="true" />
                   {locationName}
-                </Link>
+                </a>
                 {statusHref && statusLabel ? (
                   <a
                     href={statusHref}

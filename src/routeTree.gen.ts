@@ -14,11 +14,13 @@ import { Route as R3BhkBuilderFloorForSaleVatikaInxtFloorsSector82aGurgaonRouteI
 import { Route as R3BhkForSaleEmaarEmeraldEstateSector65Gurgaon1395SqftRouteImport } from './routes/3-bhk-for-sale-emaar-emerald-estate-sector-65-gurgaon-1395-sqft'
 import { Route as AuthenticatedRouteRouteImport } from './routes/_authenticated/route'
 import { Route as AboutRouteImport } from './routes/about'
+import { Route as AffordableFlatsForSaleInGurgaonRouteImport } from './routes/affordable-flats-for-sale-in-gurgaon'
 import { Route as ApartmentsForSaleDlfPhase1GurgaonRouteImport } from './routes/apartments-for-sale-dlf-phase-1-gurgaon'
 import { Route as AuthRouteImport } from './routes/auth'
 import { Route as BestAreasGurgaonPropertyInvestmentRouteImport } from './routes/best-areas-gurgaon-property-investment'
 import { Route as CapitalResidences3603BhkForSaleSector70aGurgaonRouteImport } from './routes/capital-residences-360-3-bhk-for-sale-sector-70a-gurgaon'
 import { Route as ContactRouteImport } from './routes/contact'
+import { Route as DesperateDealInGurgaonMicrotekGreenburgRouteImport } from './routes/desperate-deal-in-gurgaon-microtek-greenburg'
 import { Route as DesperateDealsGurgaonRouteImport } from './routes/desperate-deals-gurgaon'
 import { Route as DlfSkycourtSector86GurgaonApartmentsRouteImport } from './routes/dlf-skycourt-sector-86-gurgaon-apartments'
 import { Route as DwarkaExpresswayFlatsForSaleGurgaonRouteImport } from './routes/dwarka-expressway-flats-for-sale-gurgaon'
@@ -33,12 +35,15 @@ import { Route as GurgaonPropertyGuideRouteImport } from './routes/gurgaon-prope
 import { Route as GurugramGrowthStoryRouteImport } from './routes/gurugram-growth-story'
 import { Route as HaryanaStampDutyRegistrationCalculatorRouteImport } from './routes/haryana-stamp-duty-registration-calculator'
 import { Route as HigherFloorApartmentsGolfCourseExtensionRoadRouteImport } from './routes/higher-floor-apartments-golf-course-extension-road'
+import { Route as HomeLoanGuideRouteImport } from './routes/home-loan-guide'
 import { Route as HomeLoansRouteImport } from './routes/home-loans'
+import { Route as HomeloanRouteImport } from './routes/homeloan'
 import { Route as IreoSkyon3BhkForSaleSector60GurgaonRouteImport } from './routes/ireo-skyon-3-bhk-for-sale-sector-60-gurgaon'
 import { Route as JmsTheMajesticManesarGurgaonResidencesRouteImport } from './routes/jms-the-majestic-manesar-gurgaon-residences'
 import { Route as LuxuryRouteImport } from './routes/luxury'
 import { Route as MandateToSellPropertyInGurgaonRouteImport } from './routes/mandate-to-sell-property-in-gurgaon'
 import { Route as NriRouteImport } from './routes/nri'
+import { Route as NriPropertyBuyingGurgaonRouteImport } from './routes/nri-property-buying-gurgaon'
 import { Route as NriSellPropertyGurgaonRouteImport } from './routes/nri-sell-property-gurgaon'
 import { Route as OfficeSpaceForRentInGurgaonRouteImport } from './routes/office-space-for-rent-in-gurgaon'
 import { Route as OfficeSpaceForRentOne09Sector109GurgaonRouteImport } from './routes/office-space-for-rent-one09-sector-109-gurgaon'
@@ -62,6 +67,7 @@ import { Route as SellPropertyGurgaonRouteImport } from './routes/sell-property-
 import { Route as SellerSubmitRouteImport } from './routes/seller-submit'
 import { Route as SeniorCitizenHousingGurgaonRouteImport } from './routes/senior-citizen-housing-gurgaon'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as TermInsuranceVsHomeLoanInsuranceRouteImport } from './routes/term-insurance-vs-home-loan-insurance'
 import { Route as ToninoLamborghiniResidencesSector71GurgaonRouteImport } from './routes/tonino-lamborghini-residences-sector-71-gurgaon'
 import { Route as UnderConstructionProjectsGurgaonRouteImport } from './routes/under-construction-projects-gurgaon'
 import { Route as WhatsappRouteImport } from './routes/whatsapp'
@@ -72,6 +78,7 @@ import { Route as BlogBestSectorsToBuyPropertyInGurgaonRouteImport } from './rou
 import { Route as BlogBuyPropertyGurgaonSmallDownPaymentHomeLoanGuide2026RouteImport } from './routes/blog.buy-property-gurgaon-small-down-payment-home-loan-guide-2026'
 import { Route as BlogFsiFarMeaningCalculationGurgaonRouteImport } from './routes/blog.fsi-far-meaning-calculation-gurgaon'
 import { Route as BlogGurgaonPropertyDueDiligenceChecklist2026RouteImport } from './routes/blog.gurgaon-property-due-diligence-checklist-2026'
+import { Route as BlogHomeBuyingWealthCreationFinancialPlanningIndiaRouteImport } from './routes/blog.home-buying-wealth-creation-financial-planning-india'
 import { Route as BlogPsuHomeLoansSmartLoanBalanceTransferGurgaonRouteImport } from './routes/blog.psu-home-loans-smart-loan-balance-transfer-gurgaon'
 import { Route as LocationsSlugRouteImport } from './routes/locations.$slug'
 import { Route as LocationsGolfCourseExtensionRoadRouteImport } from './routes/locations.golf-course-extension-road'
@@ -136,6 +143,12 @@ const AboutRoute = AboutRouteImport.update({
   path: '/about',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AffordableFlatsForSaleInGurgaonRoute =
+  AffordableFlatsForSaleInGurgaonRouteImport.update({
+    id: '/affordable-flats-for-sale-in-gurgaon',
+    path: '/affordable-flats-for-sale-in-gurgaon',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ApartmentsForSaleDlfPhase1GurgaonRoute =
   ApartmentsForSaleDlfPhase1GurgaonRouteImport.update({
     id: '/apartments-for-sale-dlf-phase-1-gurgaon',
@@ -164,6 +177,12 @@ const ContactRoute = ContactRouteImport.update({
   path: '/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DesperateDealInGurgaonMicrotekGreenburgRoute =
+  DesperateDealInGurgaonMicrotekGreenburgRouteImport.update({
+    id: '/desperate-deal-in-gurgaon-microtek-greenburg',
+    path: '/desperate-deal-in-gurgaon-microtek-greenburg',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const DesperateDealsGurgaonRoute = DesperateDealsGurgaonRouteImport.update({
   id: '/desperate-deals-gurgaon',
   path: '/desperate-deals-gurgaon',
@@ -241,9 +260,19 @@ const HigherFloorApartmentsGolfCourseExtensionRoadRoute =
     path: '/higher-floor-apartments-golf-course-extension-road',
     getParentRoute: () => rootRouteImport,
   } as any)
+const HomeLoanGuideRoute = HomeLoanGuideRouteImport.update({
+  id: '/home-loan-guide',
+  path: '/home-loan-guide',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const HomeLoansRoute = HomeLoansRouteImport.update({
   id: '/home-loans',
   path: '/home-loans',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HomeloanRoute = HomeloanRouteImport.update({
+  id: '/homeloan',
+  path: '/homeloan',
   getParentRoute: () => rootRouteImport,
 } as any)
 const IreoSkyon3BhkForSaleSector60GurgaonRoute =
@@ -274,6 +303,12 @@ const NriRoute = NriRouteImport.update({
   path: '/nri',
   getParentRoute: () => rootRouteImport,
 } as any)
+const NriPropertyBuyingGurgaonRoute =
+  NriPropertyBuyingGurgaonRouteImport.update({
+    id: '/nri-property-buying-gurgaon',
+    path: '/nri-property-buying-gurgaon',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const NriSellPropertyGurgaonRoute = NriSellPropertyGurgaonRouteImport.update({
   id: '/nri-sell-property-gurgaon',
   path: '/nri-sell-property-gurgaon',
@@ -398,6 +433,12 @@ const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   path: '/sitemap.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
+const TermInsuranceVsHomeLoanInsuranceRoute =
+  TermInsuranceVsHomeLoanInsuranceRouteImport.update({
+    id: '/term-insurance-vs-home-loan-insurance',
+    path: '/term-insurance-vs-home-loan-insurance',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ToninoLamborghiniResidencesSector71GurgaonRoute =
   ToninoLamborghiniResidencesSector71GurgaonRouteImport.update({
     id: '/tonino-lamborghini-residences-sector-71-gurgaon',
@@ -452,6 +493,12 @@ const BlogGurgaonPropertyDueDiligenceChecklist2026Route =
   BlogGurgaonPropertyDueDiligenceChecklist2026RouteImport.update({
     id: '/blog/gurgaon-property-due-diligence-checklist-2026',
     path: '/blog/gurgaon-property-due-diligence-checklist-2026',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const BlogHomeBuyingWealthCreationFinancialPlanningIndiaRoute =
+  BlogHomeBuyingWealthCreationFinancialPlanningIndiaRouteImport.update({
+    id: '/blog/home-buying-wealth-creation-financial-planning-india',
+    path: '/blog/home-buying-wealth-creation-financial-planning-india',
     getParentRoute: () => rootRouteImport,
   } as any)
 const BlogPsuHomeLoansSmartLoanBalanceTransferGurgaonRoute =
@@ -670,11 +717,13 @@ export interface FileRoutesByFullPath {
   '/3-bhk-builder-floor-for-sale-vatika-inxt-floors-sector-82a-gurgaon': typeof R3BhkBuilderFloorForSaleVatikaInxtFloorsSector82aGurgaonRoute
   '/3-bhk-for-sale-emaar-emerald-estate-sector-65-gurgaon-1395-sqft': typeof R3BhkForSaleEmaarEmeraldEstateSector65Gurgaon1395SqftRoute
   '/about': typeof AboutRoute
+  '/affordable-flats-for-sale-in-gurgaon': typeof AffordableFlatsForSaleInGurgaonRoute
   '/apartments-for-sale-dlf-phase-1-gurgaon': typeof ApartmentsForSaleDlfPhase1GurgaonRoute
   '/auth': typeof AuthRoute
   '/best-areas-gurgaon-property-investment': typeof BestAreasGurgaonPropertyInvestmentRoute
   '/capital-residences-360-3-bhk-for-sale-sector-70a-gurgaon': typeof CapitalResidences3603BhkForSaleSector70aGurgaonRoute
   '/contact': typeof ContactRoute
+  '/desperate-deal-in-gurgaon-microtek-greenburg': typeof DesperateDealInGurgaonMicrotekGreenburgRoute
   '/desperate-deals-gurgaon': typeof DesperateDealsGurgaonRoute
   '/dlf-skycourt-sector-86-gurgaon-apartments': typeof DlfSkycourtSector86GurgaonApartmentsRoute
   '/dwarka-expressway-flats-for-sale-gurgaon': typeof DwarkaExpresswayFlatsForSaleGurgaonRoute
@@ -689,12 +738,15 @@ export interface FileRoutesByFullPath {
   '/gurugram-growth-story': typeof GurugramGrowthStoryRoute
   '/haryana-stamp-duty-registration-calculator': typeof HaryanaStampDutyRegistrationCalculatorRoute
   '/higher-floor-apartments-golf-course-extension-road': typeof HigherFloorApartmentsGolfCourseExtensionRoadRoute
+  '/home-loan-guide': typeof HomeLoanGuideRoute
   '/home-loans': typeof HomeLoansRoute
+  '/homeloan': typeof HomeloanRoute
   '/ireo-skyon-3-bhk-for-sale-sector-60-gurgaon': typeof IreoSkyon3BhkForSaleSector60GurgaonRoute
   '/jms-the-majestic-manesar-gurgaon-residences': typeof JmsTheMajesticManesarGurgaonResidencesRoute
   '/luxury': typeof LuxuryRoute
   '/mandate-to-sell-property-in-gurgaon': typeof MandateToSellPropertyInGurgaonRoute
   '/nri': typeof NriRoute
+  '/nri-property-buying-gurgaon': typeof NriPropertyBuyingGurgaonRoute
   '/nri-sell-property-gurgaon': typeof NriSellPropertyGurgaonRoute
   '/office-space-for-rent-in-gurgaon': typeof OfficeSpaceForRentInGurgaonRoute
   '/office-space-for-rent-one09-sector-109-gurgaon': typeof OfficeSpaceForRentOne09Sector109GurgaonRoute
@@ -718,6 +770,7 @@ export interface FileRoutesByFullPath {
   '/seller-submit': typeof SellerSubmitRoute
   '/senior-citizen-housing-gurgaon': typeof SeniorCitizenHousingGurgaonRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/term-insurance-vs-home-loan-insurance': typeof TermInsuranceVsHomeLoanInsuranceRoute
   '/tonino-lamborghini-residences-sector-71-gurgaon': typeof ToninoLamborghiniResidencesSector71GurgaonRoute
   '/under-construction-projects-gurgaon': typeof UnderConstructionProjectsGurgaonRoute
   '/whatsapp': typeof WhatsappRoute
@@ -727,6 +780,7 @@ export interface FileRoutesByFullPath {
   '/blog/buy-property-gurgaon-small-down-payment-home-loan-guide-2026': typeof BlogBuyPropertyGurgaonSmallDownPaymentHomeLoanGuide2026Route
   '/blog/fsi-far-meaning-calculation-gurgaon': typeof BlogFsiFarMeaningCalculationGurgaonRoute
   '/blog/gurgaon-property-due-diligence-checklist-2026': typeof BlogGurgaonPropertyDueDiligenceChecklist2026Route
+  '/blog/home-buying-wealth-creation-financial-planning-india': typeof BlogHomeBuyingWealthCreationFinancialPlanningIndiaRoute
   '/blog/psu-home-loans-smart-loan-balance-transfer-gurgaon': typeof BlogPsuHomeLoansSmartLoanBalanceTransferGurgaonRoute
   '/locations/$slug': typeof LocationsSlugRoute
   '/locations/golf-course-extension-road': typeof LocationsGolfCourseExtensionRoadRoute
@@ -771,11 +825,13 @@ export interface FileRoutesByTo {
   '/3-bhk-builder-floor-for-sale-vatika-inxt-floors-sector-82a-gurgaon': typeof R3BhkBuilderFloorForSaleVatikaInxtFloorsSector82aGurgaonRoute
   '/3-bhk-for-sale-emaar-emerald-estate-sector-65-gurgaon-1395-sqft': typeof R3BhkForSaleEmaarEmeraldEstateSector65Gurgaon1395SqftRoute
   '/about': typeof AboutRoute
+  '/affordable-flats-for-sale-in-gurgaon': typeof AffordableFlatsForSaleInGurgaonRoute
   '/apartments-for-sale-dlf-phase-1-gurgaon': typeof ApartmentsForSaleDlfPhase1GurgaonRoute
   '/auth': typeof AuthRoute
   '/best-areas-gurgaon-property-investment': typeof BestAreasGurgaonPropertyInvestmentRoute
   '/capital-residences-360-3-bhk-for-sale-sector-70a-gurgaon': typeof CapitalResidences3603BhkForSaleSector70aGurgaonRoute
   '/contact': typeof ContactRoute
+  '/desperate-deal-in-gurgaon-microtek-greenburg': typeof DesperateDealInGurgaonMicrotekGreenburgRoute
   '/desperate-deals-gurgaon': typeof DesperateDealsGurgaonRoute
   '/dlf-skycourt-sector-86-gurgaon-apartments': typeof DlfSkycourtSector86GurgaonApartmentsRoute
   '/dwarka-expressway-flats-for-sale-gurgaon': typeof DwarkaExpresswayFlatsForSaleGurgaonRoute
@@ -790,12 +846,15 @@ export interface FileRoutesByTo {
   '/gurugram-growth-story': typeof GurugramGrowthStoryRoute
   '/haryana-stamp-duty-registration-calculator': typeof HaryanaStampDutyRegistrationCalculatorRoute
   '/higher-floor-apartments-golf-course-extension-road': typeof HigherFloorApartmentsGolfCourseExtensionRoadRoute
+  '/home-loan-guide': typeof HomeLoanGuideRoute
   '/home-loans': typeof HomeLoansRoute
+  '/homeloan': typeof HomeloanRoute
   '/ireo-skyon-3-bhk-for-sale-sector-60-gurgaon': typeof IreoSkyon3BhkForSaleSector60GurgaonRoute
   '/jms-the-majestic-manesar-gurgaon-residences': typeof JmsTheMajesticManesarGurgaonResidencesRoute
   '/luxury': typeof LuxuryRoute
   '/mandate-to-sell-property-in-gurgaon': typeof MandateToSellPropertyInGurgaonRoute
   '/nri': typeof NriRoute
+  '/nri-property-buying-gurgaon': typeof NriPropertyBuyingGurgaonRoute
   '/nri-sell-property-gurgaon': typeof NriSellPropertyGurgaonRoute
   '/office-space-for-rent-in-gurgaon': typeof OfficeSpaceForRentInGurgaonRoute
   '/office-space-for-rent-one09-sector-109-gurgaon': typeof OfficeSpaceForRentOne09Sector109GurgaonRoute
@@ -818,6 +877,7 @@ export interface FileRoutesByTo {
   '/seller-submit': typeof SellerSubmitRoute
   '/senior-citizen-housing-gurgaon': typeof SeniorCitizenHousingGurgaonRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/term-insurance-vs-home-loan-insurance': typeof TermInsuranceVsHomeLoanInsuranceRoute
   '/tonino-lamborghini-residences-sector-71-gurgaon': typeof ToninoLamborghiniResidencesSector71GurgaonRoute
   '/under-construction-projects-gurgaon': typeof UnderConstructionProjectsGurgaonRoute
   '/whatsapp': typeof WhatsappRoute
@@ -827,6 +887,7 @@ export interface FileRoutesByTo {
   '/blog/buy-property-gurgaon-small-down-payment-home-loan-guide-2026': typeof BlogBuyPropertyGurgaonSmallDownPaymentHomeLoanGuide2026Route
   '/blog/fsi-far-meaning-calculation-gurgaon': typeof BlogFsiFarMeaningCalculationGurgaonRoute
   '/blog/gurgaon-property-due-diligence-checklist-2026': typeof BlogGurgaonPropertyDueDiligenceChecklist2026Route
+  '/blog/home-buying-wealth-creation-financial-planning-india': typeof BlogHomeBuyingWealthCreationFinancialPlanningIndiaRoute
   '/blog/psu-home-loans-smart-loan-balance-transfer-gurgaon': typeof BlogPsuHomeLoansSmartLoanBalanceTransferGurgaonRoute
   '/locations/$slug': typeof LocationsSlugRoute
   '/locations/golf-course-extension-road': typeof LocationsGolfCourseExtensionRoadRoute
@@ -873,11 +934,13 @@ export interface FileRoutesById {
   '/3-bhk-builder-floor-for-sale-vatika-inxt-floors-sector-82a-gurgaon': typeof R3BhkBuilderFloorForSaleVatikaInxtFloorsSector82aGurgaonRoute
   '/3-bhk-for-sale-emaar-emerald-estate-sector-65-gurgaon-1395-sqft': typeof R3BhkForSaleEmaarEmeraldEstateSector65Gurgaon1395SqftRoute
   '/about': typeof AboutRoute
+  '/affordable-flats-for-sale-in-gurgaon': typeof AffordableFlatsForSaleInGurgaonRoute
   '/apartments-for-sale-dlf-phase-1-gurgaon': typeof ApartmentsForSaleDlfPhase1GurgaonRoute
   '/auth': typeof AuthRoute
   '/best-areas-gurgaon-property-investment': typeof BestAreasGurgaonPropertyInvestmentRoute
   '/capital-residences-360-3-bhk-for-sale-sector-70a-gurgaon': typeof CapitalResidences3603BhkForSaleSector70aGurgaonRoute
   '/contact': typeof ContactRoute
+  '/desperate-deal-in-gurgaon-microtek-greenburg': typeof DesperateDealInGurgaonMicrotekGreenburgRoute
   '/desperate-deals-gurgaon': typeof DesperateDealsGurgaonRoute
   '/dlf-skycourt-sector-86-gurgaon-apartments': typeof DlfSkycourtSector86GurgaonApartmentsRoute
   '/dwarka-expressway-flats-for-sale-gurgaon': typeof DwarkaExpresswayFlatsForSaleGurgaonRoute
@@ -892,12 +955,15 @@ export interface FileRoutesById {
   '/gurugram-growth-story': typeof GurugramGrowthStoryRoute
   '/haryana-stamp-duty-registration-calculator': typeof HaryanaStampDutyRegistrationCalculatorRoute
   '/higher-floor-apartments-golf-course-extension-road': typeof HigherFloorApartmentsGolfCourseExtensionRoadRoute
+  '/home-loan-guide': typeof HomeLoanGuideRoute
   '/home-loans': typeof HomeLoansRoute
+  '/homeloan': typeof HomeloanRoute
   '/ireo-skyon-3-bhk-for-sale-sector-60-gurgaon': typeof IreoSkyon3BhkForSaleSector60GurgaonRoute
   '/jms-the-majestic-manesar-gurgaon-residences': typeof JmsTheMajesticManesarGurgaonResidencesRoute
   '/luxury': typeof LuxuryRoute
   '/mandate-to-sell-property-in-gurgaon': typeof MandateToSellPropertyInGurgaonRoute
   '/nri': typeof NriRoute
+  '/nri-property-buying-gurgaon': typeof NriPropertyBuyingGurgaonRoute
   '/nri-sell-property-gurgaon': typeof NriSellPropertyGurgaonRoute
   '/office-space-for-rent-in-gurgaon': typeof OfficeSpaceForRentInGurgaonRoute
   '/office-space-for-rent-one09-sector-109-gurgaon': typeof OfficeSpaceForRentOne09Sector109GurgaonRoute
@@ -921,6 +987,7 @@ export interface FileRoutesById {
   '/seller-submit': typeof SellerSubmitRoute
   '/senior-citizen-housing-gurgaon': typeof SeniorCitizenHousingGurgaonRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/term-insurance-vs-home-loan-insurance': typeof TermInsuranceVsHomeLoanInsuranceRoute
   '/tonino-lamborghini-residences-sector-71-gurgaon': typeof ToninoLamborghiniResidencesSector71GurgaonRoute
   '/under-construction-projects-gurgaon': typeof UnderConstructionProjectsGurgaonRoute
   '/whatsapp': typeof WhatsappRoute
@@ -930,6 +997,7 @@ export interface FileRoutesById {
   '/blog/buy-property-gurgaon-small-down-payment-home-loan-guide-2026': typeof BlogBuyPropertyGurgaonSmallDownPaymentHomeLoanGuide2026Route
   '/blog/fsi-far-meaning-calculation-gurgaon': typeof BlogFsiFarMeaningCalculationGurgaonRoute
   '/blog/gurgaon-property-due-diligence-checklist-2026': typeof BlogGurgaonPropertyDueDiligenceChecklist2026Route
+  '/blog/home-buying-wealth-creation-financial-planning-india': typeof BlogHomeBuyingWealthCreationFinancialPlanningIndiaRoute
   '/blog/psu-home-loans-smart-loan-balance-transfer-gurgaon': typeof BlogPsuHomeLoansSmartLoanBalanceTransferGurgaonRoute
   '/locations/$slug': typeof LocationsSlugRoute
   '/locations/golf-course-extension-road': typeof LocationsGolfCourseExtensionRoadRoute
@@ -976,11 +1044,13 @@ export interface FileRouteTypes {
     | '/3-bhk-builder-floor-for-sale-vatika-inxt-floors-sector-82a-gurgaon'
     | '/3-bhk-for-sale-emaar-emerald-estate-sector-65-gurgaon-1395-sqft'
     | '/about'
+    | '/affordable-flats-for-sale-in-gurgaon'
     | '/apartments-for-sale-dlf-phase-1-gurgaon'
     | '/auth'
     | '/best-areas-gurgaon-property-investment'
     | '/capital-residences-360-3-bhk-for-sale-sector-70a-gurgaon'
     | '/contact'
+    | '/desperate-deal-in-gurgaon-microtek-greenburg'
     | '/desperate-deals-gurgaon'
     | '/dlf-skycourt-sector-86-gurgaon-apartments'
     | '/dwarka-expressway-flats-for-sale-gurgaon'
@@ -995,12 +1065,15 @@ export interface FileRouteTypes {
     | '/gurugram-growth-story'
     | '/haryana-stamp-duty-registration-calculator'
     | '/higher-floor-apartments-golf-course-extension-road'
+    | '/home-loan-guide'
     | '/home-loans'
+    | '/homeloan'
     | '/ireo-skyon-3-bhk-for-sale-sector-60-gurgaon'
     | '/jms-the-majestic-manesar-gurgaon-residences'
     | '/luxury'
     | '/mandate-to-sell-property-in-gurgaon'
     | '/nri'
+    | '/nri-property-buying-gurgaon'
     | '/nri-sell-property-gurgaon'
     | '/office-space-for-rent-in-gurgaon'
     | '/office-space-for-rent-one09-sector-109-gurgaon'
@@ -1024,6 +1097,7 @@ export interface FileRouteTypes {
     | '/seller-submit'
     | '/senior-citizen-housing-gurgaon'
     | '/sitemap.xml'
+    | '/term-insurance-vs-home-loan-insurance'
     | '/tonino-lamborghini-residences-sector-71-gurgaon'
     | '/under-construction-projects-gurgaon'
     | '/whatsapp'
@@ -1033,6 +1107,7 @@ export interface FileRouteTypes {
     | '/blog/buy-property-gurgaon-small-down-payment-home-loan-guide-2026'
     | '/blog/fsi-far-meaning-calculation-gurgaon'
     | '/blog/gurgaon-property-due-diligence-checklist-2026'
+    | '/blog/home-buying-wealth-creation-financial-planning-india'
     | '/blog/psu-home-loans-smart-loan-balance-transfer-gurgaon'
     | '/locations/$slug'
     | '/locations/golf-course-extension-road'
@@ -1077,11 +1152,13 @@ export interface FileRouteTypes {
     | '/3-bhk-builder-floor-for-sale-vatika-inxt-floors-sector-82a-gurgaon'
     | '/3-bhk-for-sale-emaar-emerald-estate-sector-65-gurgaon-1395-sqft'
     | '/about'
+    | '/affordable-flats-for-sale-in-gurgaon'
     | '/apartments-for-sale-dlf-phase-1-gurgaon'
     | '/auth'
     | '/best-areas-gurgaon-property-investment'
     | '/capital-residences-360-3-bhk-for-sale-sector-70a-gurgaon'
     | '/contact'
+    | '/desperate-deal-in-gurgaon-microtek-greenburg'
     | '/desperate-deals-gurgaon'
     | '/dlf-skycourt-sector-86-gurgaon-apartments'
     | '/dwarka-expressway-flats-for-sale-gurgaon'
@@ -1096,12 +1173,15 @@ export interface FileRouteTypes {
     | '/gurugram-growth-story'
     | '/haryana-stamp-duty-registration-calculator'
     | '/higher-floor-apartments-golf-course-extension-road'
+    | '/home-loan-guide'
     | '/home-loans'
+    | '/homeloan'
     | '/ireo-skyon-3-bhk-for-sale-sector-60-gurgaon'
     | '/jms-the-majestic-manesar-gurgaon-residences'
     | '/luxury'
     | '/mandate-to-sell-property-in-gurgaon'
     | '/nri'
+    | '/nri-property-buying-gurgaon'
     | '/nri-sell-property-gurgaon'
     | '/office-space-for-rent-in-gurgaon'
     | '/office-space-for-rent-one09-sector-109-gurgaon'
@@ -1124,6 +1204,7 @@ export interface FileRouteTypes {
     | '/seller-submit'
     | '/senior-citizen-housing-gurgaon'
     | '/sitemap.xml'
+    | '/term-insurance-vs-home-loan-insurance'
     | '/tonino-lamborghini-residences-sector-71-gurgaon'
     | '/under-construction-projects-gurgaon'
     | '/whatsapp'
@@ -1133,6 +1214,7 @@ export interface FileRouteTypes {
     | '/blog/buy-property-gurgaon-small-down-payment-home-loan-guide-2026'
     | '/blog/fsi-far-meaning-calculation-gurgaon'
     | '/blog/gurgaon-property-due-diligence-checklist-2026'
+    | '/blog/home-buying-wealth-creation-financial-planning-india'
     | '/blog/psu-home-loans-smart-loan-balance-transfer-gurgaon'
     | '/locations/$slug'
     | '/locations/golf-course-extension-road'
@@ -1178,11 +1260,13 @@ export interface FileRouteTypes {
     | '/3-bhk-builder-floor-for-sale-vatika-inxt-floors-sector-82a-gurgaon'
     | '/3-bhk-for-sale-emaar-emerald-estate-sector-65-gurgaon-1395-sqft'
     | '/about'
+    | '/affordable-flats-for-sale-in-gurgaon'
     | '/apartments-for-sale-dlf-phase-1-gurgaon'
     | '/auth'
     | '/best-areas-gurgaon-property-investment'
     | '/capital-residences-360-3-bhk-for-sale-sector-70a-gurgaon'
     | '/contact'
+    | '/desperate-deal-in-gurgaon-microtek-greenburg'
     | '/desperate-deals-gurgaon'
     | '/dlf-skycourt-sector-86-gurgaon-apartments'
     | '/dwarka-expressway-flats-for-sale-gurgaon'
@@ -1197,12 +1281,15 @@ export interface FileRouteTypes {
     | '/gurugram-growth-story'
     | '/haryana-stamp-duty-registration-calculator'
     | '/higher-floor-apartments-golf-course-extension-road'
+    | '/home-loan-guide'
     | '/home-loans'
+    | '/homeloan'
     | '/ireo-skyon-3-bhk-for-sale-sector-60-gurgaon'
     | '/jms-the-majestic-manesar-gurgaon-residences'
     | '/luxury'
     | '/mandate-to-sell-property-in-gurgaon'
     | '/nri'
+    | '/nri-property-buying-gurgaon'
     | '/nri-sell-property-gurgaon'
     | '/office-space-for-rent-in-gurgaon'
     | '/office-space-for-rent-one09-sector-109-gurgaon'
@@ -1226,6 +1313,7 @@ export interface FileRouteTypes {
     | '/seller-submit'
     | '/senior-citizen-housing-gurgaon'
     | '/sitemap.xml'
+    | '/term-insurance-vs-home-loan-insurance'
     | '/tonino-lamborghini-residences-sector-71-gurgaon'
     | '/under-construction-projects-gurgaon'
     | '/whatsapp'
@@ -1235,6 +1323,7 @@ export interface FileRouteTypes {
     | '/blog/buy-property-gurgaon-small-down-payment-home-loan-guide-2026'
     | '/blog/fsi-far-meaning-calculation-gurgaon'
     | '/blog/gurgaon-property-due-diligence-checklist-2026'
+    | '/blog/home-buying-wealth-creation-financial-planning-india'
     | '/blog/psu-home-loans-smart-loan-balance-transfer-gurgaon'
     | '/locations/$slug'
     | '/locations/golf-course-extension-road'
@@ -1281,11 +1370,13 @@ export interface RootRouteChildren {
   R3BhkBuilderFloorForSaleVatikaInxtFloorsSector82aGurgaonRoute: typeof R3BhkBuilderFloorForSaleVatikaInxtFloorsSector82aGurgaonRoute
   R3BhkForSaleEmaarEmeraldEstateSector65Gurgaon1395SqftRoute: typeof R3BhkForSaleEmaarEmeraldEstateSector65Gurgaon1395SqftRoute
   AboutRoute: typeof AboutRoute
+  AffordableFlatsForSaleInGurgaonRoute: typeof AffordableFlatsForSaleInGurgaonRoute
   ApartmentsForSaleDlfPhase1GurgaonRoute: typeof ApartmentsForSaleDlfPhase1GurgaonRoute
   AuthRoute: typeof AuthRoute
   BestAreasGurgaonPropertyInvestmentRoute: typeof BestAreasGurgaonPropertyInvestmentRoute
   CapitalResidences3603BhkForSaleSector70aGurgaonRoute: typeof CapitalResidences3603BhkForSaleSector70aGurgaonRoute
   ContactRoute: typeof ContactRoute
+  DesperateDealInGurgaonMicrotekGreenburgRoute: typeof DesperateDealInGurgaonMicrotekGreenburgRoute
   DesperateDealsGurgaonRoute: typeof DesperateDealsGurgaonRoute
   DlfSkycourtSector86GurgaonApartmentsRoute: typeof DlfSkycourtSector86GurgaonApartmentsRoute
   DwarkaExpresswayFlatsForSaleGurgaonRoute: typeof DwarkaExpresswayFlatsForSaleGurgaonRoute
@@ -1300,12 +1391,15 @@ export interface RootRouteChildren {
   GurugramGrowthStoryRoute: typeof GurugramGrowthStoryRoute
   HaryanaStampDutyRegistrationCalculatorRoute: typeof HaryanaStampDutyRegistrationCalculatorRoute
   HigherFloorApartmentsGolfCourseExtensionRoadRoute: typeof HigherFloorApartmentsGolfCourseExtensionRoadRoute
+  HomeLoanGuideRoute: typeof HomeLoanGuideRoute
   HomeLoansRoute: typeof HomeLoansRoute
+  HomeloanRoute: typeof HomeloanRoute
   IreoSkyon3BhkForSaleSector60GurgaonRoute: typeof IreoSkyon3BhkForSaleSector60GurgaonRoute
   JmsTheMajesticManesarGurgaonResidencesRoute: typeof JmsTheMajesticManesarGurgaonResidencesRoute
   LuxuryRoute: typeof LuxuryRoute
   MandateToSellPropertyInGurgaonRoute: typeof MandateToSellPropertyInGurgaonRoute
   NriRoute: typeof NriRoute
+  NriPropertyBuyingGurgaonRoute: typeof NriPropertyBuyingGurgaonRoute
   NriSellPropertyGurgaonRoute: typeof NriSellPropertyGurgaonRoute
   OfficeSpaceForRentInGurgaonRoute: typeof OfficeSpaceForRentInGurgaonRoute
   OfficeSpaceForRentOne09Sector109GurgaonRoute: typeof OfficeSpaceForRentOne09Sector109GurgaonRoute
@@ -1329,6 +1423,7 @@ export interface RootRouteChildren {
   SellerSubmitRoute: typeof SellerSubmitRoute
   SeniorCitizenHousingGurgaonRoute: typeof SeniorCitizenHousingGurgaonRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
+  TermInsuranceVsHomeLoanInsuranceRoute: typeof TermInsuranceVsHomeLoanInsuranceRoute
   ToninoLamborghiniResidencesSector71GurgaonRoute: typeof ToninoLamborghiniResidencesSector71GurgaonRoute
   UnderConstructionProjectsGurgaonRoute: typeof UnderConstructionProjectsGurgaonRoute
   WhatsappRoute: typeof WhatsappRoute
@@ -1338,6 +1433,7 @@ export interface RootRouteChildren {
   BlogBuyPropertyGurgaonSmallDownPaymentHomeLoanGuide2026Route: typeof BlogBuyPropertyGurgaonSmallDownPaymentHomeLoanGuide2026Route
   BlogFsiFarMeaningCalculationGurgaonRoute: typeof BlogFsiFarMeaningCalculationGurgaonRoute
   BlogGurgaonPropertyDueDiligenceChecklist2026Route: typeof BlogGurgaonPropertyDueDiligenceChecklist2026Route
+  BlogHomeBuyingWealthCreationFinancialPlanningIndiaRoute: typeof BlogHomeBuyingWealthCreationFinancialPlanningIndiaRoute
   BlogPsuHomeLoansSmartLoanBalanceTransferGurgaonRoute: typeof BlogPsuHomeLoansSmartLoanBalanceTransferGurgaonRoute
   LocationsSlugRoute: typeof LocationsSlugRoute
   LocationsGolfCourseExtensionRoadRoute: typeof LocationsGolfCourseExtensionRoadRoute
@@ -1386,6 +1482,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AboutRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/affordable-flats-for-sale-in-gurgaon': {
+      id: '/affordable-flats-for-sale-in-gurgaon'
+      path: '/affordable-flats-for-sale-in-gurgaon'
+      fullPath: '/affordable-flats-for-sale-in-gurgaon'
+      preLoaderRoute: typeof AffordableFlatsForSaleInGurgaonRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/apartments-for-sale-dlf-phase-1-gurgaon': {
       id: '/apartments-for-sale-dlf-phase-1-gurgaon'
       path: '/apartments-for-sale-dlf-phase-1-gurgaon'
@@ -1419,6 +1522,13 @@ declare module '@tanstack/react-router' {
       path: '/contact'
       fullPath: '/contact'
       preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/desperate-deal-in-gurgaon-microtek-greenburg': {
+      id: '/desperate-deal-in-gurgaon-microtek-greenburg'
+      path: '/desperate-deal-in-gurgaon-microtek-greenburg'
+      fullPath: '/desperate-deal-in-gurgaon-microtek-greenburg'
+      preLoaderRoute: typeof DesperateDealInGurgaonMicrotekGreenburgRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/desperate-deals-gurgaon': {
@@ -1519,11 +1629,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof HigherFloorApartmentsGolfCourseExtensionRoadRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/home-loan-guide': {
+      id: '/home-loan-guide'
+      path: '/home-loan-guide'
+      fullPath: '/home-loan-guide'
+      preLoaderRoute: typeof HomeLoanGuideRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/home-loans': {
       id: '/home-loans'
       path: '/home-loans'
       fullPath: '/home-loans'
       preLoaderRoute: typeof HomeLoansRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/homeloan': {
+      id: '/homeloan'
+      path: '/homeloan'
+      fullPath: '/homeloan'
+      preLoaderRoute: typeof HomeloanRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ireo-skyon-3-bhk-for-sale-sector-60-gurgaon': {
@@ -1559,6 +1683,13 @@ declare module '@tanstack/react-router' {
       path: '/nri'
       fullPath: '/nri'
       preLoaderRoute: typeof NriRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/nri-property-buying-gurgaon': {
+      id: '/nri-property-buying-gurgaon'
+      path: '/nri-property-buying-gurgaon'
+      fullPath: '/nri-property-buying-gurgaon'
+      preLoaderRoute: typeof NriPropertyBuyingGurgaonRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/nri-sell-property-gurgaon': {
@@ -1722,6 +1853,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SitemapDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/term-insurance-vs-home-loan-insurance': {
+      id: '/term-insurance-vs-home-loan-insurance'
+      path: '/term-insurance-vs-home-loan-insurance'
+      fullPath: '/term-insurance-vs-home-loan-insurance'
+      preLoaderRoute: typeof TermInsuranceVsHomeLoanInsuranceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/tonino-lamborghini-residences-sector-71-gurgaon': {
       id: '/tonino-lamborghini-residences-sector-71-gurgaon'
       path: '/tonino-lamborghini-residences-sector-71-gurgaon'
@@ -1790,6 +1928,13 @@ declare module '@tanstack/react-router' {
       path: '/blog/gurgaon-property-due-diligence-checklist-2026'
       fullPath: '/blog/gurgaon-property-due-diligence-checklist-2026'
       preLoaderRoute: typeof BlogGurgaonPropertyDueDiligenceChecklist2026RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/home-buying-wealth-creation-financial-planning-india': {
+      id: '/blog/home-buying-wealth-creation-financial-planning-india'
+      path: '/blog/home-buying-wealth-creation-financial-planning-india'
+      fullPath: '/blog/home-buying-wealth-creation-financial-planning-india'
+      preLoaderRoute: typeof BlogHomeBuyingWealthCreationFinancialPlanningIndiaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog/psu-home-loans-smart-loan-balance-transfer-gurgaon': {
@@ -2154,6 +2299,7 @@ const rootRouteChildren: RootRouteChildren = {
   R3BhkForSaleEmaarEmeraldEstateSector65Gurgaon1395SqftRoute:
     R3BhkForSaleEmaarEmeraldEstateSector65Gurgaon1395SqftRoute,
   AboutRoute: AboutRoute,
+  AffordableFlatsForSaleInGurgaonRoute: AffordableFlatsForSaleInGurgaonRoute,
   ApartmentsForSaleDlfPhase1GurgaonRoute:
     ApartmentsForSaleDlfPhase1GurgaonRoute,
   AuthRoute: AuthRoute,
@@ -2162,6 +2308,8 @@ const rootRouteChildren: RootRouteChildren = {
   CapitalResidences3603BhkForSaleSector70aGurgaonRoute:
     CapitalResidences3603BhkForSaleSector70aGurgaonRoute,
   ContactRoute: ContactRoute,
+  DesperateDealInGurgaonMicrotekGreenburgRoute:
+    DesperateDealInGurgaonMicrotekGreenburgRoute,
   DesperateDealsGurgaonRoute: DesperateDealsGurgaonRoute,
   DlfSkycourtSector86GurgaonApartmentsRoute:
     DlfSkycourtSector86GurgaonApartmentsRoute,
@@ -2183,7 +2331,9 @@ const rootRouteChildren: RootRouteChildren = {
     HaryanaStampDutyRegistrationCalculatorRoute,
   HigherFloorApartmentsGolfCourseExtensionRoadRoute:
     HigherFloorApartmentsGolfCourseExtensionRoadRoute,
+  HomeLoanGuideRoute: HomeLoanGuideRoute,
   HomeLoansRoute: HomeLoansRoute,
+  HomeloanRoute: HomeloanRoute,
   IreoSkyon3BhkForSaleSector60GurgaonRoute:
     IreoSkyon3BhkForSaleSector60GurgaonRoute,
   JmsTheMajesticManesarGurgaonResidencesRoute:
@@ -2191,6 +2341,7 @@ const rootRouteChildren: RootRouteChildren = {
   LuxuryRoute: LuxuryRoute,
   MandateToSellPropertyInGurgaonRoute: MandateToSellPropertyInGurgaonRoute,
   NriRoute: NriRoute,
+  NriPropertyBuyingGurgaonRoute: NriPropertyBuyingGurgaonRoute,
   NriSellPropertyGurgaonRoute: NriSellPropertyGurgaonRoute,
   OfficeSpaceForRentInGurgaonRoute: OfficeSpaceForRentInGurgaonRoute,
   OfficeSpaceForRentOne09Sector109GurgaonRoute:
@@ -2216,6 +2367,7 @@ const rootRouteChildren: RootRouteChildren = {
   SellerSubmitRoute: SellerSubmitRoute,
   SeniorCitizenHousingGurgaonRoute: SeniorCitizenHousingGurgaonRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
+  TermInsuranceVsHomeLoanInsuranceRoute: TermInsuranceVsHomeLoanInsuranceRoute,
   ToninoLamborghiniResidencesSector71GurgaonRoute:
     ToninoLamborghiniResidencesSector71GurgaonRoute,
   UnderConstructionProjectsGurgaonRoute: UnderConstructionProjectsGurgaonRoute,
@@ -2230,6 +2382,8 @@ const rootRouteChildren: RootRouteChildren = {
     BlogFsiFarMeaningCalculationGurgaonRoute,
   BlogGurgaonPropertyDueDiligenceChecklist2026Route:
     BlogGurgaonPropertyDueDiligenceChecklist2026Route,
+  BlogHomeBuyingWealthCreationFinancialPlanningIndiaRoute:
+    BlogHomeBuyingWealthCreationFinancialPlanningIndiaRoute,
   BlogPsuHomeLoansSmartLoanBalanceTransferGurgaonRoute:
     BlogPsuHomeLoansSmartLoanBalanceTransferGurgaonRoute,
   LocationsSlugRoute: LocationsSlugRoute,

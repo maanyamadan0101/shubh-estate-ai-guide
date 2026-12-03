@@ -307,14 +307,14 @@ function BestSectorsArticle() {
               <p className="eyebrow">Internal links</p>
               <h2 className="mt-2 font-display text-3xl">Useful next pages</h2>
               <div className="mt-5 grid gap-3 sm:grid-cols-2">
-                {[
+                {([
                   ["/flats-for-sale-in-gurgaon", "Property for sale in Gurgaon"],
                   ["/sell-property-gurgaon", "Sell property in Gurgaon"],
                   ["/nri-sell-property-gurgaon", "NRI property services in Gurgaon"],
                   ["/rent-out-property-in-gurgaon", "Rent out property in Gurgaon"],
                   ["/dwarka-expressway-flats-for-sale-gurgaon", "Dwarka Expressway property"],
                   ["/ready-to-move-flats-in-gurgaon", "Ready-to-move flats in Gurgaon"],
-                ].map(([to, label]: [string, string]) => (
+                ] as const).map(([to, label]) => (
                   <Link
                     key={to}
                     to={to}

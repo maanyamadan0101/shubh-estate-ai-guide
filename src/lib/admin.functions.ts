@@ -277,7 +277,7 @@ export const savePropertyDraft = createServerFn({ method: "POST" })
       const { data: coded, error: codeError } = await context.supabase
         .from("properties")
         .select("id,slug")
-        .eq("inventory_code", fields.inventory_code)
+        .eq("inventory_code" as never, fields.inventory_code as never)
         .maybeSingle();
       if (codeError) throw new Error(codeError.message);
       if (coded) {
@@ -339,9 +339,9 @@ export const savePropertyDraft = createServerFn({ method: "POST" })
           const { data: legacyRows, error: legacyError } = await legacyQuery;
           if (legacyError) throw new Error(legacyError.message);
           if (legacyRows?.length === 1) {
-            propertyId = legacyRows[0].id;
+            propertyId = legacyRows[0]!.id;
             matchedExistingListing = true;
-            matchedExistingSlug = legacyRows[0].slug;
+            matchedExistingSlug = legacyRows[0]!.slug;
           }
         }
       }

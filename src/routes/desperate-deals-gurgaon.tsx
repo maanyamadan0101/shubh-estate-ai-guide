@@ -84,6 +84,7 @@ function DesperateDealsPage() {
         },
       ]}
       related={[
+        { href: "/desperate-deal-in-gurgaon-microtek-greenburg", label: "Microtek Greenburg 3 BHK + Servant, Sector 86 — ₹3.40 Cr negotiable" },
         { href: "/flats-for-sale-in-gurgaon", label: "Apartments for Sale in Gurgaon" },
         { href: "/locations/golf-course-extension-road", label: "Apartments on Golf Course Extension Road" },
         { href: "/higher-floor-apartments-golf-course-extension-road", label: "Higher-floor apartments" },
