@@ -14,7 +14,7 @@ const gallery = [
 const faqs = [
   ["Where is River Front Residences located?", "The supplied promotional material identifies Village Banda, Taluka Sawantwadi, District Sindhudurg, Maharashtra, near the Goa–Maharashtra border. Buyers should confirm the exact survey number, state, district and registration details against the title documents and statutory approvals."],
   ["What apartment configurations are advertised?", "The supplied creative advertises Studio, 1 BHK and 2 BHK managed luxury residences. Exact unit sizes, layouts, furnishing and management inclusions should be confirmed in the current inventory and agreement."],
-  ["What is the advertised starting price?", "The supplied advertisement mentions studio pricing from ₹81 lakh onwards. This is an indicative historical advertisement, not a live quotation. Request a dated written cost sheet before making a decision."],
+  ["How can I get current pricing?", "Pricing and availability can change. Request a current, dated, unit-wise cost sheet directly from the project team and review all charges before making a decision."],
   ["How far are the beaches?", "The project is promoted as being near the North Goa tourism corridor. We will share verified road distances and travel times for the exact project entrance after reconfirming them. No beach distance is assumed on this page."],
   ["Can I expect rental income or appreciation?", "Tourism and second-home demand may support a rental or resale proposition, but occupancy, rental income, expenses, liquidity and capital appreciation are uncertain. No return is guaranteed."],
   ["What should I verify before booking?", "Confirm land title, exact state and village, sanctioned plans, RERA applicability and registration where required, completion status, water and access arrangements, taxes, maintenance, management agreement and the complete payment schedule through independent professionals."]
@@ -76,7 +76,6 @@ function ApartmentsNearGoa() {
       <div className="container-page grid gap-5 py-7 sm:grid-cols-3">
         <div><p className="text-2xl font-display text-[#e6c77f]">Studio</p><p className="mt-1 text-sm text-white/70">Advertised configuration</p></div>
         <div><p className="text-2xl font-display text-[#e6c77f]">1 & 2 BHK</p><p className="mt-1 text-sm text-white/70">Additional advertised options</p></div>
-        <div><p className="text-2xl font-display text-[#e6c77f]">₹81 lakh*</p><p className="mt-1 text-sm text-white/70">Historical advertised studio starting price; reconfirm</p></div>
       </div>
     </section>
 
@@ -117,6 +116,6 @@ function ApartmentsNearGoa() {
         <div className="rounded-xl bg-white p-6 text-[#1c2931] shadow-xl md:p-8"><h3 className="text-2xl">Apartment enquiry</h3><p className="mb-6 mt-2 text-sm text-muted-foreground">No obligation. Request verified details before you decide.</p><EnquiryForm interest="Goa coastal apartment enquiry – River Front Residences" includeRequirements submitLabel="Request price & availability"/></div>
       </div>
     </section>
-    <section className="container-page py-8 text-xs leading-6 text-muted-foreground">Disclaimer: Project descriptions and the ₹81 lakh starting price are based on supplied promotional material and are subject to current written confirmation. The supplied advertisement identifies Village Banda, Taluka Sawantwadi, District Sindhudurg, Maharashtra. This page is not an offer to sell. Verify exact land particulars, title, planning permissions, RERA applicability, sanctioned plans, amenities, distances, taxes and all payment terms independently. Rental income and capital appreciation are not assured.</section>
+    <section className="container-page py-8 text-xs leading-6 text-muted-foreground">Disclaimer: Project descriptions are based on supplied promotional material and are subject to current written confirmation. The supplied advertisement identifies Village Banda, Taluka Sawantwadi, District Sindhudurg, Maharashtra. This page is not an offer to sell. Verify exact land particulars, title, planning permissions, RERA applicability, sanctioned plans, amenities, distances, taxes and all payment terms independently. Rental income and capital appreciation are not assured.</section>
   </div>;
 }
