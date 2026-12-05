@@ -67,7 +67,6 @@ function ApartmentsNearGoa() {
             <a href="#configurations" className="inline-flex items-center gap-2 rounded-md bg-[#d5b46a] px-6 py-3.5 font-semibold text-[#17202a] transition hover:bg-[#e8ce91]">Explore residences <ArrowRight size={17}/></a>
             <a href="#enquire" className="inline-flex items-center rounded-md border border-white/60 px-6 py-3.5 font-semibold text-white hover:bg-white/10">Request current details</a>
           </div>
-          <p className="mt-5 max-w-2xl text-xs leading-6 text-white/70">Location note: the supplied advertisement identifies Village Banda, Sawantwadi, Sindhudurg, Maharashtra. This is near Goa, not within Goa state. Exact project address and approvals must be independently confirmed.</p>
         </div>
       </div>
     </section>
