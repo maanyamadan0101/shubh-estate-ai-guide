@@ -94,6 +94,8 @@ export function SiteFooter() {
               <li><Link to="/projects-in-gurgaon" className="hover:text-gold">Residential Projects in Gurgaon</Link></li>
               <li><Link to="/under-construction-projects-gurgaon" className="hover:text-gold">New & Under-Construction Projects</Link></li>
               <li><Link to="/luxury" className="hover:text-gold">Luxury Property Gurgaon</Link></li>
+              <li><Link to="/apartments-for-sale-near-goa" className="hover:text-gold">Apartments Near Goa</Link></li>
+              <li><Link to="/luxury-villas-for-sale-in-goa" className="hover:text-gold">Luxury Villas in Goa</Link></li>
               <li><Link to="/property-buying-advisory-gurgaon" className="hover:text-gold">Property Buying Advisory</Link></li>
               <li><Link to="/home-loans" className="hover:text-gold">Home Loan & Mortgage Assistance</Link></li>
               <li><Link to="/emi-calculator" className="hover:text-gold">EMI Calculator</Link></li>
