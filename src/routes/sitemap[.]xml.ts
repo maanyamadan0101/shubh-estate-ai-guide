@@ -11,6 +11,8 @@ type StaticPath = {
 };
 
 const STATIC_PATHS: StaticPath[] = [
+  { path: "/apartments-for-sale-near-goa", priority: "0.9", lastmod: "2026-12-05" },
+  { path: "/luxury-villas-for-sale-in-goa", priority: "0.9", lastmod: "2026-12-05" },
   { path: "/school-building-for-rent-in-gurgaon", priority: "0.9", lastmod: "2026-10-08" },
   { path: "/office-space-for-rent-in-gurgaon", priority: "0.9", lastmod: "2026-10-07" },
   { path: "/office-space-for-rent-one09-sector-109-gurgaon", priority: "0.9", lastmod: "2026-10-07" },
