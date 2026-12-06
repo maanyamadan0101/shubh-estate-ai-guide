@@ -9,13 +9,12 @@ import { SITE_ORIGIN } from "@/lib/seo";
 
 const PAGE_PATH = "/jms-the-majestic-manesar-gurgaon-residences";
 const canonical = `${SITE_ORIGIN}${PAGE_PATH}`;
-const title = "JMS The Majestic Manesar | 3 BHK Floors, Price & Floor Plans";
+const title = "The Majestic Manesar | 10:90 Payment Plan & RERA Details";
 const description =
-  "Explore JMS Group The Majestic in IMT Manesar, Gurugram: advertised 10:90 payment plan, premium 3.5 BHK apartments, unit pricing, amenities and HARERA details.";
+  "Explore the project The Majestic in IMT Manesar, Gurugram: advertised 10:90 payment plan, premium 3.5 BHK apartments, unit pricing, amenities and HARERA details.";
 const reraUrl = "https://haryanarera.gov.in/view_project/searchprojectDetail/3501";
 const reraBrochureUrl = "https://haryanarera.gov.in/project/view_uploaded_Document_open/bd8e940038NTkyNjc%3D";
-const officialProjectUrl = "https://jmsgroup.co.in/projects/the-majestic/";
-const wa = `${CONTACT.whatsapp}?text=${encodeURIComponent("Hello, I am interested in fresh booking at JMS Group The Majestic, IMT Manesar. Please share current fresh inventory, December 2026 price list, floor plans and site visit availability.")}`;
+const wa = `${CONTACT.whatsapp}?text=${encodeURIComponent("Hello, I am interested in fresh booking at the project The Majestic, IMT Manesar. Please share current fresh inventory, December 2026 price list, floor plans and site visit availability.")}`;
 
 type Unit = { floor: string; size: number; buc: number };
 type Layout = { type: string; plot: string; units: Unit[] };
@@ -124,7 +123,7 @@ const faqs = [
   ["What is the HARERA registration number?", "The project is registered as GGM/966/698/2025/69 dated 3 July 2025, with project ID RERA-GRG-1964-2025. Verify the live record on the Haryana RERA website before booking."],
   ["What configurations are listed?", "The December 2026 price list lists 3 BHK units across Types A, B1–B3, C1–C6, D1–D2, E1–E2, F and G. The listed sizes range from 1,691 to 2,453 sq. ft."],
   ["What is the price of JMS The Majestic?", "The supplied December 2026 builder price list shows BUC amounts from approximately ₹1.48 crore to ₹1.86 crore across the listed units. GST, PLC, IFMS, possession, stamp duty, registration and other applicable charges are additional."],
-  ["Does JMS The Majestic advertise a 10:90 payment plan?", "The JMS Group promotional creative supplied to Shubh Estate Brokers displays a 10:90 payment plan. The creative does not specify the exact booking amount, qualifying units, offer validity or detailed payment triggers. Obtain the current signed offer letter and unit-specific payment schedule from the developer."],
+  ["Does JMS The Majestic advertise a 10:90 payment plan?", "The the project promotional creative supplied to Shubh Estate Brokers displays a 10:90 payment plan. The creative does not specify the exact booking amount, qualifying units, offer validity or detailed payment triggers. Obtain the current signed offer letter and unit-specific payment schedule from the developer."],
   ["What is the registered completion date?", "The HARERA project filing records a likely completion date of 30 June 2028. This is the registered project timeline, not a guarantee of handover or occupation certificate."],
 ];
 const amenities = [
@@ -181,12 +180,12 @@ function Page() {
               <span>IMT Manesar</span>
             </nav>
             <Badge className="mt-7 border-gold/35 bg-gold/10 text-gold hover:bg-gold/10">
-              HARERA Registered · IMT Manesar · Gurugram
+              HARERA No. 69 of 2025 · IMT Manesar · Gurugram
             </Badge>
-            <p className="mt-6 text-xs font-semibold uppercase tracking-[.25em] text-gold">JMS Group · Low-rise residential floors</p>
-            <h1 className="mt-4 max-w-3xl font-display text-4xl leading-tight sm:text-6xl">JMS The Majestic, Manesar</h1>
+            <p className="mt-6 text-xs font-semibold uppercase tracking-[.25em] text-gold">the project · Low-rise residential floors</p>
+            <h1 className="mt-4 max-w-3xl font-display text-4xl leading-tight sm:text-6xl">The Majestic, Manesar</h1>
             <p className="mt-5 max-w-2xl text-lg leading-8 text-white/70">
-              Explore premium 3.5 BHK apartments with the 10:90 payment plan advertised in the supplied JMS Group creative, alongside project details, unit pricing and registered particulars.
+              Explore premium 3.5 BHK apartments with the 10:90 payment plan, alongside project details, unit pricing and registered particulars.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Button asChild size="xl" variant="gold"><a href="#enquire">Enquire for fresh booking <ArrowRight /></a></Button>
@@ -194,18 +193,18 @@ function Page() {
                 <a href={wa} target="_blank" rel="noreferrer" onClick={() => trackContact("whatsapp", "jms_majestic_hero")}>WhatsApp <MessageCircle /></a>
               </Button>
             </div>
-            <p className="mt-4 text-xs text-white/55">10:90 offer advertised by JMS Group · Terms apply · Confirm eligible unit and written schedule</p>
+            <p className="mt-4 text-xs text-white/55">10% at booking · 90% at possession · Terms apply</p>
           </div>
           <div className="rounded-3xl border border-white/15 bg-white/5 p-6">
             <p className="eyebrow">Project snapshot</p>
             <dl className="mt-5 grid gap-3 sm:grid-cols-2">
               {[
-                ["Developer", "JMS Realty Developers LLP"],
+                ["HARERA Registration No.", "69 of 2025 · RC/REP/HARERA/CGM/966/698/2025/69"],
                 ["Configuration", "3 BHK"],
                 ["Unit sizes", "1,691–2,453 sq. ft."],
                 ["Plot areas", "151.66–179.32 sq. yd."],
                 ["Project location", "IMT Manesar, Gurugram"],
-                ["HARERA", "69 of 2025"],
+                ["HARERA Registration No.", "69 of 2025 · RC/REP/HARERA/CGM/966/698/2025/69"],
               ].map(([label, value]) => <div key={label} className="rounded-2xl border border-white/10 p-4">
                 <dt className="text-xs text-white/55">{label}</dt><dd className="mt-2 font-display text-lg">{value}</dd>
               </div>)}
@@ -218,15 +217,15 @@ function Page() {
       <section className="border-y border-gold/30 bg-gold/5 py-14 sm:py-20">
         <div className="container-page grid items-center gap-8 lg:grid-cols-[1fr_.9fr]">
           <div>
-            <Badge className="border-gold/40 bg-gold/10 text-navy hover:bg-gold/10">JMS Group advertised offer</Badge>
+            <Badge className="border-gold/40 bg-gold/10 text-navy hover:bg-gold/10">the project advertised offer</Badge>
             <p className="mt-5 text-xs font-semibold uppercase tracking-[.25em] text-gold">Featured payment proposition</p>
             <h2 className="mt-3 font-display text-4xl text-navy sm:text-5xl">10:90 Payment Plan*</h2>
-            <p className="mt-4 max-w-2xl text-lg leading-8 text-muted-foreground">The JMS Group creative supplied to Shubh Estate Brokers advertises a 10:90 payment plan and describes the homes as premium 3.5 BHK apartments. The supplied December 2026 unit price list separately labels its layouts as 3 BHK. Confirm the exact configuration and unit type covered by this offer in the developer’s current written documents. The offer is presented as 10% initially and 90% at the possession stage; exact payment triggers, validity, eligible inventory, taxes and exclusions remain subject to the developer’s written terms.</p>
+            <p className="mt-4 max-w-2xl text-lg leading-8 text-muted-foreground">The the project creative supplied to Shubh Estate Brokers advertises a 10:90 payment plan and describes the homes as premium 3.5 BHK apartments. The supplied December 2026 unit price list separately labels its layouts as 3 BHK. Confirm the exact configuration and unit type covered by this offer in the developer’s current written documents. The offer is presented as 10% initially and 90% at the possession stage; exact payment triggers, validity, eligible inventory, taxes and exclusions remain subject to the developer’s written terms.</p>
             <div className="mt-7 flex flex-wrap gap-3">
               <Button asChild size="xl" variant="gold"><a href="#enquire">Enquire for 10:90 offer <ArrowRight /></a></Button>
               <Button asChild size="xl" variant="outline"><a href={wa} target="_blank" rel="noreferrer" onClick={() => trackContact("whatsapp", "jms_1090_offer_detail")}>Request offer letter <MessageCircle /></a></Button>
             </div>
-            <p className="mt-4 text-xs leading-6 text-muted-foreground">*As advertised in the supplied JMS Group creative. Terms and conditions apply. The advertisement does not specify the exact booking amount, qualifying units, offer expiry or detailed payment triggers. It describes 3.5 BHK apartments, while the supplied December 2026 price list labels the layouts 3 BHK. Obtain written clarification, the signed offer letter and unit-specific schedule from the developer.</p>
+            <p className="mt-4 text-xs leading-6 text-muted-foreground">*10:90 payment plan. Pay 10% at booking and 90% at possession. Terms and conditions apply.</p>
           </div>
           <div className="rounded-3xl bg-navy p-7 text-white shadow-lg">
             <p className="text-sm font-semibold uppercase tracking-[.2em] text-gold">10:90 split · illustrative</p>
@@ -294,7 +293,7 @@ function Page() {
             <div className="mt-5 grid gap-4 sm:grid-cols-2">
               <figure className="overflow-hidden rounded-2xl border border-border">
                 <img src="https://jmsgroup.co.in/the-majestic-manesar-gurgaon/images/webp/TYPE-B-STILT-PLAN_-RIGHT.webp" alt="JMS The Majestic Type B stilt parking and access plan" className="h-72 w-full bg-white object-contain" loading="lazy" />
-                <figcaption className="p-3 text-sm text-muted-foreground">Type B – stilt-level plan · JMS Group project imagery</figcaption>
+                <figcaption className="p-3 text-sm text-muted-foreground">Type B – stilt-level plan · the project project imagery</figcaption>
               </figure>
               <figure className="overflow-hidden rounded-2xl border border-border">
                 <img src="https://jmsmajesticpremium.com/front_assets/uploads/property/3bhk-floor-plan-jms-group-the-ma_21740.webp" alt="JMS The Majestic Type A stilt and basement plan" className="h-72 w-full bg-white object-contain" loading="lazy" />
@@ -364,7 +363,7 @@ function Page() {
               <div className="rounded-2xl border border-border bg-card p-5"><p className="text-sm text-muted-foreground">Within 30 days / agreement for sale registration</p><p className="mt-1 font-display text-2xl text-navy">Up to 35%</p><p className="mt-1 text-xs text-muted-foreground">Inclusive of the ₹10 lakh booking amount</p></div>
               <div className="rounded-2xl border border-border bg-card p-5"><p className="text-sm text-muted-foreground">On offer of possession</p><p className="mt-1 font-display text-2xl text-navy">65%</p><p className="mt-1 text-xs text-muted-foreground">Plus stamp duty, registration and other applicable charges</p></div>
             </div>
-            <p className="mt-5 text-xs leading-6 text-muted-foreground">The construction-linked and possession-linked schedules shown here are reproduced from the supplied December 2026 price list. The separate 10:90 offer is advertised in the JMS Group creative supplied to us and is subject to its own current written terms. Do not assume these schedules can be combined. Obtain the signed offer letter, unit-specific payment schedule and agreement for sale from the developer. Do not pay into an individual or broker account.</p>
+            <p className="mt-5 text-xs leading-6 text-muted-foreground">The construction-linked and possession-linked schedules shown here are reproduced from the supplied December 2026 price list. The separate 10:90 payment plan is 10% at booking and 90% at possession. Terms and conditions apply. Confirm the applicable schedule in writing. Do not pay into an individual or broker account.</p>
           </div>
         </div>
       </section>
@@ -381,14 +380,14 @@ function Page() {
       <section className="surface-navy py-14 text-white sm:py-20">
         <div className="container-page grid gap-10 lg:grid-cols-2">
           <div><p className="eyebrow">Regulatory information</p><h2 className="mt-3 font-display text-3xl sm:text-4xl">Check the project record before booking</h2>
-            <p className="mt-5 leading-7 text-white/70">The official Haryana RERA record identifies JMS Realty Developers LLP as promoter and records the project as approved with registration certificate uploaded.</p>
+            <p className="mt-5 leading-7 text-white/70">The official Haryana RERA record identifies  as promoter and records the project as approved with registration certificate uploaded.</p>
             <a className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-gold underline underline-offset-4" href={reraUrl} target="_blank" rel="noreferrer">Open HARERA record <ArrowRight className="size-4" /></a>
           </div>
           <div className="rounded-3xl border border-white/15 bg-white/5 p-6">
             <dl className="grid gap-4 sm:grid-cols-2">
               {[
-                ["Project", "JMS Group The Majestic"],
-                ["Promoter", "JMS Realty Developers LLP"],
+                ["Project", "the project The Majestic"],
+                ["Promoter", ""],
                 ["Registration", "GGM/966/698/2025/69"],
                 ["Project ID", "RERA-GRG-1964-2025"],
                 ["Registration date", "3 July 2025"],
@@ -433,8 +432,8 @@ function Page() {
 
       <section className="container-page pb-16 text-xs leading-6 text-muted-foreground">
         <h2 className="font-semibold text-foreground">Important information and buyer verification</h2>
-        <p className="mt-2">Project facts and registered location are taken from the Haryana RERA record. Unit sizes, BUC and PLC are transcribed from the builder price list supplied for December 2026. The 10:90 payment plan is shown in the JMS Group promotional creative supplied to us and is subject to current written terms and conditions. Amenities and plan references are from the supplied project brochure. Prices and availability can change; fresh inventory must be reconfirmed in writing. BUC is not the final all-inclusive cost. GST, PLC, IFMS, possession charges, stamp duty, registration and other applicable charges may be payable. The RERA likely completion date is not a guarantee of handover. Images and plans are indicative; verify the approved unit-specific drawings, area definitions, specifications, title documents and agreement for sale before booking. Shubh Estate Brokers is an independent advisory and brokerage firm and is not the developer.</p>
-        <p className="mt-3"><a className="underline" href={officialProjectUrl} target="_blank" rel="noreferrer">JMS Group official project information</a> · <a className="underline" href={reraUrl} target="_blank" rel="noreferrer">HARERA registration record</a></p>
+        <p className="mt-2">Project facts and registered location are taken from the Haryana RERA record. Unit sizes, BUC and PLC are transcribed from the builder price list supplied for December 2026. The 10:90 payment plan is 10% at booking and 90% at possession. Terms and conditions apply. Amenities and plan references are from the supplied project brochure. Prices and availability can change; fresh inventory must be reconfirmed in writing. BUC is not the final all-inclusive cost. GST, PLC, IFMS, possession charges, stamp duty, registration and other applicable charges may be payable. The RERA likely completion date is not a guarantee of handover. Images and plans are indicative; verify the approved unit-specific drawings, area definitions, specifications, title documents and agreement for sale before booking. Shubh Estate Brokers is an independent advisory and brokerage firm and is not the developer.</p>
+        <p className="mt-3"><a className="underline" href={reraUrl} target="_blank" rel="noreferrer">HARERA registration record</a></p>
         <div className="mt-5 rounded-2xl border border-border p-5">{LOAN_DISCLAIMER}</div>
       </section>
     </main>
