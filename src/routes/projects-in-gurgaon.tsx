@@ -69,6 +69,10 @@ const FEATURED_RESEARCH_GUIDES = [
     href: "/jms-the-majestic-manesar-gurgaon-residences",
   },
   {
+    name: "Low Budget Luxury Floors Gurgaon – JMS The Majestic Manesar",
+    href: "/lowbudget-luxury-floors-gurgaon-jms",
+  },
+  {
     name: "Godrej Sora",
     href: "/projects/godrej-sora-sector-53-gurgaon-apartments",
   },
