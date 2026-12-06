@@ -117,8 +117,9 @@ function Page() {
           <div>
             <Badge className="border-gold/40 bg-gold/10 text-navy hover:bg-gold/10">Featured payment plan</Badge>
             <p className="mt-5 text-xs font-semibold uppercase tracking-[.25em] text-gold">The highlighted payment plan</p>
-            <h2 className="mt-3 font-display text-4xl text-navy sm:text-5xl">10:90 Payment Plan*</h2>
+            <h2 className="mt-3 font-display text-4xl text-navy sm:text-5xl">10:90 Payment Plan</h2>
             <p className="mt-4 max-w-2xl text-lg leading-8 text-muted-foreground">Pay 10% at booking and the remaining 90% at possession under the 10:90 payment plan. Terms and conditions apply.</p>
+            <p className="mt-3 text-sm font-semibold text-navy">HARERA Registration No. 69 of 2025 · RC/REP/HARERA/CGM/966/698/2025/69 · Dated 03/07/2025</p>
             <div className="mt-7 flex flex-wrap gap-3">
               <Button asChild size="xl" variant="gold"><a href="#enquire">Check 10:90 eligibility <ArrowRight /></a></Button>
               <Button asChild size="xl" variant="outline"><a href={whatsappUrl} target="_blank" rel="noreferrer" onClick={() => trackContact("whatsapp", "jms_1090_offer")}>Get written offer details <MessageCircle /></a></Button>
