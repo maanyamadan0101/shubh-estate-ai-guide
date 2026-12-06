@@ -11,7 +11,7 @@ const PATH = "/lowbudget-luxury-floors-gurgaon-jms";
 const canonical = `${SITE_ORIGIN}${PATH}`;
 const title = "JMS The Majestic 10:90 Payment Plan | Luxury Floors Gurgaon";
 const description =
-  "Explore the advertised 10:90 payment plan at JMS The Majestic, Manesar, Gurugram. View 3.5 BHK apartments, builder pricing, offer conditions and fresh-booking details.";
+  "Explore the 10:90 payment plan at The Majestic, Manesar, Gurugram. Pay 10% at booking and 90% at possession. View project details and fresh-booking information.";
 const projectPath = "/jms-the-majestic-manesar-gurgaon-residences";
 const reraUrl = "https://haryanarera.gov.in/view_project/searchprojectDetail/3501";
 const globalCityGazette = "https://egazette.servantsofknowledge.in/details/in.gazette.haryana.2026-11-30.Extra-Ordinary_4-84-2026-4CI/";
@@ -86,13 +86,13 @@ function Page() {
             <p className="mt-6 text-xs font-semibold uppercase tracking-[.25em] text-gold">Value-led low-rise living</p>
             <h1 className="mt-4 max-w-3xl font-display text-4xl leading-tight sm:text-6xl">Low-Budget Luxury Floors in Gurgaon, near Manesar</h1>
             <p className="mt-5 max-w-2xl text-lg leading-8 text-white/75">
-              Explore the advertised 10:90 payment plan at JMS The Majestic, Manesar — a low initial payment proposition for eligible 3.5 BHK apartments, subject to the developer’s offer terms. Review the project, pricing and written payment conditions before booking.
+              A clear 10:90 payment plan: pay 10% at booking and the remaining 90% at possession. Explore The Majestic, Manesar and enquire about the offer.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Button asChild size="xl" variant="gold"><a href="#enquire">Check fresh booking <ArrowRight /></a></Button>
               <Button asChild size="xl" variant="goldOutline"><a href={whatsappUrl} target="_blank" rel="noreferrer" onClick={() => trackContact("whatsapp", "lowbudget_jms_hero")}>WhatsApp <MessageCircle /></a></Button>
             </div>
-            <p className="mt-4 text-xs text-white/55">10:90 offer as displayed in the supplied JMS Group creative. Eligibility, validity, due dates and applicable charges must be confirmed in the developer’s current written offer. Live inventory subject to confirmation.</p>
+            <p className="mt-4 text-xs text-white/55">10% at booking · 90% at possession. Terms and conditions apply. Confirm current offer details and availability.</p>
           </div>
           <div className="rounded-3xl border border-white/15 bg-white/5 p-6">
             <p className="eyebrow">At a glance</p>
@@ -115,15 +115,15 @@ function Page() {
       <section className="border-y border-gold/30 bg-gold/5 py-14 sm:py-20">
         <div className="container-page grid items-center gap-8 lg:grid-cols-[1fr_.9fr]">
           <div>
-            <Badge className="border-gold/40 bg-gold/10 text-navy hover:bg-gold/10">Featured JMS Group offer</Badge>
-            <p className="mt-5 text-xs font-semibold uppercase tracking-[.25em] text-gold">A payment plan designed to ease the upfront outlay</p>
+            <Badge className="border-gold/40 bg-gold/10 text-navy hover:bg-gold/10">Featured payment plan</Badge>
+            <p className="mt-5 text-xs font-semibold uppercase tracking-[.25em] text-gold">The highlighted payment plan</p>
             <h2 className="mt-3 font-display text-4xl text-navy sm:text-5xl">10:90 Payment Plan*</h2>
-            <p className="mt-4 max-w-2xl text-lg leading-8 text-muted-foreground">Pay 10% initially and the balance 90% at the possession stage, as advertised in the JMS Group creative supplied to us. The exact booking amount, qualifying inventory, payment trigger, offer validity and conditions must be confirmed in the developer’s signed offer and agreement.</p>
+            <p className="mt-4 max-w-2xl text-lg leading-8 text-muted-foreground">Pay 10% at booking and the remaining 90% at possession under the 10:90 payment plan. Terms and conditions apply.</p>
             <div className="mt-7 flex flex-wrap gap-3">
               <Button asChild size="xl" variant="gold"><a href="#enquire">Check 10:90 eligibility <ArrowRight /></a></Button>
               <Button asChild size="xl" variant="outline"><a href={whatsappUrl} target="_blank" rel="noreferrer" onClick={() => trackContact("whatsapp", "jms_1090_offer")}>Get written offer details <MessageCircle /></a></Button>
             </div>
-            <p className="mt-4 text-xs leading-6 text-muted-foreground">*Promotional offer shown in the supplied JMS Group advertisement. Terms and conditions apply. Not a blanket assurance for every unit or buyer. Obtain the current unit-specific payment schedule directly from the developer before paying or signing.</p>
+            <p className="mt-4 text-xs leading-6 text-muted-foreground">*10:90 payment plan as provided for the project. Terms and conditions apply. Confirm the offer details and applicable unit with the sales office before booking.</p>
           </div>
           <div className="rounded-3xl bg-navy p-7 text-white shadow-lg">
             <p className="text-sm font-semibold uppercase tracking-[.2em] text-gold">Illustration only</p>
@@ -245,7 +245,7 @@ function Page() {
       <section id="enquire" className="container-page scroll-mt-24 py-14 sm:py-20">
         <div className="grid gap-10 lg:grid-cols-[1fr_.9fr]">
           <div><p className="eyebrow">Fresh booking enquiry</p><h2 className="mt-3 font-display text-4xl text-navy">Request current inventory and a site visit</h2>
-            <p className="mt-5 leading-7 text-muted-foreground">Share your preferred floor, budget and purchase timeline. Mention “10:90 offer” in your enquiry. Shubh Estate Brokers will help you request builder-confirmed fresh inventory, the official offer letter, latest complete cost sheet and project documents.</p>
+            <p className="mt-5 leading-7 text-muted-foreground">Share your preferred floor, budget and purchase timeline. Mention “10:90 payment plan” in your enquiry. Shubh Estate Brokers will help you request current inventory, the offer details, complete cost sheet and project documents.</p>
             <div className="mt-7 flex flex-wrap gap-3">
               <Button asChild variant="gold"><a href={whatsappUrl} target="_blank" rel="noreferrer" onClick={() => trackContact("whatsapp", "lowbudget_jms_enquiry")}>WhatsApp <MessageCircle /></a></Button>
               <Button asChild variant="navy"><a href={CONTACT.phoneHref} onClick={() => trackContact("phone", "lowbudget_jms_enquiry")}>Call {CONTACT.phone}</a></Button>
@@ -257,7 +257,7 @@ function Page() {
 
       <section className="container-page pb-16 text-xs leading-6 text-muted-foreground">
         <h2 className="font-semibold text-foreground">Important buyer disclosure</h2>
-        <p className="mt-2">This page is an independent property advisory page by Shubh Estate Brokers and is not the developer's official website. Project location and registration particulars should be verified against the Haryana RERA record and executed documents. Price figures are transcribed from a builder price list supplied for December 2026 and are subject to written reconfirmation; BUC is not the all-inclusive cost. The 10:90 payment plan is presented as shown in the JMS Group promotional creative supplied to us; terms and conditions apply. The image does not state the exact booking amount, qualifying inventory, offer validity, due-date trigger or exclusions. Obtain the current signed offer letter, unit-wise payment schedule and complete cost sheet from the developer. Fresh inventory, price validity, floor plans, specifications and payment milestones must be confirmed in writing by the developer. Global City is a separately notified planned mixed-use development. The Sector 56–Panchgaon metro is proposed and was at revised-DPR finalisation stage in the cited September 2026 update. The Pachgaon entertainment / Disneyland reference is a proposal reported in July 2025, not a confirmed operational project. None of these developments guarantees capital appreciation, rental yield, jobs, possession or travel-time outcomes. Images, layouts and amenities should be checked against approved project documents. Home loan availability is subject to lender policy and borrower eligibility.</p>
+        <p className="mt-2">This page is an independent property advisory page by Shubh Estate Brokers and is not the developer's official website. Project location and registration particulars should be verified against the Haryana RERA record and executed documents. Price figures are transcribed from a builder price list supplied for December 2026 and are subject to written reconfirmation; BUC is not the all-inclusive cost. The project payment plan is 10:90: 10% at booking and 90% at possession. Terms and conditions apply. Confirm the current offer, applicable unit and complete cost sheet before booking. Fresh inventory, price validity, floor plans, specifications and payment milestones must be confirmed in writing by the developer. Global City is a separately notified planned mixed-use development. The Sector 56–Panchgaon metro is proposed and was at revised-DPR finalisation stage in the cited September 2026 update. The Pachgaon entertainment / Disneyland reference is a proposal reported in July 2025, not a confirmed operational project. None of these developments guarantees capital appreciation, rental yield, jobs, possession or travel-time outcomes. Images, layouts and amenities should be checked against approved project documents. Home loan availability is subject to lender policy and borrower eligibility.</p>
         <p className="mt-3">Shubh Estate Brokers · Banking-Grade Real Estate Advisory & Brokerage · Gurugram, Haryana</p>
       </section>
     </main>
