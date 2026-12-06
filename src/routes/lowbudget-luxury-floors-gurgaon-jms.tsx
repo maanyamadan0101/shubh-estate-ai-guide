@@ -9,9 +9,9 @@ import { SITE_ORIGIN } from "@/lib/seo";
 
 const PATH = "/lowbudget-luxury-floors-gurgaon-jms";
 const canonical = `${SITE_ORIGIN}${PATH}`;
-const title = "Low Budget Luxury Floors in Gurgaon | JMS The Majestic Manesar";
+const title = "Luxury Floors in Gurgaon | JMS The Majestic, Manesar";
 const description =
-  "Explore value-led luxury 3 BHK floors at JMS The Majestic, IMT Manesar, Gurugram. Check builder BUC pricing, floor plans, fresh booking, Global City, industrial employment and proposed connectivity.";
+  "Explore luxury floors in Gurgaon at JMS The Majestic, Manesar. Compare 3 BHK low-rise floor plans, builder BUC pricing, fresh booking, Global City and Manesar connectivity updates.";
 const projectPath = "/jms-the-majestic-manesar-gurgaon-residences";
 const reraUrl = "https://haryanarera.gov.in/view_project/searchprojectDetail/3501";
 const globalCityGazette = "https://egazette.servantsofknowledge.in/details/in.gazette.haryana.2026-11-30.Extra-Ordinary_4-84-2026-4CI/";
@@ -84,7 +84,7 @@ function Page() {
             </nav>
             <Badge className="mt-7 border-gold/35 bg-gold/10 text-gold hover:bg-gold/10">JMS The Majestic · IMT Manesar · Gurugram</Badge>
             <p className="mt-6 text-xs font-semibold uppercase tracking-[.25em] text-gold">Value-led low-rise living</p>
-            <h1 className="mt-4 max-w-3xl font-display text-4xl leading-tight sm:text-6xl">Low Budget Luxury Floors in Gurgaon</h1>
+            <h1 className="mt-4 max-w-3xl font-display text-4xl leading-tight sm:text-6xl">Low-Budget Luxury Floors in Gurgaon, near Manesar</h1>
             <p className="mt-5 max-w-2xl text-lg leading-8 text-white/75">
               Explore 3 BHK low-rise floors at JMS The Majestic, Manesar — with floor-wise builder pricing, basement and terrace options, and a location story shaped by Gurugram's established industrial base and planned growth corridors.
             </p>
@@ -117,7 +117,7 @@ function Page() {
             <p className="eyebrow">The residential proposition</p>
             <h2 className="mt-3 font-display text-3xl text-navy sm:text-4xl">A low-rise 3 BHK option in the Manesar–Gurugram growth belt</h2>
             <p className="mt-5 leading-8 text-muted-foreground">
-              JMS The Majestic is a residential floor project in the Manesar area of Gurugram. Its supplied builder price list covers 3 BHK layouts across multiple typologies, with different floor positions, basement configurations and terrace options. For buyers comparing luxury floors in Gurgaon, the decision should be based on the exact floor, usable layout, plot, total cost and project documentation — not the headline BUC alone.
+              JMS The Majestic is a residential floor project in the Manesar area of Gurugram. Its supplied builder price list covers 3 BHK layouts across multiple typologies, with different floor positions, basement configurations and terrace options. For buyers comparing luxury floors in Gurgaon, the decision should be based on the exact floor, usable layout, plot, total cost and project documentation — not the headline BUC alone. Many buyers also search online for independent floors in Gurgaon or low-rise independent floors in Gurgaon; verify the legal nature of the unit, land share, access, common areas and rights in the registered project documents rather than assuming these terms are interchangeable.
             </p>
             <p className="mt-4 leading-8 text-muted-foreground">
               The project’s registered location is described in the Haryana RERA record as Sector M-9, M-10, M-13 and M-14 of Manesar, within the revenue estate of villages Bans Haria and Bans Khusla, Tehsil Harsaru, District Gurugram, Haryana. Verify the site address and unit details against the allotment and agreement documents.
