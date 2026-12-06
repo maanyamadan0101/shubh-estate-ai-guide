@@ -61,7 +61,7 @@ const faqs = [
   ["Is Shubh Estate Brokers the developer?", "No. Shubh Estate Brokers is an independent real-estate advisory and brokerage firm. JMS Group is identified as the project group in the supplied brochure."],
 ] as const;
 
-export const Route = createFileRoute(PAGE_PATH)({
+export const Route = createFileRoute("/jms-the-majestic-sector-95a-gurugram")({
   head: () => ({
     meta: [
       { title: `${title} | Shubh Estate Brokers` },
