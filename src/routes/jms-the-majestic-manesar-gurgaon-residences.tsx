@@ -119,10 +119,10 @@ const layouts: Layout[] = [
 const money = (amount: number) =>
   new Intl.NumberFormat("en-IN", { style: "currency", currency: "INR", maximumFractionDigits: 0 }).format(amount);
 const faqs = [
-  ["Where is JMS The Majestic located?", "The registered project location is Sector M-9, M-10, M-13 and M-14 of Manesar, within the revenue estate of villages Bans Haria and Bans Khusla, Tehsil Harsaru, District Gurugram, Haryana."],
+  ["Where is The Majestic located?", "The registered project location is Sector M-9, M-10, M-13 and M-14 of Manesar, within the revenue estate of villages Bans Haria and Bans Khusla, Tehsil Harsaru, District Gurugram, Haryana."],
   ["What is the HARERA registration number?", "The project is registered as GGM/966/698/2025/69 dated 3 July 2025, with project ID RERA-GRG-1964-2025. Verify the live record on the Haryana RERA website before booking."],
   ["What configurations are listed?", "The December 2026 price list lists 3 BHK units across Types A, B1–B3, C1–C6, D1–D2, E1–E2, F and G. The listed sizes range from 1,691 to 2,453 sq. ft."],
-  ["What is the price of JMS The Majestic?", "The supplied December 2026 builder price list shows BUC amounts from approximately ₹1.48 crore to ₹1.86 crore across the listed units. GST, PLC, IFMS, possession, stamp duty, registration and other applicable charges are additional."],
+  ["What is the price of The Majestic?", "The supplied December 2026 builder price list shows BUC amounts from approximately ₹1.48 crore to ₹1.86 crore across the listed units. GST, PLC, IFMS, possession, stamp duty, registration and other applicable charges are additional."],
   ["What is the 10:90 payment plan?", "Pay 10% at booking and the remaining 90% at possession. Terms and conditions apply."],
   ["What is the registered completion date?", "The HARERA project filing records a likely completion date of 30 June 2028. This is the registered project timeline, not a guarantee of handover or occupation certificate."],
 ];
@@ -156,7 +156,7 @@ export const Route = createFileRoute("/jms-the-majestic-manesar-gurgaon-residenc
           { "@type": "BreadcrumbList", itemListElement: [
             { "@type": "ListItem", position: 1, name: "Home", item: SITE_ORIGIN },
             { "@type": "ListItem", position: 2, name: "Projects", item: `${SITE_ORIGIN}/projects-in-gurgaon` },
-            { "@type": "ListItem", position: 3, name: "JMS The Majestic Manesar", item: canonical },
+            { "@type": "ListItem", position: 3, name: "The Majestic Manesar", item: canonical },
           ]},
           { "@type": "FAQPage", mainEntity: faqs.map(([name, answer]) => ({
             "@type": "Question", name, acceptedAnswer: { "@type": "Answer", text: answer }
@@ -291,12 +291,12 @@ function Page() {
             </div>
             <div className="mt-5 grid gap-4 sm:grid-cols-2">
               <figure className="overflow-hidden rounded-2xl border border-border">
-                <img src="https://jmsgroup.co.in/the-majestic-manesar-gurgaon/images/webp/TYPE-B-STILT-PLAN_-RIGHT.webp" alt="JMS The Majestic Type B stilt parking and access plan" className="h-72 w-full bg-white object-contain" loading="lazy" />
+                <img src="https://jmsgroup.co.in/the-majestic-manesar-gurgaon/images/webp/TYPE-B-STILT-PLAN_-RIGHT.webp" alt="The Majestic Type B stilt parking and access plan" className="h-72 w-full bg-white object-contain" loading="lazy" />
                 <figcaption className="p-3 text-sm text-muted-foreground">Type B – stilt-level plan · the project project imagery</figcaption>
               </figure>
               <figure className="overflow-hidden rounded-2xl border border-border">
-                <img src="https://jmsmajesticpremium.com/front_assets/uploads/property/3bhk-floor-plan-jms-group-the-ma_21740.webp" alt="JMS The Majestic Type A stilt and basement plan" className="h-72 w-full bg-white object-contain" loading="lazy" />
-                <figcaption className="p-3 text-sm text-muted-foreground">Type A – stilt and basement plan · JMS project imagery</figcaption>
+                <img src="https://jmsmajesticpremium.com/front_assets/uploads/property/3bhk-floor-plan-jms-group-the-ma_21740.webp" alt="The Majestic Type A stilt and basement plan" className="h-72 w-full bg-white object-contain" loading="lazy" />
+                <figcaption className="p-3 text-sm text-muted-foreground">Type A – stilt and basement plan · project imagery</figcaption>
               </figure>
             </div>
             <div className="mt-6 overflow-hidden rounded-2xl border border-border bg-background">
@@ -304,7 +304,7 @@ function Page() {
                 <div><p className="font-display text-lg text-navy">HARERA-filed brochure and plan sheets</p><p className="text-xs text-muted-foreground">Official filing document · Open in a new tab for full-screen viewing</p></div>
                 <a className="text-sm font-semibold text-navy underline underline-offset-4" href={reraBrochureUrl} target="_blank" rel="noreferrer">Open full PDF</a>
               </div>
-              <iframe title="JMS The Majestic HARERA-filed brochure and floor-plan sheets" src={reraBrochureUrl} className="h-[680px] w-full bg-white" loading="lazy" />
+              <iframe title="The Majestic HARERA-filed brochure and floor-plan sheets" src={reraBrochureUrl} className="h-[680px] w-full bg-white" loading="lazy" />
             </div>
             <p className="mt-4 text-xs text-muted-foreground">Plan images are indicative brochure drawings. Confirm the unit-specific approved plan, dimensions, area basis and rights in the agreement for sale.</p>
           </div>
@@ -400,7 +400,7 @@ function Page() {
 
       <section className="container-page py-14 sm:py-20">
         <div className="grid gap-8 lg:grid-cols-[.7fr_1.3fr]">
-          <div><p className="eyebrow">Buyer questions</p><h2 className="mt-3 font-display text-3xl text-navy">JMS The Majestic FAQs</h2></div>
+          <div><p className="eyebrow">Buyer questions</p><h2 className="mt-3 font-display text-3xl text-navy">The Majestic FAQs</h2></div>
           <div className="space-y-3">{faqs.map(([q, a]) => <details key={q} className="rounded-2xl border border-border bg-card p-5"><summary className="cursor-pointer font-display text-lg text-navy">{q}</summary><p className="mt-3 text-sm leading-7 text-muted-foreground">{a}</p></details>)}</div>
         </div>
       </section>
@@ -414,7 +414,7 @@ function Page() {
               <Button asChild variant="navy"><a href={CONTACT.phoneHref} onClick={() => trackContact("phone", "jms_majestic_enquiry")}>Call {CONTACT.phone} <Phone /></a></Button>
             </div>
           </div>
-          <div className="rounded-3xl border border-border bg-card p-7 shadow-sm"><EnquiryForm interest="JMS The Majestic Manesar - Fresh Booking" compact includeRequirements /></div>
+          <div className="rounded-3xl border border-border bg-card p-7 shadow-sm"><EnquiryForm interest="The Majestic Manesar - Fresh Booking" compact includeRequirements /></div>
         </div>
       </section>
 
