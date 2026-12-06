@@ -33,7 +33,7 @@ const faqs = [
   ["Which companies operate in the Manesar industrial area?", "Examples include Maruti Suzuki's Manesar manufacturing facility, Honda Motorcycle & Scooter India's Manesar plant and DENSO Haryana in IMT Manesar. These are examples of the existing employment ecosystem, not a promise of jobs or rental returns."],
 ];
 
-export const Route = createFileRoute(PATH)({
+export const Route = createFileRoute("/lowbudget-luxury-floors-gurgaon-jms")({
   head: () => ({
     meta: [
       { title },
