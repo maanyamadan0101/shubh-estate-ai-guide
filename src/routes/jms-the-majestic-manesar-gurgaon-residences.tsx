@@ -395,6 +395,17 @@ function Page() {
         </div>
       </section>
 
+      <section className="container-page py-10">
+        <div className="rounded-3xl border border-gold/30 bg-gold/5 p-7 sm:flex sm:items-center sm:justify-between sm:gap-8">
+          <div>
+            <p className="eyebrow">Explore the wider location story</p>
+            <h2 className="mt-2 font-display text-2xl text-navy">Low Budget Luxury Floors in Gurgaon – JMS Manesar</h2>
+            <p className="mt-2 max-w-2xl text-sm leading-7 text-muted-foreground">Read our separate guide to Manesar's established corporate and industrial ecosystem, notified Global City plans, proposed metro corridor and the proposed Pachgaon entertainment destination — with current-status caveats.</p>
+          </div>
+          <a className="mt-5 inline-flex shrink-0 items-center gap-2 text-sm font-semibold text-navy underline underline-offset-4 sm:mt-0" href="/lowbudget-luxury-floors-gurgaon-jms">Explore the location guide <ArrowRight className="size-4" /></a>
+        </div>
+      </section>
+
       <section className="container-page pb-16 text-xs leading-6 text-muted-foreground">
         <h2 className="font-semibold text-foreground">Important information and buyer verification</h2>
         <p className="mt-2">Project facts and registered location are taken from the Haryana RERA record. Unit sizes, BUC, PLC and payment plans are transcribed from the builder price list supplied for December 2026. Amenities and plan references are from the supplied project brochure. Prices and availability can change; fresh inventory must be reconfirmed in writing. BUC is not the final all-inclusive cost. GST, PLC, IFMS, possession charges, stamp duty, registration and other applicable charges may be payable. The RERA likely completion date is not a guarantee of handover. Images and plans are indicative; verify the approved unit-specific drawings, area definitions, specifications, title documents and agreement for sale before booking. Shubh Estate Brokers is an independent advisory and brokerage firm and is not the developer.</p>
