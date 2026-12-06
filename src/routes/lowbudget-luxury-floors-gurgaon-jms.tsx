@@ -83,8 +83,8 @@ function Page() {
               <span>Luxury Floors near Manesar</span>
             </nav>
             <Badge className="mt-7 border-gold/35 bg-gold/10 text-gold hover:bg-gold/10">The Majestic · IMT Manesar · Gurugram</Badge>
-            <p className="mt-6 text-xs font-semibold uppercase tracking-[.25em] text-gold">Value-led low-rise living</p>
-            <h1 className="mt-4 max-w-3xl font-display text-4xl leading-tight sm:text-6xl">Low-Budget Luxury Floors in Gurgaon, near Manesar</h1>
+            <p className="mt-6 text-xs font-semibold uppercase tracking-[.25em] text-gold">10:90 · Special Payment Plan</p>
+            <h1 className="mt-4 max-w-3xl font-display text-4xl leading-tight sm:text-6xl">10:90 Payment Plan on Luxury Floors in Gurgaon</h1>
             <p className="mt-5 max-w-2xl text-lg leading-8 text-white/75">
               A clear 10:90 payment plan: pay 10% at booking and the remaining 90% at possession. Explore The Majestic, Manesar and enquire about the offer.
             </p>
@@ -127,7 +127,7 @@ function Page() {
             <p className="mt-4 text-xs leading-6 text-muted-foreground">*10:90 payment plan as provided for the project. Terms and conditions apply. Confirm the offer details and applicable unit with the sales office before booking.</p>
           </div>
           <div className="rounded-3xl bg-navy p-7 text-white shadow-lg">
-            <p className="text-sm font-semibold uppercase tracking-[.2em] text-gold">Illustration only</p>
+            <p className="text-sm font-semibold uppercase tracking-[.2em] text-gold">Payment split</p>
             <div className="mt-5 grid grid-cols-2 gap-3">
               <div className="rounded-2xl border border-white/15 bg-white/5 p-5"><p className="text-xs text-white/65">Initial payment</p><p className="mt-2 font-display text-5xl">10%</p></div>
               <div className="rounded-2xl border border-white/15 bg-white/5 p-5"><p className="text-xs text-white/65">At possession</p><p className="mt-2 font-display text-5xl">90%</p></div>
