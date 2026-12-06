@@ -9,7 +9,7 @@ import { SITE_ORIGIN } from "@/lib/seo";
 
 const PATH = "/lowbudget-luxury-floors-gurgaon-jms";
 const canonical = `${SITE_ORIGIN}${PATH}`;
-const title = "JMS The Majestic 10:90 Payment Plan | Luxury Floors Gurgaon";
+const title = "The Majestic 10:90 Payment Plan | Luxury Floors Gurgaon";
 const description =
   "Explore the 10:90 payment plan at The Majestic, Manesar, Gurugram. Pay 10% at booking and 90% at possession. View project details and fresh-booking information.";
 const projectPath = "/jms-the-majestic-manesar-gurgaon-residences";
@@ -21,13 +21,13 @@ const metroRelease = "https://prms.prharyana.gov.in/press-release/5841";
 const marutiSource = "https://www.marutisuzuki.com/corporate/media/press-releases/2024/april/maruti-suzuki-expands-manufacturing-capability-at-manesar-plant-09042024";
 const hondaSource = "https://global.honda/en/about/group/manufacturing-facilities/index.html";
 const densoSource = "https://www.denso.com/in/en/about-us/company-information/dnha/";
-const whatsappUrl = `${CONTACT.whatsapp}?text=${encodeURIComponent("Hello, I am exploring low-budget luxury floors in Gurgaon and fresh booking at JMS The Majestic, Manesar. Please share current availability, full cost sheet, floor plans and site visit details.")}`;
+const whatsappUrl = `${CONTACT.whatsapp}?text=${encodeURIComponent("Hello, I am exploring low-budget luxury floors in Gurgaon and fresh booking at The Majestic, Manesar. Please share current availability, full cost sheet, floor plans and site visit details.")}`;
 
 const faqs = [
-  ["Where can I find low-budget luxury floors in Gurgaon near Manesar?", "JMS The Majestic is a 3 BHK low-rise floor project in the registered Manesar location, Gurugram. Buyers should compare its unit size, floor position, BUC, PLC and total acquisition cost before deciding whether it fits their budget."],
-  ["What is the price of JMS The Majestic Manesar?", "The supplied December 2026 builder price list shows unit-wise BUC figures of approximately ₹1.48 crore to ₹1.86 crore. These are not all-inclusive prices. GST, PLC, IFMS, possession charges, stamp duty, registration and other applicable charges may be additional."],
-  ["Is fresh booking available at JMS The Majestic?", "This page is intended for fresh-booking enquiries. Availability is not guaranteed by this website and must be confirmed in writing with the developer for the exact unit and floor."],
-  ["Is Global City coming up near Manesar?", "Haryana's 30 November 2026 notification formally includes a 406-hectare Global City mixed-use zone in the Gurugram-Manesar Urban Complex plan, covering Sectors 36, 36B, 37 and 37B. Its development is planned by HSIIDC. It is a separate development and not part of JMS The Majestic."],
+  ["Where can I find low-budget luxury floors in Gurgaon near Manesar?", "The Majestic is a 3 BHK low-rise floor project in the registered Manesar location, Gurugram. Buyers should compare its unit size, floor position, BUC, PLC and total acquisition cost before deciding whether it fits their budget."],
+  ["What is the price of The Majestic Manesar?", "The supplied December 2026 builder price list shows unit-wise BUC figures of approximately ₹1.48 crore to ₹1.86 crore. These are not all-inclusive prices. GST, PLC, IFMS, possession charges, stamp duty, registration and other applicable charges may be additional."],
+  ["Is fresh booking available at The Majestic?", "This page is intended for fresh-booking enquiries. Availability is not guaranteed by this website and must be confirmed in writing with the developer for the exact unit and floor."],
+  ["Is Global City coming up near Manesar?", "Haryana's 30 November 2026 notification formally includes a 406-hectare Global City mixed-use zone in the Gurugram-Manesar Urban Complex plan, covering Sectors 36, 36B, 37 and 37B. Its development is planned by HSIIDC. It is a separate development and not part of The Majestic."],
   ["Is Disneyland confirmed in Manesar?", "Haryana publicly announced a proposed 500-acre entertainment destination near Pachgaon Chowk in July 2025. It should be treated as a proposal, not an operational park, confirmed Disney-branded investment or guaranteed development."],
   ["Will the proposed metro connect Manesar?", "The Haryana Government's September 2026 update described a proposed 35.25-km Sector 56–Panchgaon corridor with 28 stations, including IMT Manesar and Global City. The revised DPR was being finalised; this is not an operational metro service."],
   ["Which companies operate in the Manesar industrial area?", "Examples include Maruti Suzuki's Manesar manufacturing facility, Honda Motorcycle & Scooter India's Manesar plant and DENSO Haryana in IMT Manesar. These are examples of the existing employment ecosystem, not a promise of jobs or rental returns."],
@@ -39,7 +39,7 @@ export const Route = createFileRoute("/lowbudget-luxury-floors-gurgaon-jms")({
       { title },
       { name: "description", content: description },
       { name: "robots", content: "index,follow,max-image-preview:large" },
-      { name: "keywords", content: "low budget luxury floors Gurgaon, affordable luxury floors Gurgaon, luxury floors near Manesar, 3 BHK floors IMT Manesar, JMS The Majestic Manesar, JMS floors price, property near Global City Gurugram, homes near Manesar industrial area" },
+      { name: "keywords", content: "low budget luxury floors Gurgaon, affordable luxury floors Gurgaon, luxury floors near Manesar, 3 BHK floors IMT Manesar, The Majestic Manesar, JMS floors price, property near Global City Gurugram, homes near Manesar industrial area" },
       { property: "og:title", content: title },
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },
@@ -53,7 +53,7 @@ export const Route = createFileRoute("/lowbudget-luxury-floors-gurgaon-jms")({
       children: JSON.stringify({
         "@context": "https://schema.org",
         "@graph": [
-          { "@type": "WebPage", name: title, url: canonical, description, about: { "@type": "Residence", name: "JMS The Majestic, Manesar" } },
+          { "@type": "WebPage", name: title, url: canonical, description, about: { "@type": "Residence", name: "The Majestic, Manesar" } },
           { "@type": "RealEstateAgent", name: CONTACT.name, url: SITE_ORIGIN, telephone: "+919911050561",
             address: { "@type": "PostalAddress", streetAddress: "15th Floor, Ocus Quantum Mall, Sector 51", addressLocality: "Gurugram", addressRegion: "Haryana", postalCode: "122003", addressCountry: "IN" } },
           { "@type": "BreadcrumbList", itemListElement: [
@@ -82,7 +82,7 @@ function Page() {
               <Link to="/projects-in-gurgaon">Projects in Gurgaon</Link><span className="px-2">/</span>
               <span>Luxury Floors near Manesar</span>
             </nav>
-            <Badge className="mt-7 border-gold/35 bg-gold/10 text-gold hover:bg-gold/10">JMS The Majestic · IMT Manesar · Gurugram</Badge>
+            <Badge className="mt-7 border-gold/35 bg-gold/10 text-gold hover:bg-gold/10">The Majestic · IMT Manesar · Gurugram</Badge>
             <p className="mt-6 text-xs font-semibold uppercase tracking-[.25em] text-gold">Value-led low-rise living</p>
             <h1 className="mt-4 max-w-3xl font-display text-4xl leading-tight sm:text-6xl">Low-Budget Luxury Floors in Gurgaon, near Manesar</h1>
             <p className="mt-5 max-w-2xl text-lg leading-8 text-white/75">
@@ -98,7 +98,7 @@ function Page() {
             <p className="eyebrow">At a glance</p>
             <dl className="mt-5 grid grid-cols-2 gap-3">
               {[
-                ["Project", "JMS The Majestic"],
+                ["Project", "The Majestic"],
                 ["Location", "Manesar, Gurugram"],
                 ["Configuration", "3 BHK floors"],
                 ["Unit size", "1,691–2,453 sq. ft."],
@@ -142,14 +142,14 @@ function Page() {
             <p className="eyebrow">The residential proposition</p>
             <h2 className="mt-3 font-display text-3xl text-navy sm:text-4xl">A low-rise 3 BHK option in the Manesar–Gurugram growth belt</h2>
             <p className="mt-5 leading-8 text-muted-foreground">
-              JMS The Majestic is a residential floor project in the Manesar area of Gurugram. Its supplied builder price list covers 3 BHK layouts across multiple typologies, with different floor positions, basement configurations and terrace options. For buyers comparing luxury floors in Gurgaon, the decision should be based on the exact floor, usable layout, plot, total cost and project documentation — not the headline BUC alone. Many buyers also search online for independent floors in Gurgaon or low-rise independent floors in Gurgaon; verify the legal nature of the unit, land share, access, common areas and rights in the registered project documents rather than assuming these terms are interchangeable.
+              The Majestic is a residential floor project in the Manesar area of Gurugram. Its supplied builder price list covers 3 BHK layouts across multiple typologies, with different floor positions, basement configurations and terrace options. For buyers comparing luxury floors in Gurgaon, the decision should be based on the exact floor, usable layout, plot, total cost and project documentation — not the headline BUC alone. Many buyers also search online for independent floors in Gurgaon or low-rise independent floors in Gurgaon; verify the legal nature of the unit, land share, access, common areas and rights in the registered project documents rather than assuming these terms are interchangeable.
             </p>
             <p className="mt-4 leading-8 text-muted-foreground">
               The project’s registered location is described in the Haryana RERA record as Sector M-9, M-10, M-13 and M-14 of Manesar, within the revenue estate of villages Bans Haria and Bans Khusla, Tehsil Harsaru, District Gurugram, Haryana. Verify the site address and unit details against the allotment and agreement documents.
             </p>
             <div className="mt-5 flex flex-wrap gap-4 text-sm font-semibold">
               <a className="text-navy underline underline-offset-4" href={reraUrl} target="_blank" rel="noreferrer">Check HARERA record</a>
-              <Link className="text-navy underline underline-offset-4" to={projectPath}>View full JMS project details</Link>
+              <Link className="text-navy underline underline-offset-4" to={projectPath}>View full project details</Link>
             </div>
           </div>
           <aside className="rounded-3xl border border-gold/25 bg-gold/5 p-7">
@@ -186,7 +186,7 @@ function Page() {
               <MapPin className="size-6 text-gold" />
               <h3 className="mt-3 font-display text-xl text-navy">Global City, Gurugram</h3>
               <Badge className="mt-2" variant="outline">Notified mixed-use zone</Badge>
-              <p className="mt-3 text-sm leading-7 text-muted-foreground">A Haryana Government notification dated 30 November 2026 includes 406 hectares across Sectors 36, 36B, 37 and 37B as the Global City mixed-use zone, with 300 FAR. Permitted uses include industrial, commercial, residential, institutional, recreation and entertainment. HSIIDC is the designated government development agency. This is a separate large-scale development, not part of JMS The Majestic.</p>
+              <p className="mt-3 text-sm leading-7 text-muted-foreground">A Haryana Government notification dated 30 November 2026 includes 406 hectares across Sectors 36, 36B, 37 and 37B as the Global City mixed-use zone, with 300 FAR. Permitted uses include industrial, commercial, residential, institutional, recreation and entertainment. HSIIDC is the designated government development agency. This is a separate large-scale development, not part of The Majestic.</p>
               <a className="mt-4 inline-block text-xs font-semibold underline underline-offset-4" href={globalCityGazette} target="_blank" rel="noreferrer">Read Haryana Gazette notification</a>
               <a className="ml-4 inline-block text-xs font-semibold underline underline-offset-4" href={globalCityReport} target="_blank" rel="noreferrer">Read project update</a>
             </article>
@@ -228,10 +228,10 @@ function Page() {
 
       <section className="surface-navy py-14 text-white sm:py-20">
         <div className="container-page grid gap-8 lg:grid-cols-[1fr_auto] lg:items-center">
-          <div><p className="eyebrow">Explore the project in detail</p><h2 className="mt-3 font-display text-3xl sm:text-4xl">JMS The Majestic, Manesar</h2>
+          <div><p className="eyebrow">Explore the project in detail</p><h2 className="mt-3 font-display text-3xl sm:text-4xl">The Majestic, Manesar</h2>
             <p className="mt-4 max-w-2xl leading-7 text-white/70">Review all Type A–G floor configurations, floor-wise BUC figures, payment options, brochure plans, RERA details and buyer FAQs on the dedicated project page.</p>
           </div>
-          <Button asChild size="xl" variant="gold"><Link to={projectPath}>View detailed JMS project page <ArrowRight /></Link></Button>
+          <Button asChild size="xl" variant="gold"><Link to={projectPath}>View detailed project page <ArrowRight /></Link></Button>
         </div>
       </section>
 
@@ -251,7 +251,7 @@ function Page() {
               <Button asChild variant="navy"><a href={CONTACT.phoneHref} onClick={() => trackContact("phone", "lowbudget_jms_enquiry")}>Call {CONTACT.phone}</a></Button>
             </div>
           </div>
-          <div className="rounded-3xl border border-border bg-card p-7 shadow-sm"><EnquiryForm interest="Low Budget Luxury Floors Gurgaon - JMS The Majestic Manesar" compact includeRequirements /></div>
+          <div className="rounded-3xl border border-border bg-card p-7 shadow-sm"><EnquiryForm interest="Low Budget Luxury Floors Gurgaon - The Majestic Manesar" compact includeRequirements /></div>
         </div>
       </section>
 
