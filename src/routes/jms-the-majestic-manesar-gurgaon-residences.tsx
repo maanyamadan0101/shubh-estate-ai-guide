@@ -11,7 +11,7 @@ const PAGE_PATH = "/jms-the-majestic-manesar-gurgaon-residences";
 const canonical = `${SITE_ORIGIN}${PAGE_PATH}`;
 const title = "The Majestic Manesar | 10:90 Payment Plan & RERA Details";
 const description =
-  "Explore the project The Majestic in IMT Manesar, Gurugram: advertised 10:90 payment plan, premium 3.5 BHK apartments, unit pricing, amenities and HARERA details.";
+  "Explore The Majestic in IMT Manesar, Gurugram. 10:90 payment plan: 10% at booking and 90% at possession. View 3.5 BHK apartments and HARERA registration details.";
 const reraUrl = "https://haryanarera.gov.in/view_project/searchprojectDetail/3501";
 const reraBrochureUrl = "https://haryanarera.gov.in/project/view_uploaded_Document_open/bd8e940038NTkyNjc%3D";
 const wa = `${CONTACT.whatsapp}?text=${encodeURIComponent("Hello, I am interested in fresh booking at the project The Majestic, IMT Manesar. Please share current fresh inventory, December 2026 price list, floor plans and site visit availability.")}`;
@@ -123,7 +123,7 @@ const faqs = [
   ["What is the HARERA registration number?", "The project is registered as GGM/966/698/2025/69 dated 3 July 2025, with project ID RERA-GRG-1964-2025. Verify the live record on the Haryana RERA website before booking."],
   ["What configurations are listed?", "The December 2026 price list lists 3 BHK units across Types A, B1–B3, C1–C6, D1–D2, E1–E2, F and G. The listed sizes range from 1,691 to 2,453 sq. ft."],
   ["What is the price of JMS The Majestic?", "The supplied December 2026 builder price list shows BUC amounts from approximately ₹1.48 crore to ₹1.86 crore across the listed units. GST, PLC, IFMS, possession, stamp duty, registration and other applicable charges are additional."],
-  ["Does JMS The Majestic advertise a 10:90 payment plan?", "The the project promotional creative supplied to Shubh Estate Brokers displays a 10:90 payment plan. The creative does not specify the exact booking amount, qualifying units, offer validity or detailed payment triggers. Obtain the current signed offer letter and unit-specific payment schedule from the developer."],
+  ["What is the 10:90 payment plan?", "Pay 10% at booking and the remaining 90% at possession. Terms and conditions apply."],
   ["What is the registered completion date?", "The HARERA project filing records a likely completion date of 30 June 2028. This is the registered project timeline, not a guarantee of handover or occupation certificate."],
 ];
 const amenities = [
@@ -182,7 +182,7 @@ function Page() {
             <Badge className="mt-7 border-gold/35 bg-gold/10 text-gold hover:bg-gold/10">
               HARERA No. 69 of 2025 · IMT Manesar · Gurugram
             </Badge>
-            <p className="mt-6 text-xs font-semibold uppercase tracking-[.25em] text-gold">the project · Low-rise residential floors</p>
+            <p className="mt-6 text-xs font-semibold uppercase tracking-[.25em] text-gold">10:90 Payment Plan · Low-rise residential floors</p>
             <h1 className="mt-4 max-w-3xl font-display text-4xl leading-tight sm:text-6xl">The Majestic, Manesar</h1>
             <p className="mt-5 max-w-2xl text-lg leading-8 text-white/70">
               Explore premium 3.5 BHK apartments with the 10:90 payment plan, alongside project details, unit pricing and registered particulars.
@@ -204,7 +204,6 @@ function Page() {
                 ["Unit sizes", "1,691–2,453 sq. ft."],
                 ["Plot areas", "151.66–179.32 sq. yd."],
                 ["Project location", "IMT Manesar, Gurugram"],
-                ["HARERA Registration No.", "69 of 2025 · RC/REP/HARERA/CGM/966/698/2025/69"],
               ].map(([label, value]) => <div key={label} className="rounded-2xl border border-white/10 p-4">
                 <dt className="text-xs text-white/55">{label}</dt><dd className="mt-2 font-display text-lg">{value}</dd>
               </div>)}
@@ -219,8 +218,8 @@ function Page() {
           <div>
             <Badge className="border-gold/40 bg-gold/10 text-navy hover:bg-gold/10">the project advertised offer</Badge>
             <p className="mt-5 text-xs font-semibold uppercase tracking-[.25em] text-gold">Featured payment proposition</p>
-            <h2 className="mt-3 font-display text-4xl text-navy sm:text-5xl">10:90 Payment Plan*</h2>
-            <p className="mt-4 max-w-2xl text-lg leading-8 text-muted-foreground">The the project creative supplied to Shubh Estate Brokers advertises a 10:90 payment plan and describes the homes as premium 3.5 BHK apartments. The supplied December 2026 unit price list separately labels its layouts as 3 BHK. Confirm the exact configuration and unit type covered by this offer in the developer’s current written documents. The offer is presented as 10% initially and 90% at the possession stage; exact payment triggers, validity, eligible inventory, taxes and exclusions remain subject to the developer’s written terms.</p>
+            <h2 className="mt-3 font-display text-4xl text-navy sm:text-5xl">10:90 Payment Plan</h2>
+            <p className="mt-4 max-w-2xl text-lg leading-8 text-muted-foreground">Pay 10% at booking and the remaining 90% at possession under the 10:90 payment plan. The project is promoted as premium 3.5 BHK apartments. Terms and conditions apply.</p>
             <div className="mt-7 flex flex-wrap gap-3">
               <Button asChild size="xl" variant="gold"><a href="#enquire">Enquire for 10:90 offer <ArrowRight /></a></Button>
               <Button asChild size="xl" variant="outline"><a href={wa} target="_blank" rel="noreferrer" onClick={() => trackContact("whatsapp", "jms_1090_offer_detail")}>Request offer letter <MessageCircle /></a></Button>
@@ -228,7 +227,7 @@ function Page() {
             <p className="mt-4 text-xs leading-6 text-muted-foreground">*10:90 payment plan. Pay 10% at booking and 90% at possession. Terms and conditions apply.</p>
           </div>
           <div className="rounded-3xl bg-navy p-7 text-white shadow-lg">
-            <p className="text-sm font-semibold uppercase tracking-[.2em] text-gold">10:90 split · illustrative</p>
+            <p className="text-sm font-semibold uppercase tracking-[.2em] text-gold">10:90 payment split</p>
             <div className="mt-5 grid grid-cols-2 gap-3">
               <div className="rounded-2xl border border-white/15 bg-white/5 p-5"><p className="text-xs text-white/65">Initial</p><p className="mt-2 font-display text-5xl">10%</p></div>
               <div className="rounded-2xl border border-white/15 bg-white/5 p-5"><p className="text-xs text-white/65">At possession</p><p className="mt-2 font-display text-5xl">90%</p></div>
