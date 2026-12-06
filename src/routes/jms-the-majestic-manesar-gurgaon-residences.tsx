@@ -276,6 +276,13 @@ function Page() {
                 <figcaption className="p-3 text-sm text-muted-foreground">Type A – stilt and basement plan · JMS project imagery</figcaption>
               </figure>
             </div>
+            <div className="mt-6 overflow-hidden rounded-2xl border border-border bg-background">
+              <div className="flex flex-col gap-2 border-b border-border p-4 sm:flex-row sm:items-center sm:justify-between">
+                <div><p className="font-display text-lg text-navy">HARERA-filed brochure and plan sheets</p><p className="text-xs text-muted-foreground">Official filing document · Open in a new tab for full-screen viewing</p></div>
+                <a className="text-sm font-semibold text-navy underline underline-offset-4" href={reraBrochureUrl} target="_blank" rel="noreferrer">Open full PDF</a>
+              </div>
+              <iframe title="JMS The Majestic HARERA-filed brochure and floor-plan sheets" src={reraBrochureUrl} className="h-[680px] w-full bg-white" loading="lazy" />
+            </div>
             <p className="mt-4 text-xs text-muted-foreground">Plan images are indicative brochure drawings. Confirm the unit-specific approved plan, dimensions, area basis and rights in the agreement for sale.</p>
           </div>
         </div>
