@@ -221,12 +221,12 @@ function Page() {
             <Badge className="border-gold/40 bg-gold/10 text-navy hover:bg-gold/10">JMS Group advertised offer</Badge>
             <p className="mt-5 text-xs font-semibold uppercase tracking-[.25em] text-gold">Featured payment proposition</p>
             <h2 className="mt-3 font-display text-4xl text-navy sm:text-5xl">10:90 Payment Plan*</h2>
-            <p className="mt-4 max-w-2xl text-lg leading-8 text-muted-foreground">The JMS Group creative supplied to Shubh Estate Brokers advertises a 10:90 payment plan. The offer is presented as 10% initially and 90% at the possession stage. Exact payment triggers, offer validity, eligible inventory, taxes and exclusions are subject to the developer’s current written terms.</p>
+            <p className="mt-4 max-w-2xl text-lg leading-8 text-muted-foreground">The JMS Group creative supplied to Shubh Estate Brokers advertises a 10:90 payment plan and describes the homes as premium 3.5 BHK apartments. The supplied December 2026 unit price list separately labels its layouts as 3 BHK. Confirm the exact configuration and unit type covered by this offer in the developer’s current written documents. The offer is presented as 10% initially and 90% at the possession stage; exact payment triggers, validity, eligible inventory, taxes and exclusions remain subject to the developer’s written terms.</p>
             <div className="mt-7 flex flex-wrap gap-3">
               <Button asChild size="xl" variant="gold"><a href="#enquire">Enquire for 10:90 offer <ArrowRight /></a></Button>
               <Button asChild size="xl" variant="outline"><a href={wa} target="_blank" rel="noreferrer" onClick={() => trackContact("whatsapp", "jms_1090_offer_detail")}>Request offer letter <MessageCircle /></a></Button>
             </div>
-            <p className="mt-4 text-xs leading-6 text-muted-foreground">*As advertised in the supplied JMS Group creative. Terms and conditions apply. The advertisement does not specify the exact booking amount, qualifying units, offer expiry or detailed payment triggers. Obtain the signed offer letter and unit-specific schedule from the developer.</p>
+            <p className="mt-4 text-xs leading-6 text-muted-foreground">*As advertised in the supplied JMS Group creative. Terms and conditions apply. The advertisement does not specify the exact booking amount, qualifying units, offer expiry or detailed payment triggers. It describes 3.5 BHK apartments, while the supplied December 2026 price list labels the layouts 3 BHK. Obtain written clarification, the signed offer letter and unit-specific schedule from the developer.</p>
           </div>
           <div className="rounded-3xl bg-navy p-7 text-white shadow-lg">
             <p className="text-sm font-semibold uppercase tracking-[.2em] text-gold">10:90 split · illustrative</p>
