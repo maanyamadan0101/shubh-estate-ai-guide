@@ -99,7 +99,11 @@ export function EnquiryForm({
           : null,
         parsed.data.budget ? `Budget: ${parsed.data.budget}` : null,
         parsed.data.requirement ? `Requirement: ${parsed.data.requirement}` : null,
-        parsed.data.callback_time ? `Preferred callback: ${parsed.data.callback_time}` : null,\n        parsed.data.purchase_timeline ? `Purchase timeline: ${parsed.data.purchase_timeline}` : null,\n        parsed.data.possession_preference ? `Possession preference: ${parsed.data.possession_preference}` : null,\n        parsed.data.financing_status ? `Financing status: ${parsed.data.financing_status}` : null,\n        parsed.data.country ? `Current country: ${parsed.data.country}` : null,
+        parsed.data.callback_time ? `Preferred callback: ${parsed.data.callback_time}` : null,
+        parsed.data.purchase_timeline ? `Purchase timeline: ${parsed.data.purchase_timeline}` : null,
+        parsed.data.possession_preference ? `Possession preference: ${parsed.data.possession_preference}` : null,
+        parsed.data.financing_status ? `Financing status: ${parsed.data.financing_status}` : null,
+        parsed.data.country ? `Current country: ${parsed.data.country}` : null,
         parsed.data.message ? `Notes: ${parsed.data.message}` : null,
       ]
         .filter(Boolean)
