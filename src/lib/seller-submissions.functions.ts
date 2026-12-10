@@ -32,8 +32,8 @@ export type SellerSubmission = {
     expected_price?: string | null;
     occupancy?: string | null;
     availability?: string | null;
-    privacy_consent?: { accepted?: boolean; accepted_at?: string; policy_version?: string };
   };
+  privacy_consent?: { accepted?: boolean; accepted_at?: string; policy_version?: string };
   media_link: string | null;
   notes: string | null;
   media: SellerSubmissionMedia[];
