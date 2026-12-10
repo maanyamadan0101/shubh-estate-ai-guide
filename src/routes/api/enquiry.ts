@@ -7,6 +7,7 @@ const enquirySchema = z.object({
   full_name: z.string().trim().min(2).max(100),
   phone: z.string().trim().min(8).max(30),
   email: z.string().trim().email().max(255).or(z.literal("")),
+  privacy_consent: z.literal(true),
   message: z.string().trim().max(2500).default(""),
   interest: z.string().trim().max(200).default("Property enquiry"),
   source: z.enum(["contact_page", "property_enquiry", "general_enquiry"]).default("general_enquiry"),
@@ -70,7 +71,7 @@ export const Route = createFileRoute("/api/enquiry")({
               full_name: input.full_name,
               phone: input.phone,
               email: input.email || null,
-              message: input.message || null,
+              message: [input.message, `Privacy consent accepted at ${new Date().toISOString()} (privacy-policy version 2026-09-15).`].filter(Boolean).join("\n").slice(0, 2500) || null,
               interest: input.interest || null,
               source: input.source,
             })

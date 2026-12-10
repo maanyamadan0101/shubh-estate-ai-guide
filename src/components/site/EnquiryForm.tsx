@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Link } from "@tanstack/react-router";
 import { toast } from "sonner";
 import { z } from "zod";
 import { Button } from "@/components/ui/button";
@@ -16,6 +17,11 @@ const schema = z.object({
   requirement: z.string().trim().max(80),
   callback_time: z.string().trim().max(80),
   message: z.string().trim().max(700),
+  purchase_timeline: z.string().trim().max(80),
+  possession_preference: z.string().trim().max(80),
+  financing_status: z.string().trim().max(80),
+  country: z.string().trim().max(80),
+  privacy_consent: z.literal(true),
 });
 
 function leadCategory(interest: string, propertyId?: string) {
@@ -61,6 +67,11 @@ export function EnquiryForm({
     requirement: "",
     callback_time: "",
     message: "",
+    purchase_timeline: "",
+    possession_preference: "",
+    financing_status: "",
+    country: "",
+    privacy_consent: false,
   });
   const [sending, setSending] = useState(false);
   const [done, setDone] = useState(false);
@@ -89,6 +100,10 @@ export function EnquiryForm({
         parsed.data.budget ? `Budget: ${parsed.data.budget}` : null,
         parsed.data.requirement ? `Requirement: ${parsed.data.requirement}` : null,
         parsed.data.callback_time ? `Preferred callback: ${parsed.data.callback_time}` : null,
+        parsed.data.purchase_timeline ? `Purchase timeline: ${parsed.data.purchase_timeline}` : null,
+        parsed.data.possession_preference ? `Possession preference: ${parsed.data.possession_preference}` : null,
+        parsed.data.financing_status ? `Financing status: ${parsed.data.financing_status}` : null,
+        parsed.data.country ? `Current country: ${parsed.data.country}` : null,
         parsed.data.message ? `Notes: ${parsed.data.message}` : null,
       ]
         .filter(Boolean)
@@ -102,6 +117,7 @@ export function EnquiryForm({
           phone: parsed.data.phone,
           email: parsed.data.email,
           message: requirementSummary,
+          privacy_consent: parsed.data.privacy_consent,
           interest,
           property_id: propertyId ?? null,
           source: propertyId ? "property_enquiry" : "general_enquiry",
@@ -231,6 +247,27 @@ export function EnquiryForm({
                 </select>
               </label>
               <label>
+                <span className="sr-only">Purchase timeline</span>
+                <select value={form.purchase_timeline} onChange={(e) => setForm({ ...form, purchase_timeline: e.target.value })} aria-label="Purchase timeline" className="h-10 w-full rounded-md border border-input bg-background px-3 text-sm">
+                  <option value="">Purchase timeline</option><option>Immediately / within 30 days</option><option>1–3 months</option><option>3–6 months</option><option>6–12 months</option><option>Exploring</option>
+                </select>
+              </label>
+              <label>
+                <span className="sr-only">Possession preference</span>
+                <select value={form.possession_preference} onChange={(e) => setForm({ ...form, possession_preference: e.target.value })} aria-label="Possession preference" className="h-10 w-full rounded-md border border-input bg-background px-3 text-sm">
+                  <option value="">Possession preference</option><option>Ready to move</option><option>Under construction</option><option>New launch</option><option>Flexible</option>
+                </select>
+              </label>
+              <label>
+                <span className="sr-only">Financing status</span>
+                <select value={form.financing_status} onChange={(e) => setForm({ ...form, financing_status: e.target.value })} aria-label="Financing status" className="h-10 w-full rounded-md border border-input bg-background px-3 text-sm">
+                  <option value="">Financing status</option><option>Self-funded</option><option>Home loan required</option><option>Loan pre-approved</option><option>Need eligibility guidance</option>
+                </select>
+              </label>
+              {/nri/i.test(interest) ? (
+                <Input value={form.country} onChange={(e) => setForm({ ...form, country: e.target.value })} placeholder="Current country (e.g. UAE, UK, USA)" aria-label="Current country" maxLength={80} />
+              ) : null}
+              <label>
                 <span className="sr-only">Preferred callback time</span>
                 <select
                   value={form.callback_time}
@@ -256,6 +293,19 @@ export function EnquiryForm({
           />
         </>
       ) : null}
+      <label className="flex items-start gap-2 text-xs leading-5 text-muted-foreground">
+        <input
+          type="checkbox"
+          checked={form.privacy_consent}
+          onChange={(e) => setForm({ ...form, privacy_consent: e.target.checked })}
+          required
+          className="mt-0.5 size-4 shrink-0"
+        />
+        <span>
+          I agree that Shubh Estate Brokers may use these details to respond to this enquiry and coordinate the services requested. I have read the{" "}
+          <Link to="/privacy-policy" className="font-medium text-gold underline">Privacy Policy</Link>.
+        </span>
+      </label>
       <Button type="submit" variant="gold" className="w-full" disabled={sending}>
         {sending ? "Sending…" : (submitLabel ?? ctaLabel(interest, propertyId))}
       </Button>

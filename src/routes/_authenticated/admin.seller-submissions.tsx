@@ -75,7 +75,7 @@ function SubmissionCard({ submission }: { submission: SellerSubmission }) {
           </div>
           <h2 className="mt-3 font-display text-2xl">{p.project || "Seller property"}</h2>
           <p className="mt-1 text-sm text-muted-foreground">
-            {[p.configuration, p.sector, p.property_type, p.area_sqft ? `${p.area_sqft} sq.ft.` : null].filter(Boolean).join(" · ")}
+            {[p.configuration, p.sector, p.property_type, p.area_sqft ? `${p.area_sqft} sq.ft. ${p.area_basis ? `(${p.area_basis})` : ""}` : null].filter(Boolean).join(" · ")}
           </p>
           <p className="mt-2 text-xs text-muted-foreground">Reference {submission.reference} · {new Date(submission.created_at).toLocaleString("en-IN")}</p>
         </div>
@@ -92,6 +92,11 @@ function SubmissionCard({ submission }: { submission: SellerSubmission }) {
         <Detail label="Floor / facing" value={[p.floor, p.facing].filter(Boolean).join(" · ")} />
         <Detail label="Occupancy" value={p.occupancy} />
         <Detail label="Visit availability" value={p.availability} />
+        <Detail label="Ownership / authority" value={submission.seller.ownership_authority} />
+        <Detail label="Selling / rent timeline" value={p.selling_timeline} />
+        <Detail label="Furnishing" value={p.furnishing} />
+        <Detail label="Tenant preferences" value={p.tenant_preferences} />
+        <Detail label="Privacy consent" value={submission.privacy_consent?.accepted ? `Accepted · ${submission.privacy_consent.accepted_at ? new Date(submission.privacy_consent.accepted_at).toLocaleString("en-IN") : "timestamp unavailable"}` : "Not recorded"} />
       </div>
 
       {submission.notes ? (

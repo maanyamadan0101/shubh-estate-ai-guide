@@ -16,19 +16,24 @@ export type SellerSubmission = {
   email: string | null;
   interest: string;
   reference: string;
-  seller: { is_nri?: boolean; country?: string | null };
+  seller: { is_nri?: boolean; country?: string | null; ownership_authority?: string | null };
   property: {
     project?: string;
     sector?: string | null;
     property_type?: string;
     configuration?: string | null;
     area_sqft?: string | null;
+    area_basis?: string | null;
+    selling_timeline?: string | null;
+    furnishing?: string | null;
+    tenant_preferences?: string | null;
     floor?: string | null;
     facing?: string | null;
     expected_price?: string | null;
     occupancy?: string | null;
     availability?: string | null;
   };
+  privacy_consent?: { accepted?: boolean; accepted_at?: string; policy_version?: string };
   media_link: string | null;
   notes: string | null;
   media: SellerSubmissionMedia[];

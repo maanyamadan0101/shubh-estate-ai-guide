@@ -33,7 +33,7 @@ const STATIC_PATHS: StaticPath[] = [
   },
   { path: "/gurgaon-property-guide", priority: "0.9", lastmod: "2026-09-24" },
   { path: "/jms-the-majestic-manesar-gurgaon-residences", priority: "0.9", lastmod: "2026-09-06" },
-  { path: "/", priority: "1.0", lastmod: "2026-09-19" },
+  { path: "/", priority: "1.0", lastmod: "2026-12-10" },
   { path: "/flats-for-sale-in-gurgaon", priority: "1.0", lastmod: "2026-09-19" },
   {
     path: "/emaar-palm-hills-sector-77-gurgaon-flats-for-sale",
@@ -210,6 +210,7 @@ const STATIC_PATHS: StaticPath[] = [
   { path: "/locations/southern-peripheral-road", priority: "0.9", lastmod: "2026-09-19" },
   { path: "/locations/sohna-road", priority: "0.9", lastmod: "2026-09-19" },
   { path: "/locations/new-gurgaon", priority: "0.9", lastmod: "2026-09-19" },
+  { path: "/home-loans", priority: "0.95" },
   { path: "/homeloan", priority: "1.0", lastmod: "2026-10-21" },
   { path: "/emi-calculator", priority: "0.6" },
   {

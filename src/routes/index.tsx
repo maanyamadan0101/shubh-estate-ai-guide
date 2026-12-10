@@ -26,7 +26,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { CONTACT, FAQS } from "@/data/site";
-import { trackContact } from "@/lib/analytics";
+import { trackContact, trackEvent } from "@/lib/analytics";
 import { vercelSrcSet } from "@/lib/image-optimization";
 import { listPublicProperties, type ListingRow } from "@/lib/properties.functions";
 import { SITE_ORIGIN } from "@/lib/seo";
@@ -215,8 +215,8 @@ function Home() {
               </a>
             </div>
             <h1 className="mt-6 max-w-4xl font-display text-4xl leading-[1.06] text-white sm:text-5xl md:text-6xl lg:text-7xl">
-              Gurgaon property decisions, backed by
-              <span className="text-gradient-gold"> banking-grade judgement.</span>
+              Gurgaon Property Decisions.
+              <span className="text-gradient-gold"> Backed by Banking-Grade Judgement.</span>
             </h1>
             <p className="mt-7 max-w-3xl font-sans text-sm font-semibold uppercase leading-7 tracking-[0.14em] text-gold md:text-base">
               Objective valuation · Title assessment · Mortgage structuring · Due-diligence
@@ -229,6 +229,12 @@ function Home() {
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Button asChild variant="gold" size="xl">
+                <Link to="/flats-for-sale-in-gurgaon" onClick={() => trackEvent("homepage_primary_cta", { cta_name: "find_your_property" })}>Find Your Property</Link>
+              </Button>
+              <Button asChild variant="goldOutline" size="xl">
+                <Link to="/sell-property-gurgaon" onClick={() => trackEvent("homepage_primary_cta", { cta_name: "get_property_valuation" })}>Get My Property Valuation</Link>
+              </Button>
+              <Button asChild variant="outline" size="xl" className="border-white/25 bg-white/5 text-white hover:bg-white/10">
                 <a
                   href={`${CONTACT.whatsapp}?text=${founderWhatsappMessage}`}
                   target="_blank"
@@ -236,16 +242,7 @@ function Home() {
                   onClick={() => trackContact("whatsapp", "homepage_hero_founder")}
                 >
                   <MessageCircle aria-hidden="true" />
-                  WhatsApp Founder Arun Madaan
-                </a>
-              </Button>
-              <Button asChild variant="goldOutline" size="xl">
-                <a
-                  href={CONTACT.phoneHref}
-                  onClick={() => trackContact("phone", "homepage_hero_founder")}
-                >
-                  <Phone aria-hidden="true" />
-                  Call {CONTACT.phone}
+                  Speak to the Founder
                 </a>
               </Button>
             </div>

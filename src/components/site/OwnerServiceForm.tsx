@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { CheckCircle2 } from "lucide-react";
+import { Link } from "@tanstack/react-router";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -20,6 +21,12 @@ type FormState = {
   property_type: string;
   configuration: string;
   area_sqft: string;
+  area_basis: string;
+  ownership_authority: string;
+  selling_timeline: string;
+  privacy_consent: boolean;
+  furnishing: string;
+  tenant_preferences: string;
   expected_price: string;
   occupancy: string;
   loan_outstanding: string;
@@ -41,6 +48,12 @@ const EMPTY: FormState = {
   property_type: "Apartment",
   configuration: "",
   area_sqft: "",
+  area_basis: "",
+  ownership_authority: "",
+  selling_timeline: "",
+  privacy_consent: false,
+  furnishing: "",
+  tenant_preferences: "",
   expected_price: "",
   occupancy: "",
   loan_outstanding: "",
@@ -95,7 +108,7 @@ export function OwnerServiceForm({ mode, compact = false }: { mode: OwnerService
 
   async function submit(event: React.FormEvent) {
     event.preventDefault();
-    if (!form.full_name.trim() || form.phone.trim().length < 8 || !form.project.trim()) {
+    if (!form.full_name.trim() || form.phone.trim().length < 8 || !form.project.trim() || !form.privacy_consent) {
       toast.error("Please add your name, phone number and property location/project.");
       return;
     }
@@ -120,6 +133,12 @@ export function OwnerServiceForm({ mode, compact = false }: { mode: OwnerService
           property_type: form.property_type,
           configuration: form.configuration,
           area_sqft: form.area_sqft,
+          area_basis: form.area_basis,
+          ownership_authority: form.ownership_authority,
+          selling_timeline: form.selling_timeline,
+          privacy_consent: form.privacy_consent,
+          furnishing: form.furnishing,
+          tenant_preferences: form.tenant_preferences,
           expected_price: form.expected_price,
           occupancy: form.occupancy,
           loan_outstanding: form.loan_outstanding,
@@ -218,9 +237,31 @@ export function OwnerServiceForm({ mode, compact = false }: { mode: OwnerService
         <Field label="Configuration">
           <Input value={form.configuration} onChange={(e) => set("configuration", e.target.value)} placeholder="3 BHK + Servant" />
         </Field>
-        <Field label="Approximate area">
-          <Input value={form.area_sqft} onChange={(e) => set("area_sqft", e.target.value)} placeholder="sq.ft. / sq.yd." />
+        <Field label="Area (sq. ft.)">
+          <Input value={form.area_sqft} onChange={(e) => set("area_sqft", e.target.value)} placeholder="Enter the stated area" />
         </Field>
+        <Field label="Area basis">
+          <select value={form.area_basis} onChange={(e) => set("area_basis", e.target.value)} className="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
+            <option value="">Select area basis</option>
+            <option>Carpet area</option><option>Built-up area</option><option>Super built-up area</option><option>Super area</option><option>Saleable area</option><option>Not sure — please confirm</option>
+          </select>
+        </Field>
+        <Field label="Ownership / authority">
+          <select value={form.ownership_authority} onChange={(e) => set("ownership_authority", e.target.value)} className="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
+            <option value="">Select authority</option><option>Sole owner</option><option>Joint owner</option><option>Authorised POA holder</option><option>Company / entity representative</option><option>Family representative — authority to be confirmed</option>
+          </select>
+        </Field>
+        <Field label={mode === "rent_out" ? "Availability timeline" : "Selling timeline"}>
+          <select value={form.selling_timeline} onChange={(e) => set("selling_timeline", e.target.value)} className="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
+            <option value="">Select timeline</option><option>Immediately / within 30 days</option><option>1–3 months</option><option>3–6 months</option><option>Flexible / exploring</option>
+          </select>
+        </Field>
+        {mode === "rent_out" ? (
+          <>
+            <Field label="Furnishing status"><Input value={form.furnishing} onChange={(e) => set("furnishing", e.target.value)} placeholder="Unfurnished / semi / fully furnished" /></Field>
+            <Field label="Tenant preferences"><Input value={form.tenant_preferences} onChange={(e) => set("tenant_preferences", e.target.value)} placeholder="If any, please describe" /></Field>
+          </>
+        ) : null}
         <Field label={copy.priceLabel}>
           <Input value={form.expected_price} onChange={(e) => set("expected_price", e.target.value)} placeholder={mode === "rent_out" ? "e.g. ₹75,000/month" : "e.g. ₹3.50 Cr"} />
         </Field>
@@ -251,6 +292,10 @@ export function OwnerServiceForm({ mode, compact = false }: { mode: OwnerService
           <input tabIndex={-1} autoComplete="off" value={form.website} onChange={(e) => set("website", e.target.value)} />
         </label>
       </div>
+      <label className="mt-5 flex items-start gap-2 text-xs leading-5 text-muted-foreground">
+        <input type="checkbox" checked={form.privacy_consent} onChange={(e) => set("privacy_consent", e.target.checked)} required className="mt-0.5 size-4 shrink-0" />
+        <span>I agree that Shubh Estate Brokers may use these details to respond to this property enquiry and coordinate the services requested. I have read the <Link to="/privacy-policy" className="font-medium text-gold underline">Privacy Policy</Link>.</span>
+      </label>
       <Button type="submit" variant="gold" className="mt-6 w-full sm:w-auto" disabled={sending}>
         {sending ? "Sending…" : copy.submit}
       </Button>
