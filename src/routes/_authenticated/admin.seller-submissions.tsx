@@ -96,6 +96,7 @@ function SubmissionCard({ submission }: { submission: SellerSubmission }) {
         <Detail label="Selling / rent timeline" value={p.selling_timeline} />
         <Detail label="Furnishing" value={p.furnishing} />
         <Detail label="Tenant preferences" value={p.tenant_preferences} />
+        <Detail label="Privacy consent" value={submission.privacy_consent?.accepted ? `Accepted · ${submission.privacy_consent.accepted_at ? new Date(submission.privacy_consent.accepted_at).toLocaleString("en-IN") : "timestamp unavailable"}` : "Not recorded"} />
       </div>
 
       {submission.notes ? (
