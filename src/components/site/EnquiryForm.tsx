@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Link } from "@tanstack/react-router";
 import { toast } from "sonner";
 import { z } from "zod";
 import { Button } from "@/components/ui/button";
@@ -16,6 +17,7 @@ const schema = z.object({
   requirement: z.string().trim().max(80),
   callback_time: z.string().trim().max(80),
   message: z.string().trim().max(700),
+  privacy_consent: z.literal(true),
 });
 
 function leadCategory(interest: string, propertyId?: string) {
@@ -61,6 +63,7 @@ export function EnquiryForm({
     requirement: "",
     callback_time: "",
     message: "",
+    privacy_consent: false,
   });
   const [sending, setSending] = useState(false);
   const [done, setDone] = useState(false);
@@ -102,6 +105,7 @@ export function EnquiryForm({
           phone: parsed.data.phone,
           email: parsed.data.email,
           message: requirementSummary,
+          privacy_consent: parsed.data.privacy_consent,
           interest,
           property_id: propertyId ?? null,
           source: propertyId ? "property_enquiry" : "general_enquiry",
@@ -256,6 +260,19 @@ export function EnquiryForm({
           />
         </>
       ) : null}
+      <label className="flex items-start gap-2 text-xs leading-5 text-muted-foreground">
+        <input
+          type="checkbox"
+          checked={form.privacy_consent}
+          onChange={(e) => setForm({ ...form, privacy_consent: e.target.checked })}
+          required
+          className="mt-0.5 size-4 shrink-0"
+        />
+        <span>
+          I agree that Shubh Estate Brokers may use these details to respond to this enquiry and coordinate the services requested. I have read the{" "}
+          <Link to="/privacy-policy" className="font-medium text-gold underline">Privacy Policy</Link>.
+        </span>
+      </label>
       <Button type="submit" variant="gold" className="w-full" disabled={sending}>
         {sending ? "Sending…" : (submitLabel ?? ctaLabel(interest, propertyId))}
       </Button>
