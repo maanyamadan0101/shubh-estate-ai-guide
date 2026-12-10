@@ -39,6 +39,10 @@
   --color-gold-soft: var(--gold-soft);
   --color-gold-foreground: var(--gold-foreground);
   --color-navy: var(--navy);
+  --color-forest: var(--forest);
+  --color-forest-foreground: var(--forest-foreground);
+  --color-ivory: var(--ivory);
+  --color-muted-gold: var(--muted-gold);
   --color-navy-deep: var(--navy-deep);
   --color-navy-foreground: var(--navy-foreground);
   --color-destructive: var(--destructive);
@@ -78,6 +82,10 @@
 
   --navy: oklch(0.28 0.049 246);
   --navy-deep: #0a1128;
+  --forest: oklch(0.27 0.035 160);
+  --forest-foreground: oklch(0.96 0.015 90);
+  --ivory: oklch(0.975 0.012 90);
+  --muted-gold: oklch(0.7 0.075 80);
   --navy-foreground: oklch(0.98 0.006 95);
 
   --gold: #c59b27;

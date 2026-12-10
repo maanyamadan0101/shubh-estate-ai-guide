@@ -16,6 +16,7 @@ import { Route as AuthenticatedRouteRouteImport } from './routes/_authenticated/
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as AffordableFlatsForSaleInGurgaonRouteImport } from './routes/affordable-flats-for-sale-in-gurgaon'
 import { Route as ApartmentsForSaleDlfPhase1GurgaonRouteImport } from './routes/apartments-for-sale-dlf-phase-1-gurgaon'
+import { Route as ApartmentsForSaleNearGoaRouteImport } from './routes/apartments-for-sale-near-goa'
 import { Route as AuthRouteImport } from './routes/auth'
 import { Route as BestAreasGurgaonPropertyInvestmentRouteImport } from './routes/best-areas-gurgaon-property-investment'
 import { Route as CapitalResidences3603BhkForSaleSector70aGurgaonRouteImport } from './routes/capital-residences-360-3-bhk-for-sale-sector-70a-gurgaon'
@@ -40,7 +41,9 @@ import { Route as HomeLoansRouteImport } from './routes/home-loans'
 import { Route as HomeloanRouteImport } from './routes/homeloan'
 import { Route as IreoSkyon3BhkForSaleSector60GurgaonRouteImport } from './routes/ireo-skyon-3-bhk-for-sale-sector-60-gurgaon'
 import { Route as JmsTheMajesticManesarGurgaonResidencesRouteImport } from './routes/jms-the-majestic-manesar-gurgaon-residences'
+import { Route as LavishLuxuryFloorGurgaonDwarkaExpresswayRouteImport } from './routes/lavish-luxury-floor-gurgaon-dwarka-expressway'
 import { Route as LuxuryRouteImport } from './routes/luxury'
+import { Route as LuxuryVillasForSaleInGoaRouteImport } from './routes/luxury-villas-for-sale-in-goa'
 import { Route as MandateToSellPropertyInGurgaonRouteImport } from './routes/mandate-to-sell-property-in-gurgaon'
 import { Route as NriRouteImport } from './routes/nri'
 import { Route as NriPropertyBuyingGurgaonRouteImport } from './routes/nri-property-buying-gurgaon'
@@ -153,6 +156,12 @@ const ApartmentsForSaleDlfPhase1GurgaonRoute =
   ApartmentsForSaleDlfPhase1GurgaonRouteImport.update({
     id: '/apartments-for-sale-dlf-phase-1-gurgaon',
     path: '/apartments-for-sale-dlf-phase-1-gurgaon',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ApartmentsForSaleNearGoaRoute =
+  ApartmentsForSaleNearGoaRouteImport.update({
+    id: '/apartments-for-sale-near-goa',
+    path: '/apartments-for-sale-near-goa',
     getParentRoute: () => rootRouteImport,
   } as any)
 const AuthRoute = AuthRouteImport.update({
@@ -287,11 +296,23 @@ const JmsTheMajesticManesarGurgaonResidencesRoute =
     path: '/jms-the-majestic-manesar-gurgaon-residences',
     getParentRoute: () => rootRouteImport,
   } as any)
+const LavishLuxuryFloorGurgaonDwarkaExpresswayRoute =
+  LavishLuxuryFloorGurgaonDwarkaExpresswayRouteImport.update({
+    id: '/lavish-luxury-floor-gurgaon-dwarka-expressway',
+    path: '/lavish-luxury-floor-gurgaon-dwarka-expressway',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const LuxuryRoute = LuxuryRouteImport.update({
   id: '/luxury',
   path: '/luxury',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LuxuryVillasForSaleInGoaRoute =
+  LuxuryVillasForSaleInGoaRouteImport.update({
+    id: '/luxury-villas-for-sale-in-goa',
+    path: '/luxury-villas-for-sale-in-goa',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const MandateToSellPropertyInGurgaonRoute =
   MandateToSellPropertyInGurgaonRouteImport.update({
     id: '/mandate-to-sell-property-in-gurgaon',
@@ -719,6 +740,7 @@ export interface FileRoutesByFullPath {
   '/about': typeof AboutRoute
   '/affordable-flats-for-sale-in-gurgaon': typeof AffordableFlatsForSaleInGurgaonRoute
   '/apartments-for-sale-dlf-phase-1-gurgaon': typeof ApartmentsForSaleDlfPhase1GurgaonRoute
+  '/apartments-for-sale-near-goa': typeof ApartmentsForSaleNearGoaRoute
   '/auth': typeof AuthRoute
   '/best-areas-gurgaon-property-investment': typeof BestAreasGurgaonPropertyInvestmentRoute
   '/capital-residences-360-3-bhk-for-sale-sector-70a-gurgaon': typeof CapitalResidences3603BhkForSaleSector70aGurgaonRoute
@@ -743,7 +765,9 @@ export interface FileRoutesByFullPath {
   '/homeloan': typeof HomeloanRoute
   '/ireo-skyon-3-bhk-for-sale-sector-60-gurgaon': typeof IreoSkyon3BhkForSaleSector60GurgaonRoute
   '/jms-the-majestic-manesar-gurgaon-residences': typeof JmsTheMajesticManesarGurgaonResidencesRoute
+  '/lavish-luxury-floor-gurgaon-dwarka-expressway': typeof LavishLuxuryFloorGurgaonDwarkaExpresswayRoute
   '/luxury': typeof LuxuryRoute
+  '/luxury-villas-for-sale-in-goa': typeof LuxuryVillasForSaleInGoaRoute
   '/mandate-to-sell-property-in-gurgaon': typeof MandateToSellPropertyInGurgaonRoute
   '/nri': typeof NriRoute
   '/nri-property-buying-gurgaon': typeof NriPropertyBuyingGurgaonRoute
@@ -827,6 +851,7 @@ export interface FileRoutesByTo {
   '/about': typeof AboutRoute
   '/affordable-flats-for-sale-in-gurgaon': typeof AffordableFlatsForSaleInGurgaonRoute
   '/apartments-for-sale-dlf-phase-1-gurgaon': typeof ApartmentsForSaleDlfPhase1GurgaonRoute
+  '/apartments-for-sale-near-goa': typeof ApartmentsForSaleNearGoaRoute
   '/auth': typeof AuthRoute
   '/best-areas-gurgaon-property-investment': typeof BestAreasGurgaonPropertyInvestmentRoute
   '/capital-residences-360-3-bhk-for-sale-sector-70a-gurgaon': typeof CapitalResidences3603BhkForSaleSector70aGurgaonRoute
@@ -851,7 +876,9 @@ export interface FileRoutesByTo {
   '/homeloan': typeof HomeloanRoute
   '/ireo-skyon-3-bhk-for-sale-sector-60-gurgaon': typeof IreoSkyon3BhkForSaleSector60GurgaonRoute
   '/jms-the-majestic-manesar-gurgaon-residences': typeof JmsTheMajesticManesarGurgaonResidencesRoute
+  '/lavish-luxury-floor-gurgaon-dwarka-expressway': typeof LavishLuxuryFloorGurgaonDwarkaExpresswayRoute
   '/luxury': typeof LuxuryRoute
+  '/luxury-villas-for-sale-in-goa': typeof LuxuryVillasForSaleInGoaRoute
   '/mandate-to-sell-property-in-gurgaon': typeof MandateToSellPropertyInGurgaonRoute
   '/nri': typeof NriRoute
   '/nri-property-buying-gurgaon': typeof NriPropertyBuyingGurgaonRoute
@@ -936,6 +963,7 @@ export interface FileRoutesById {
   '/about': typeof AboutRoute
   '/affordable-flats-for-sale-in-gurgaon': typeof AffordableFlatsForSaleInGurgaonRoute
   '/apartments-for-sale-dlf-phase-1-gurgaon': typeof ApartmentsForSaleDlfPhase1GurgaonRoute
+  '/apartments-for-sale-near-goa': typeof ApartmentsForSaleNearGoaRoute
   '/auth': typeof AuthRoute
   '/best-areas-gurgaon-property-investment': typeof BestAreasGurgaonPropertyInvestmentRoute
   '/capital-residences-360-3-bhk-for-sale-sector-70a-gurgaon': typeof CapitalResidences3603BhkForSaleSector70aGurgaonRoute
@@ -960,7 +988,9 @@ export interface FileRoutesById {
   '/homeloan': typeof HomeloanRoute
   '/ireo-skyon-3-bhk-for-sale-sector-60-gurgaon': typeof IreoSkyon3BhkForSaleSector60GurgaonRoute
   '/jms-the-majestic-manesar-gurgaon-residences': typeof JmsTheMajesticManesarGurgaonResidencesRoute
+  '/lavish-luxury-floor-gurgaon-dwarka-expressway': typeof LavishLuxuryFloorGurgaonDwarkaExpresswayRoute
   '/luxury': typeof LuxuryRoute
+  '/luxury-villas-for-sale-in-goa': typeof LuxuryVillasForSaleInGoaRoute
   '/mandate-to-sell-property-in-gurgaon': typeof MandateToSellPropertyInGurgaonRoute
   '/nri': typeof NriRoute
   '/nri-property-buying-gurgaon': typeof NriPropertyBuyingGurgaonRoute
@@ -1046,6 +1076,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/affordable-flats-for-sale-in-gurgaon'
     | '/apartments-for-sale-dlf-phase-1-gurgaon'
+    | '/apartments-for-sale-near-goa'
     | '/auth'
     | '/best-areas-gurgaon-property-investment'
     | '/capital-residences-360-3-bhk-for-sale-sector-70a-gurgaon'
@@ -1070,7 +1101,9 @@ export interface FileRouteTypes {
     | '/homeloan'
     | '/ireo-skyon-3-bhk-for-sale-sector-60-gurgaon'
     | '/jms-the-majestic-manesar-gurgaon-residences'
+    | '/lavish-luxury-floor-gurgaon-dwarka-expressway'
     | '/luxury'
+    | '/luxury-villas-for-sale-in-goa'
     | '/mandate-to-sell-property-in-gurgaon'
     | '/nri'
     | '/nri-property-buying-gurgaon'
@@ -1154,6 +1187,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/affordable-flats-for-sale-in-gurgaon'
     | '/apartments-for-sale-dlf-phase-1-gurgaon'
+    | '/apartments-for-sale-near-goa'
     | '/auth'
     | '/best-areas-gurgaon-property-investment'
     | '/capital-residences-360-3-bhk-for-sale-sector-70a-gurgaon'
@@ -1178,7 +1212,9 @@ export interface FileRouteTypes {
     | '/homeloan'
     | '/ireo-skyon-3-bhk-for-sale-sector-60-gurgaon'
     | '/jms-the-majestic-manesar-gurgaon-residences'
+    | '/lavish-luxury-floor-gurgaon-dwarka-expressway'
     | '/luxury'
+    | '/luxury-villas-for-sale-in-goa'
     | '/mandate-to-sell-property-in-gurgaon'
     | '/nri'
     | '/nri-property-buying-gurgaon'
@@ -1262,6 +1298,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/affordable-flats-for-sale-in-gurgaon'
     | '/apartments-for-sale-dlf-phase-1-gurgaon'
+    | '/apartments-for-sale-near-goa'
     | '/auth'
     | '/best-areas-gurgaon-property-investment'
     | '/capital-residences-360-3-bhk-for-sale-sector-70a-gurgaon'
@@ -1286,7 +1323,9 @@ export interface FileRouteTypes {
     | '/homeloan'
     | '/ireo-skyon-3-bhk-for-sale-sector-60-gurgaon'
     | '/jms-the-majestic-manesar-gurgaon-residences'
+    | '/lavish-luxury-floor-gurgaon-dwarka-expressway'
     | '/luxury'
+    | '/luxury-villas-for-sale-in-goa'
     | '/mandate-to-sell-property-in-gurgaon'
     | '/nri'
     | '/nri-property-buying-gurgaon'
@@ -1372,6 +1411,7 @@ export interface RootRouteChildren {
   AboutRoute: typeof AboutRoute
   AffordableFlatsForSaleInGurgaonRoute: typeof AffordableFlatsForSaleInGurgaonRoute
   ApartmentsForSaleDlfPhase1GurgaonRoute: typeof ApartmentsForSaleDlfPhase1GurgaonRoute
+  ApartmentsForSaleNearGoaRoute: typeof ApartmentsForSaleNearGoaRoute
   AuthRoute: typeof AuthRoute
   BestAreasGurgaonPropertyInvestmentRoute: typeof BestAreasGurgaonPropertyInvestmentRoute
   CapitalResidences3603BhkForSaleSector70aGurgaonRoute: typeof CapitalResidences3603BhkForSaleSector70aGurgaonRoute
@@ -1396,7 +1436,9 @@ export interface RootRouteChildren {
   HomeloanRoute: typeof HomeloanRoute
   IreoSkyon3BhkForSaleSector60GurgaonRoute: typeof IreoSkyon3BhkForSaleSector60GurgaonRoute
   JmsTheMajesticManesarGurgaonResidencesRoute: typeof JmsTheMajesticManesarGurgaonResidencesRoute
+  LavishLuxuryFloorGurgaonDwarkaExpresswayRoute: typeof LavishLuxuryFloorGurgaonDwarkaExpresswayRoute
   LuxuryRoute: typeof LuxuryRoute
+  LuxuryVillasForSaleInGoaRoute: typeof LuxuryVillasForSaleInGoaRoute
   MandateToSellPropertyInGurgaonRoute: typeof MandateToSellPropertyInGurgaonRoute
   NriRoute: typeof NriRoute
   NriPropertyBuyingGurgaonRoute: typeof NriPropertyBuyingGurgaonRoute
@@ -1494,6 +1536,13 @@ declare module '@tanstack/react-router' {
       path: '/apartments-for-sale-dlf-phase-1-gurgaon'
       fullPath: '/apartments-for-sale-dlf-phase-1-gurgaon'
       preLoaderRoute: typeof ApartmentsForSaleDlfPhase1GurgaonRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/apartments-for-sale-near-goa': {
+      id: '/apartments-for-sale-near-goa'
+      path: '/apartments-for-sale-near-goa'
+      fullPath: '/apartments-for-sale-near-goa'
+      preLoaderRoute: typeof ApartmentsForSaleNearGoaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/auth': {
@@ -1664,11 +1713,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof JmsTheMajesticManesarGurgaonResidencesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/lavish-luxury-floor-gurgaon-dwarka-expressway': {
+      id: '/lavish-luxury-floor-gurgaon-dwarka-expressway'
+      path: '/lavish-luxury-floor-gurgaon-dwarka-expressway'
+      fullPath: '/lavish-luxury-floor-gurgaon-dwarka-expressway'
+      preLoaderRoute: typeof LavishLuxuryFloorGurgaonDwarkaExpresswayRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/luxury': {
       id: '/luxury'
       path: '/luxury'
       fullPath: '/luxury'
       preLoaderRoute: typeof LuxuryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/luxury-villas-for-sale-in-goa': {
+      id: '/luxury-villas-for-sale-in-goa'
+      path: '/luxury-villas-for-sale-in-goa'
+      fullPath: '/luxury-villas-for-sale-in-goa'
+      preLoaderRoute: typeof LuxuryVillasForSaleInGoaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/mandate-to-sell-property-in-gurgaon': {
@@ -2302,6 +2365,7 @@ const rootRouteChildren: RootRouteChildren = {
   AffordableFlatsForSaleInGurgaonRoute: AffordableFlatsForSaleInGurgaonRoute,
   ApartmentsForSaleDlfPhase1GurgaonRoute:
     ApartmentsForSaleDlfPhase1GurgaonRoute,
+  ApartmentsForSaleNearGoaRoute: ApartmentsForSaleNearGoaRoute,
   AuthRoute: AuthRoute,
   BestAreasGurgaonPropertyInvestmentRoute:
     BestAreasGurgaonPropertyInvestmentRoute,
@@ -2338,7 +2402,10 @@ const rootRouteChildren: RootRouteChildren = {
     IreoSkyon3BhkForSaleSector60GurgaonRoute,
   JmsTheMajesticManesarGurgaonResidencesRoute:
     JmsTheMajesticManesarGurgaonResidencesRoute,
+  LavishLuxuryFloorGurgaonDwarkaExpresswayRoute:
+    LavishLuxuryFloorGurgaonDwarkaExpresswayRoute,
   LuxuryRoute: LuxuryRoute,
+  LuxuryVillasForSaleInGoaRoute: LuxuryVillasForSaleInGoaRoute,
   MandateToSellPropertyInGurgaonRoute: MandateToSellPropertyInGurgaonRoute,
   NriRoute: NriRoute,
   NriPropertyBuyingGurgaonRoute: NriPropertyBuyingGurgaonRoute,

@@ -193,6 +193,7 @@ const STATIC_PATHS: StaticPath[] = [
   },
   { path: "/desperate-deals-gurgaon", priority: "0.8" },
   { path: "/desperate-deal-in-gurgaon-microtek-greenburg", priority: "0.8" },
+  { path: "/lavish-luxury-floor-gurgaon-dwarka-expressway", priority: "0.8", lastmod: "2026-12-10" },
   {
     path: "/best-areas-gurgaon-property-investment",
     priority: "0.95",
