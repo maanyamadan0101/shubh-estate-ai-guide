@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { CheckCircle2 } from "lucide-react";
+import { Link } from "@tanstack/react-router";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -20,6 +21,12 @@ type FormState = {
   property_type: string;
   configuration: string;
   area_sqft: string;
+  area_basis: string;
+  ownership_authority: string;
+  selling_timeline: string;
+  privacy_consent: boolean;
+  furnishing: string;
+  tenant_preferences: string;
   expected_price: string;
   occupancy: string;
   loan_outstanding: string;
@@ -41,6 +48,12 @@ const EMPTY: FormState = {
   property_type: "Apartment",
   configuration: "",
   area_sqft: "",
+  area_basis: "",
+  ownership_authority: "",
+  selling_timeline: "",
+  privacy_consent: false,
+  furnishing: "",
+  tenant_preferences: "",
   expected_price: "",
   occupancy: "",
   loan_outstanding: "",
@@ -95,7 +108,7 @@ export function OwnerServiceForm({ mode, compact = false }: { mode: OwnerService
 
   async function submit(event: React.FormEvent) {
     event.preventDefault();
-    if (!form.full_name.trim() || form.phone.trim().length < 8 || !form.project.trim()) {
+    if (!form.full_name.trim() || form.phone.trim().length < 8 || !form.project.trim() || !form.privacy_consent) {
       toast.error("Please add your name, phone number and property location/project.");
       return;
     }
@@ -120,6 +133,12 @@ export function OwnerServiceForm({ mode, compact = false }: { mode: OwnerService
           property_type: form.property_type,
           configuration: form.configuration,
           area_sqft: form.area_sqft,
+          area_basis: form.area_basis,
+          ownership_authority: form.ownership_authority,
+          selling_timeline: form.selling_timeline,
+          privacy_consent: form.privacy_consent,
+          furnishing: form.furnishing,
+          tenant_preferences: form.tenant_preferences,
           expected_price: form.expected_price,
           occupancy: form.occupancy,
           loan_outstanding: form.loan_outstanding,
@@ -251,6 +270,10 @@ export function OwnerServiceForm({ mode, compact = false }: { mode: OwnerService
           <input tabIndex={-1} autoComplete="off" value={form.website} onChange={(e) => set("website", e.target.value)} />
         </label>
       </div>
+      <label className="mt-5 flex items-start gap-2 text-xs leading-5 text-muted-foreground">
+        <input type="checkbox" checked={form.privacy_consent} onChange={(e) => set("privacy_consent", e.target.checked)} required className="mt-0.5 size-4 shrink-0" />
+        <span>I agree that Shubh Estate Brokers may use these details to respond to this property enquiry and coordinate the services requested. I have read the <Link to="/privacy-policy" className="font-medium text-gold underline">Privacy Policy</Link>.</span>
+      </label>
       <Button type="submit" variant="gold" className="mt-6 w-full sm:w-auto" disabled={sending}>
         {sending ? "Sending…" : copy.submit}
       </Button>
