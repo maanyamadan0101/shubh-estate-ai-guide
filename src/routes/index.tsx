@@ -26,7 +26,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { CONTACT, FAQS } from "@/data/site";
-import { trackContact } from "@/lib/analytics";
+import { trackContact, trackEvent } from "@/lib/analytics";
 import { vercelSrcSet } from "@/lib/image-optimization";
 import { listPublicProperties, type ListingRow } from "@/lib/properties.functions";
 import { SITE_ORIGIN } from "@/lib/seo";
@@ -229,10 +229,10 @@ function Home() {
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Button asChild variant="gold" size="xl">
-                <Link to="/flats-for-sale-in-gurgaon">Find Your Property</Link>
+                <Link to="/flats-for-sale-in-gurgaon" onClick={() => trackEvent("homepage_primary_cta", { cta_name: "find_your_property" })}>Find Your Property</Link>
               </Button>
               <Button asChild variant="goldOutline" size="xl">
-                <Link to="/sell-property-gurgaon">Get My Property Valuation</Link>
+                <Link to="/sell-property-gurgaon" onClick={() => trackEvent("homepage_primary_cta", { cta_name: "get_property_valuation" })}>Get My Property Valuation</Link>
               </Button>
               <Button asChild variant="outline" size="xl" className="border-white/25 bg-white/5 text-white hover:bg-white/10">
                 <a
