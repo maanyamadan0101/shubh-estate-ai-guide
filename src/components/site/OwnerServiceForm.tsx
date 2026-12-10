@@ -237,9 +237,31 @@ export function OwnerServiceForm({ mode, compact = false }: { mode: OwnerService
         <Field label="Configuration">
           <Input value={form.configuration} onChange={(e) => set("configuration", e.target.value)} placeholder="3 BHK + Servant" />
         </Field>
-        <Field label="Approximate area">
-          <Input value={form.area_sqft} onChange={(e) => set("area_sqft", e.target.value)} placeholder="sq.ft. / sq.yd." />
+        <Field label="Area (sq. ft.)">
+          <Input value={form.area_sqft} onChange={(e) => set("area_sqft", e.target.value)} placeholder="Enter the stated area" />
         </Field>
+        <Field label="Area basis">
+          <select value={form.area_basis} onChange={(e) => set("area_basis", e.target.value)} className="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
+            <option value="">Select area basis</option>
+            <option>Carpet area</option><option>Built-up area</option><option>Super built-up area</option><option>Super area</option><option>Saleable area</option><option>Not sure — please confirm</option>
+          </select>
+        </Field>
+        <Field label="Ownership / authority">
+          <select value={form.ownership_authority} onChange={(e) => set("ownership_authority", e.target.value)} className="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
+            <option value="">Select authority</option><option>Sole owner</option><option>Joint owner</option><option>Authorised POA holder</option><option>Company / entity representative</option><option>Family representative — authority to be confirmed</option>
+          </select>
+        </Field>
+        <Field label={mode === "rent_out" ? "Availability timeline" : "Selling timeline"}>
+          <select value={form.selling_timeline} onChange={(e) => set("selling_timeline", e.target.value)} className="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
+            <option value="">Select timeline</option><option>Immediately / within 30 days</option><option>1–3 months</option><option>3–6 months</option><option>Flexible / exploring</option>
+          </select>
+        </Field>
+        {mode === "rent_out" ? (
+          <>
+            <Field label="Furnishing status"><Input value={form.furnishing} onChange={(e) => set("furnishing", e.target.value)} placeholder="Unfurnished / semi / fully furnished" /></Field>
+            <Field label="Tenant preferences"><Input value={form.tenant_preferences} onChange={(e) => set("tenant_preferences", e.target.value)} placeholder="If any, please describe" /></Field>
+          </>
+        ) : null}
         <Field label={copy.priceLabel}>
           <Input value={form.expected_price} onChange={(e) => set("expected_price", e.target.value)} placeholder={mode === "rent_out" ? "e.g. ₹75,000/month" : "e.g. ₹3.50 Cr"} />
         </Field>
