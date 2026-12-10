@@ -227,7 +227,12 @@ function SellerSubmitPage() {
             <div className="mt-5 grid gap-4 md:grid-cols-2">
               <Field label="Owner name *"><Input value={form.full_name} onChange={(e) => set("full_name", e.target.value)} required /></Field>
               <Field label="Phone / WhatsApp *"><Input value={form.phone} onChange={(e) => set("phone", e.target.value)} placeholder="+91 / country code" required /></Field>
-              <Field label="Email"><Input type="email" value={form.email} onChange={(e) => set("email", e.target.value)} /></Field>\n              <Field label="Ownership / authority">\n                <select value={form.ownership_authority} onChange={(e) => set("ownership_authority", e.target.value)} className="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">\n                  <option value="">Select authority</option><option>Sole owner</option><option>Joint owner</option><option>Authorised POA holder</option><option>Company / entity representative</option><option>Family representative — authority to be confirmed</option>\n                </select>\n              </Field>
+              <Field label="Email"><Input type="email" value={form.email} onChange={(e) => set("email", e.target.value)} /></Field>
+              <Field label="Ownership / authority">
+                <select value={form.ownership_authority} onChange={(e) => set("ownership_authority", e.target.value)} className="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
+                  <option value="">Select authority</option><option>Sole owner</option><option>Joint owner</option><option>Authorised POA holder</option><option>Company / entity representative</option><option>Family representative — authority to be confirmed</option>
+                </select>
+              </Field>
               <Field label="Country (for NRI / overseas seller)"><Input value={form.country} onChange={(e) => set("country", e.target.value)} placeholder="USA, Canada, UAE, UK…" /></Field>
             </div>
             <label className="mt-4 flex items-center gap-3 text-sm">
@@ -247,12 +252,22 @@ function SellerSubmitPage() {
                 </select>
               </Field>
               <Field label="Configuration"><Input value={form.configuration} onChange={(e) => set("configuration", e.target.value)} placeholder="3 BHK + Servant" /></Field>
-              <Field label="Area (sq. ft.)"><Input value={form.area_sqft} onChange={(e) => set("area_sqft", e.target.value)} inputMode="numeric" /></Field>\n              <Field label="Area basis">\n                <select value={form.area_basis} onChange={(e) => set("area_basis", e.target.value)} className="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">\n                  <option value="">Select area basis</option><option>Carpet area</option><option>Built-up area</option><option>Super built-up area</option><option>Super area</option><option>Saleable area</option><option>Not sure — please confirm</option>\n                </select>\n              </Field>
+              <Field label="Area (sq. ft.)"><Input value={form.area_sqft} onChange={(e) => set("area_sqft", e.target.value)} inputMode="numeric" /></Field>
+              <Field label="Area basis">
+                <select value={form.area_basis} onChange={(e) => set("area_basis", e.target.value)} className="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
+                  <option value="">Select area basis</option><option>Carpet area</option><option>Built-up area</option><option>Super built-up area</option><option>Super area</option><option>Saleable area</option><option>Not sure — please confirm</option>
+                </select>
+              </Field>
               <Field label="Floor"><Input value={form.floor} onChange={(e) => set("floor", e.target.value)} placeholder="6th of 12" /></Field>
               <Field label="Facing / view"><Input value={form.facing} onChange={(e) => set("facing", e.target.value)} placeholder="East / park facing" /></Field>
               <Field label="Expected price"><Input value={form.expected_price} onChange={(e) => set("expected_price", e.target.value)} placeholder="₹1.85 Cr / negotiable" /></Field>
               <Field label="Occupancy"><Input value={form.occupancy} onChange={(e) => set("occupancy", e.target.value)} placeholder="Vacant / self occupied / rented" /></Field>
-              <Field label="Selling timeline">\n                <select value={form.selling_timeline} onChange={(e) => set("selling_timeline", e.target.value)} className="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">\n                  <option value="">Select timeline</option><option>Immediately / within 30 days</option><option>1–3 months</option><option>3–6 months</option><option>Flexible / exploring</option>\n                </select>\n              </Field>\n              <Field label="Visit / possession availability" className="md:col-span-2"><Input value={form.availability} onChange={(e) => set("availability", e.target.value)} placeholder="Keys with owner / tenant / caretaker; preferred visit timing" /></Field>
+              <Field label="Selling timeline">
+                <select value={form.selling_timeline} onChange={(e) => set("selling_timeline", e.target.value)} className="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm">
+                  <option value="">Select timeline</option><option>Immediately / within 30 days</option><option>1–3 months</option><option>3–6 months</option><option>Flexible / exploring</option>
+                </select>
+              </Field>
+              <Field label="Visit / possession availability" className="md:col-span-2"><Input value={form.availability} onChange={(e) => set("availability", e.target.value)} placeholder="Keys with owner / tenant / caretaker; preferred visit timing" /></Field>
             </div>
             <Field label="Anything else buyers should know" className="mt-4">
               <Textarea value={form.notes} onChange={(e) => set("notes", e.target.value)} rows={4} placeholder="Parking, renovation, loan outstanding, urgency, special view, furnishings, etc." />
