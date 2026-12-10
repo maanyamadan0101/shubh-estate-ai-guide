@@ -91,7 +91,11 @@ function SubmissionCard({ submission }: { submission: SellerSubmission }) {
         <Detail label="Expected price" value={p.expected_price} />
         <Detail label="Floor / facing" value={[p.floor, p.facing].filter(Boolean).join(" · ")} />
         <Detail label="Occupancy" value={p.occupancy} />
-        <Detail label="Visit availability" value={p.availability} />\n        <Detail label="Ownership / authority" value={submission.seller.ownership_authority} />\n        <Detail label="Selling / rent timeline" value={p.selling_timeline} />\n        <Detail label="Furnishing" value={p.furnishing} />\n        <Detail label="Tenant preferences" value={p.tenant_preferences} />
+        <Detail label="Visit availability" value={p.availability} />
+        <Detail label="Ownership / authority" value={submission.seller.ownership_authority} />
+        <Detail label="Selling / rent timeline" value={p.selling_timeline} />
+        <Detail label="Furnishing" value={p.furnishing} />
+        <Detail label="Tenant preferences" value={p.tenant_preferences} />
       </div>
 
       {submission.notes ? (
