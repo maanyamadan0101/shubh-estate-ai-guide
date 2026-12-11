@@ -101,7 +101,8 @@ const PATH_REDIRECTS: Record<string, string> = {
   "/property-for-sale-in-gurgaon": "/flats-for-sale-in-gurgaon",
   "/properties": "/flats-for-sale-in-gurgaon",
   "/property-valuation-gurgaon": "/property-services-gurgaon",
-  "/home-loan": "/home-loans",
+  "/home-loan": "/homeloan",
+  "/home-loans": "/homeloan",
   "/property/dlf-the-primus-sector-82a-gurgaon":
     "/projects/dlf-the-primus-sector-82a-gurgaon-apartments",
   "/projects/dlf-the-skycourt-sector-86": "/dlf-skycourt-sector-86-gurgaon-apartments",
