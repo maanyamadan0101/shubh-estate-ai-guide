@@ -102,7 +102,8 @@ for (const [from, to] of [
     "https://www.shubhestatebroker.in/property/indiabulls-enigma-inventory-1",
     "https://shubhestatebroker.in/dwarka-expressway-flats-for-sale-gurgaon#indiabulls-enigma",
   ],
-  ["https://preview.vercel.app/home-loan/", "https://preview.vercel.app/home-loans"],
+  ["https://preview.vercel.app/home-loan/", "https://preview.vercel.app/homeloan"],
+  ["https://preview.vercel.app/home-loans", "https://preview.vercel.app/homeloan"],
   ["http://shubhestatebroker.in/", "https://shubhestatebroker.in/"],
 ]) {
   const response = canonicalRedirect(new Request(from));
@@ -125,7 +126,8 @@ assert.equal(
   ),
   null,
 );
-assert.equal(internalHref("https://www.shubhestatebroker.in/home-loan/"), "/home-loans");
+assert.equal(internalHref("https://www.shubhestatebroker.in/home-loan/"), "/homeloan");
+assert.equal(internalHref("/home-loans"), "/homeloan");
 assert.equal(
   internalHref(
     "https://shubhestatebroker.in/projects/emaar-urban-oasis-sector-62-gurgaon-apartments?utm_source=chatgpt.com",
@@ -197,6 +199,8 @@ for (const loc of locations) {
   assert.equal(canonicalRedirect(new Request(loc)), null);
 }
 assert.ok(locations.includes("https://shubhestatebroker.in/locations/southern-peripheral-road"));
+assert.ok(locations.includes("https://shubhestatebroker.in/homeloan"));
+assert.ok(!locations.includes("https://shubhestatebroker.in/home-loans"));
 assert.ok(locations.includes("https://shubhestatebroker.in/flats-for-rent-in-gurgaon"));
 assert.ok(locations.includes("https://shubhestatebroker.in/property/example"));
 assert.ok(!xml.includes("indiabulls-enigma-inventory-1"));
