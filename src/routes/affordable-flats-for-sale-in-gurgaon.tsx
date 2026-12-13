@@ -135,6 +135,71 @@ function AffordableFlatsPage() {
         </div>
       </section>
 
+      <section id="trusted-property-sites" className="scroll-mt-24 bg-secondary/30 py-12 sm:py-16">
+        <div className="container-page">
+          <div className="max-w-3xl">
+            <p className="text-xs font-semibold uppercase tracking-[.18em] text-gold">Buyer research desk</p>
+            <h2 className="mt-2 font-display text-3xl sm:text-4xl">Reliable websites to find and verify affordable property</h2>
+            <p className="mt-3 leading-7 text-muted-foreground">Use established property portals to discover and compare listings, but use government records to verify the project, promoter, approvals and agent. A listing portal's presence or verification badge is not a legal title check or a guarantee that a property is genuine.</p>
+          </div>
+          <div className="mt-7">
+            <h3 className="font-display text-xl">1. Official government verification websites</h3>
+            <div className="mt-4 grid gap-4 md:grid-cols-3">
+              <article className="rounded-xl border border-border bg-card p-5">
+                <p className="text-xs font-semibold uppercase tracking-wide text-gold">Primary verification</p>
+                <h4 className="mt-2 font-display text-lg">HARERA Gurugram</h4>
+                <p className="mt-2 text-sm leading-6 text-muted-foreground">Search registered projects, agents, complaints and public notices. Match the registration number, promoter, project address and approved details.</p>
+                <a className="mt-4 inline-flex items-center text-sm font-semibold text-gold hover:underline" href="https://hareraggm.gov.in/en/search-project.php" target="_blank" rel="noopener noreferrer">Search projects <ArrowRight className="ml-2 size-4" /></a>
+                <a className="mt-2 block text-xs text-muted-foreground hover:underline" href="https://www.hareraggm.gov.in/en/" target="_blank" rel="noopener noreferrer">Official HARERA Gurugram portal</a>
+              </article>
+              <article className="rounded-xl border border-border bg-card p-5">
+                <p className="text-xs font-semibold uppercase tracking-wide text-gold">Planning permissions</p>
+                <h4 className="mt-2 font-display text-lg">Town & Country Planning, Haryana</h4>
+                <p className="mt-2 text-sm leading-6 text-muted-foreground">Check applicable licence, layout and planning information. A DTCP licence and RERA registration are separate checks; verify both where applicable.</p>
+                <a className="mt-4 inline-flex items-center text-sm font-semibold text-gold hover:underline" href="https://tcpharyana.gov.in/" target="_blank" rel="noopener noreferrer">Visit DTCP Haryana <ArrowRight className="ml-2 size-4" /></a>
+              </article>
+              <article className="rounded-xl border border-border bg-card p-5">
+                <p className="text-xs font-semibold uppercase tracking-wide text-gold">Government plots & schemes</p>
+                <h4 className="mt-2 font-display text-lg">HSVP Haryana</h4>
+                <p className="mt-2 text-sm leading-6 text-muted-foreground">For HSVP urban-estate plots, housing schemes, allotment and official e-auction information, use the authority's own portal.</p>
+                <a className="mt-4 inline-flex items-center text-sm font-semibold text-gold hover:underline" href="https://www.hsvphry.org.in/" target="_blank" rel="noopener noreferrer">Visit HSVP <ArrowRight className="ml-2 size-4" /></a>
+              </article>
+            </div>
+          </div>
+          <div className="mt-9">
+            <h3 className="font-display text-xl">2. Established property-search portals</h3>
+            <p className="mt-2 text-sm leading-6 text-muted-foreground">Use these websites to discover asking prices, resale options and projects in Gurugram. Compare the same unit across portals and contact the advertiser to confirm whether it is an owner, broker or developer listing.</p>
+            <div className="mt-4 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+              {[
+                { name: "99acres", url: "https://www.99acres.com/", use: "Broad resale and new-project inventory; compare multiple advertiser listings." },
+                { name: "Magicbricks", url: "https://www.magicbricks.com/", use: "Search resale homes, owner and broker listings, locality information and price trends." },
+                { name: "Housing.com", url: "https://housing.com/in/buy/real-estate-gurgaon", use: "Gurugram sale listings with filters for affordable homes, BHK and locality." },
+                { name: "NoBroker", url: "https://www.nobroker.in/", use: "Explore owner-direct options where available; check current coverage and listing terms." },
+              ].map((site) => <article key={site.name} className="rounded-xl border border-border bg-card p-5">
+                <h4 className="font-display text-lg">{site.name}</h4>
+                <p className="mt-2 text-sm leading-6 text-muted-foreground">{site.use}</p>
+                <a className="mt-4 inline-flex items-center text-sm font-semibold text-gold hover:underline" href={site.url} target="_blank" rel="noopener noreferrer">Open website <ArrowRight className="ml-2 size-4" /></a>
+              </article>)}
+            </div>
+          </div>
+          <div className="mt-8 rounded-xl border border-gold/30 bg-card p-5 sm:p-6">
+            <h3 className="font-display text-xl">Our 7-point buyer verification rule</h3>
+            <div className="mt-4 grid gap-3 text-sm sm:grid-cols-2">
+              {[
+                "Verify project registration and promoter details on HARERA.",
+                "Check DTCP licence and sanctioned layout where applicable.",
+                "Match tower, unit number, floor and area with original documents.",
+                "Review title chain, encumbrances, seller identity and authority to sell.",
+                "Check occupation/completion certificate for ready-to-move property.",
+                "Obtain written dues, transfer charges and complete cost sheet.",
+                "Have an independent property lawyer and lender complete their checks before paying a token.",
+              ].map((item) => <p key={item} className="flex gap-2 leading-6"><CheckCircle2 className="mt-1 size-4 shrink-0 text-gold" />{item}</p>)}
+            </div>
+            <p className="mt-4 text-xs leading-5 text-muted-foreground">Important: RERA registration is not a title certificate, and an online listing is not proof of ownership, approval, physical condition, price or availability. Verify the specific property independently before payment or signing.</p>
+          </div>
+        </div>
+      </section>
+
       <section className="container-page py-12 sm:py-16">
         <div className="grid gap-8 lg:grid-cols-3">
           <article className="rounded-2xl border border-border p-6"><MapPin className="size-6 text-gold" /><h3 className="mt-4 font-display text-xl">Location-first shortlisting</h3><p className="mt-2 text-sm leading-6 text-muted-foreground">Compare selected options around Dwarka Expressway, New Gurgaon, western Gurugram and Sohna based on commute, family needs and unit-level availability.</p></article>
