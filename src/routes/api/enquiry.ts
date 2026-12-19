@@ -1,5 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { notifyOwner } from "@lovable.dev/email-js";
 import { z } from "zod";
+import { isPublicSlug } from "@/lib/public-slug";
 import { sendEnquiryNotification } from "@/lib/enquiry-email.server";
 import { sendEvolutionGoEnquiryNotification } from "@/lib/evolution-go-enquiry.server";
 
@@ -11,7 +13,7 @@ const enquirySchema = z.object({
   message: z.string().trim().max(2500).default(""),
   interest: z.string().trim().max(200).default("Property enquiry"),
   source: z.enum(["contact_page", "property_enquiry", "general_enquiry"]).default("general_enquiry"),
-  property_id: z.string().trim().max(100).nullable().optional(),
+  property_id: z.string().trim().max(240).refine((value) => isPublicSlug(value), "Invalid property reference").nullable().optional(),
   lead_category: z.string().trim().max(50).default("general"),
   current_page: z.string().trim().max(240).default(""),
   landing_page: z.string().trim().max(240).default(""),
@@ -61,19 +63,43 @@ export const Route = createFileRoute("/api/enquiry")({
           const input = parsed.data;
 
           // Honeypot: accept bot submissions quietly without storing or emailing them.
-          if (input.website.trim()) return json({ ok: true, id: "received" });
+          if (input.website.trim()) return json({ ok: true });
 
           const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
+          let matchedProperty: { id: string; title: string; slug: string } | null = null;
+          if (input.property_id) {
+            const { data, error } = await supabaseAdmin
+              .from("properties")
+              .select("id,title,slug")
+              .eq("slug", input.property_id)
+              .eq("is_published", true)
+              .maybeSingle();
+            if (error) throw new Error(`Could not match property enquiry: ${error.message}`);
+            matchedProperty = data;
+          }
+
+          const propertyReference = input.property_id
+            ? matchedProperty
+              ? `Property: ${matchedProperty.title} (${matchedProperty.slug})`
+              : `Public property reference: ${input.property_id}`
+            : "";
+          const storedMessage = [
+            input.message,
+            propertyReference,
+            attributionReference(input),
+            `Privacy consent accepted at ${new Date().toISOString()} (privacy-policy version 2026-09-15).`,
+          ].filter(Boolean).join("\n").slice(0, 6000) || null;
+
           const { data: enquiry, error } = await supabaseAdmin
             .from("enquiries")
             .insert({
-              property_id: input.property_id || null,
+              property_id: matchedProperty?.id ?? null,
               full_name: input.full_name,
               phone: input.phone,
               email: input.email || null,
-              message: [input.message, `Privacy consent accepted at ${new Date().toISOString()} (privacy-policy version 2026-09-15).`].filter(Boolean).join("\n").slice(0, 2500) || null,
+              message: storedMessage,
               interest: input.interest || null,
-              source: input.source,
+              source: input.property_id ? "property_enquiry" : input.source,
             })
             .select("id")
             .single();
@@ -112,7 +138,7 @@ export const Route = createFileRoute("/api/enquiry")({
         } catch (error) {
           console.error("[Enquiry API]", error);
           return json(
-            { error: error instanceof Error ? error.message : "Could not submit your enquiry." },
+            { error: "Could not submit your enquiry. Please try again or call Shubh Estate Brokers." },
             500,
           );
         }

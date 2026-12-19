@@ -21,7 +21,19 @@ const schema = z.object({
   possession_preference: z.string().trim().max(80),
   financing_status: z.string().trim().max(80),
   country: z.string().trim().max(80),
+  property_type: z.string().trim().max(60),
+  configuration: z.string().trim().max(80),
+  website: z.string().max(200),
   privacy_consent: z.literal(true),
+});
+
+const buyerSchema = schema.extend({
+  property_type: z.string().trim().min(1, "Please choose a property type"),
+  configuration: z.string().trim().min(1, "Please choose a BHK / configuration"),
+  preferred_area: z.string().trim().min(2, "Please enter your preferred sectors or locations").max(150),
+  budget: z.string().trim().min(1, "Please choose your buying budget"),
+  purchase_timeline: z.string().trim().min(1, "Please choose your purchase timeline"),
+  financing_status: z.string().trim().min(1, "Please tell us whether you need home-loan assistance"),
 });
 
 function leadCategory(interest: string, propertyId?: string) {
@@ -49,6 +61,8 @@ export function EnquiryForm({
   compact = false,
   quick = false,
   includeRequirements = false,
+  buyerRequirement = false,
+  sourcePage,
   submitLabel,
 }: {
   propertyId?: string;
@@ -56,6 +70,8 @@ export function EnquiryForm({
   compact?: boolean;
   quick?: boolean;
   includeRequirements?: boolean;
+  buyerRequirement?: boolean;
+  sourcePage?: string;
   submitLabel?: string;
 }) {
   const [form, setForm] = useState({
@@ -71,10 +87,14 @@ export function EnquiryForm({
     possession_preference: "",
     financing_status: "",
     country: "",
+    property_type: "",
+    configuration: "",
+    website: "",
     privacy_consent: false,
   });
   const [sending, setSending] = useState(false);
   const [done, setDone] = useState(false);
+  const [errorMessage, setErrorMessage] = useState("");
 
   useEffect(() => {
     initLeadAttribution();
@@ -82,17 +102,20 @@ export function EnquiryForm({
 
   async function submit(e: React.FormEvent) {
     e.preventDefault();
-    const parsed = schema.safeParse(form);
+    const parsed = (buyerRequirement ? buyerSchema : schema).safeParse(form);
     if (!parsed.success) {
-      toast.error(parsed.error.issues[0]?.message ?? "Please check the form");
+      const message = parsed.error.issues[0]?.message ?? "Please check the form";
+      setErrorMessage(message);
+      toast.error(message);
       return;
     }
 
+    setErrorMessage("");
     setSending(true);
     try {
       const attribution = getLeadAttribution();
       const category = leadCategory(interest, propertyId);
-      const currentPage = typeof window !== "undefined" ? window.location.pathname : "";
+      const currentPage = sourcePage ?? (typeof window !== "undefined" ? window.location.pathname : "");
       const requirementSummary = [
         parsed.data.preferred_area
           ? `Preferred project / area: ${parsed.data.preferred_area}`
@@ -104,6 +127,8 @@ export function EnquiryForm({
         parsed.data.possession_preference ? `Possession preference: ${parsed.data.possession_preference}` : null,
         parsed.data.financing_status ? `Financing status: ${parsed.data.financing_status}` : null,
         parsed.data.country ? `Current country: ${parsed.data.country}` : null,
+        parsed.data.property_type ? `Property type: ${parsed.data.property_type}` : null,
+        parsed.data.configuration ? `BHK / configuration: ${parsed.data.configuration}` : null,
         parsed.data.message ? `Notes: ${parsed.data.message}` : null,
       ]
         .filter(Boolean)
@@ -123,6 +148,7 @@ export function EnquiryForm({
           source: propertyId ? "property_enquiry" : "general_enquiry",
           lead_category: category,
           current_page: currentPage,
+          website: parsed.data.website,
           ...attribution,
         }),
       });
@@ -150,11 +176,11 @@ export function EnquiryForm({
       setDone(true);
       toast.success("Thank you — an advisor will contact you shortly.");
     } catch (error) {
-      toast.error(
-        error instanceof Error
-          ? error.message
-          : "Could not send your enquiry. Please call us instead.",
-      );
+      const message = error instanceof Error
+        ? error.message
+        : "Could not send your enquiry. Please call us instead.";
+      setErrorMessage(message);
+      toast.error(message);
     } finally {
       setSending(false);
     }
@@ -162,7 +188,7 @@ export function EnquiryForm({
 
   if (done) {
     return (
-      <div className="rounded-xl border border-border bg-card p-6 text-sm">
+      <div className="rounded-xl border border-border bg-card p-6 text-sm" role="status" aria-live="polite">
         <p className="font-display text-xl">Enquiry received</p>
         <p className="mt-2 text-muted-foreground">
           An advisor will contact you shortly to discuss your requirement.
@@ -172,7 +198,18 @@ export function EnquiryForm({
   }
 
   return (
-    <form onSubmit={submit} className="space-y-3">
+    <form onSubmit={submit} className="relative space-y-3" noValidate>
+      <div className="absolute -left-[10000px] top-auto size-px overflow-hidden" aria-hidden="true">
+        <label>
+          Website
+          <input
+            value={form.website}
+            onChange={(e) => setForm({ ...form, website: e.target.value })}
+            tabIndex={-1}
+            autoComplete="off"
+          />
+        </label>
+      </div>
       <div className={compact ? "space-y-3" : "grid gap-3 sm:grid-cols-2"}>
         <Input
           value={form.full_name}
@@ -205,7 +242,102 @@ export function EnquiryForm({
             autoComplete="email"
             maxLength={255}
           />
-          {includeRequirements ? (
+          {buyerRequirement ? (
+            <div className="grid gap-3 sm:grid-cols-2">
+              <label className="text-xs font-medium text-foreground">
+                Property type
+                <select
+                  value={form.property_type}
+                  onChange={(e) => setForm({ ...form, property_type: e.target.value })}
+                  className="mt-1.5 h-10 w-full rounded-md border border-input bg-background px-3 text-sm"
+                  required
+                >
+                  <option value="">Select property type</option>
+                  <option>Apartment</option>
+                  <option>Builder floor</option>
+                  <option>Villa</option>
+                  <option>Plot</option>
+                  <option>Commercial / office</option>
+                </select>
+              </label>
+              <label className="text-xs font-medium text-foreground">
+                BHK / configuration
+                <select
+                  value={form.configuration}
+                  onChange={(e) => setForm({ ...form, configuration: e.target.value })}
+                  className="mt-1.5 h-10 w-full rounded-md border border-input bg-background px-3 text-sm"
+                  required
+                >
+                  <option value="">Select configuration</option>
+                  <option>1 BHK</option>
+                  <option>2 BHK</option>
+                  <option>3 BHK</option>
+                  <option>4 BHK</option>
+                  <option>5+ BHK</option>
+                  <option>Not sure / advise me</option>
+                </select>
+              </label>
+              <label className="text-xs font-medium text-foreground sm:col-span-2">
+                Preferred sectors / locations
+                <Input
+                  value={form.preferred_area}
+                  onChange={(e) => setForm({ ...form, preferred_area: e.target.value })}
+                  placeholder="For example: Sector 51, Golf Course Extension, Dwarka Expressway"
+                  className="mt-1.5"
+                  maxLength={150}
+                  required
+                />
+              </label>
+              <label className="text-xs font-medium text-foreground">
+                Buying budget
+                <select
+                  value={form.budget}
+                  onChange={(e) => setForm({ ...form, budget: e.target.value })}
+                  className="mt-1.5 h-10 w-full rounded-md border border-input bg-background px-3 text-sm"
+                  required
+                >
+                  <option value="">Select budget</option>
+                  <option>Under ₹1 Cr</option>
+                  <option>₹1–2 Cr</option>
+                  <option>₹2–3 Cr</option>
+                  <option>₹3–5 Cr</option>
+                  <option>₹5–10 Cr</option>
+                  <option>₹10 Cr+</option>
+                </select>
+              </label>
+              <label className="text-xs font-medium text-foreground">
+                Purchase timeline
+                <select
+                  value={form.purchase_timeline}
+                  onChange={(e) => setForm({ ...form, purchase_timeline: e.target.value })}
+                  className="mt-1.5 h-10 w-full rounded-md border border-input bg-background px-3 text-sm"
+                  required
+                >
+                  <option value="">Select timeline</option>
+                  <option>Immediately / within 30 days</option>
+                  <option>1–3 months</option>
+                  <option>3–6 months</option>
+                  <option>6–12 months</option>
+                  <option>Exploring</option>
+                </select>
+              </label>
+              <label className="text-xs font-medium text-foreground sm:col-span-2">
+                Do you need home-loan assistance?
+                <select
+                  value={form.financing_status}
+                  onChange={(e) => setForm({ ...form, financing_status: e.target.value })}
+                  className="mt-1.5 h-10 w-full rounded-md border border-input bg-background px-3 text-sm"
+                  required
+                >
+                  <option value="">Select one</option>
+                  <option>Yes</option>
+                  <option>No</option>
+                  <option>Unsure</option>
+                </select>
+              </label>
+            </div>
+          ) : null}
+          {includeRequirements && !buyerRequirement ? (
             <>
               <Input
                 value={form.preferred_area}
@@ -306,6 +438,11 @@ export function EnquiryForm({
           <Link to="/privacy-policy" className="font-medium text-gold underline">Privacy Policy</Link>.
         </span>
       </label>
+      {errorMessage ? (
+        <p className="rounded-md border border-destructive/30 bg-destructive/5 px-3 py-2 text-sm text-destructive" role="alert">
+          {errorMessage}
+        </p>
+      ) : null}
       <Button type="submit" variant="gold" className="w-full" disabled={sending}>
         {sending ? "Sending…" : (submitLabel ?? ctaLabel(interest, propertyId))}
       </Button>

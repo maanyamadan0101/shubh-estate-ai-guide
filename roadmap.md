@@ -1,7 +1,8 @@
 # Roadmap
 
-- [x] Simple admin property management (add, edit, draft, publish, unpublish)
-- [ ] Business + listing structured data (RealEstateAgent on homepage, Apartment/SingleFamilyResidence on property pages)
-- [ ] Professional default image when a property has no photos
-- [ ] Floating WhatsApp chat button (+91 99110 50561, pre-filled message)
-- [ ] Local Gurugram search titles, descriptions and headings on key pages
+- [ ] Add a homepage buyer-requirement form using the existing enquiry inbox
+- [ ] Route property-card enquiries with an internal property reference
+- [ ] Restrict public property responses to safe fields and remove internal identifiers
+- [ ] Verify both enquiry types, mobile validation, privacy, metadata and redirects
+- [ ] Publish after checks pass and confirm the production result
+- [ ] Inventory workbook comparison waits for Gurgaon_Property_Inventory_Consolidated.xlsx; no rows will be imported without it

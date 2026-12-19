@@ -1,3 +1,4 @@
+import { Link } from "@tanstack/react-router";
 import { internalHref } from "@/lib/url-routing";
 import {
   BedDouble,
@@ -10,6 +11,7 @@ import {
   MessageCircle,
 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
 import { verifiedProjectIntelligenceFor } from "@/data/project-intelligence";
 import { CONTACT } from "@/data/site";
 import { trackContact, trackEvent } from "@/lib/analytics";
@@ -248,6 +250,19 @@ export function ListingCard({
             Listing updated {availabilityDate}; current availability confirmed on enquiry
           </p>
         ) : null}
+        <Button asChild variant="goldOutline" className="w-full">
+          <Link
+            to="/contact"
+            search={{
+              property: property.slug,
+              interest: `Property enquiry — ${property.title}`.slice(0, 200),
+              from: propertyHref,
+            }}
+            onClick={() => trackEvent("property_enquiry_click", { property_slug: property.slug, page_path: propertyHref })}
+          >
+            Enquire About This Property
+          </Link>
+        </Button>
         {showContactActions ? (
           <div className="grid grid-cols-2 gap-2 border-t border-border pt-4">
             <a

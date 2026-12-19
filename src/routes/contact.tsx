@@ -1,12 +1,32 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ExternalLink, Mail, MapPin, Phone } from "lucide-react";
+import { EnquiryForm } from "@/components/site/EnquiryForm";
 import { PageHero } from "@/components/site/SectionHead";
 import { Button } from "@/components/ui/button";
 import { CONTACT } from "@/data/site";
 import { trackContact, trackEvent } from "@/lib/analytics";
+import { isPublicSlug } from "@/lib/public-slug";
 import { SITE_ORIGIN } from "@/lib/seo";
 
+function safeSourcePage(value: unknown) {
+  return typeof value === "string" && value.startsWith("/") && !value.startsWith("//")
+    ? value.slice(0, 240)
+    : undefined;
+}
+
 export const Route = createFileRoute("/contact")({
+  validateSearch: (search): { property?: string; interest?: string; from?: string } => {
+    const property = typeof search["property"] === "string" && isPublicSlug(search["property"])
+      ? search["property"]
+      : undefined;
+    const interest = typeof search["interest"] === "string" ? search["interest"].slice(0, 200) : undefined;
+    const from = safeSourcePage(search["from"]);
+    return {
+      ...(property ? { property } : {}),
+      ...(interest ? { interest } : {}),
+      ...(from ? { from } : {}),
+    };
+  },
   head: () => {
     const canonical = `${SITE_ORIGIN}/contact`;
     const title = "Locate Shubh Estate Brokers | Sector 51 Gurgaon";
@@ -42,6 +62,7 @@ export const Route = createFileRoute("/contact")({
 });
 
 function Contact() {
+  const { property, interest, from } = Route.useSearch();
   const whatsappMessage = encodeURIComponent(
     "Hi Shubh Estate Brokers, I would like to discuss a Gurgaon property requirement.",
   );
@@ -54,7 +75,26 @@ function Contact() {
         body="Find our office address, contact details and map directions below. You can also call or WhatsApp our team for property enquiries and site visits."
       />
 
-      <section className="container-page grid gap-8 py-16 lg:grid-cols-[0.9fr_1.1fr] lg:items-stretch">
+      <section className="container-page py-12" aria-labelledby="contact-enquiry-title">
+        <div className="mx-auto max-w-3xl rounded-2xl border border-border bg-card p-6 md:p-8">
+          <h2 id="contact-enquiry-title" className="font-display text-2xl md:text-3xl">
+            {property ? "Enquire About This Property" : "Request a Call Back"}
+          </h2>
+          <p className="mt-2 text-sm leading-6 text-muted-foreground">
+            Share your contact details and an advisor will respond to your {property ? "property enquiry" : "Gurgaon property requirement"}.
+          </p>
+          <div className="mt-6">
+            <EnquiryForm
+              {...(property ? { propertyId: property } : {})}
+              {...(from ? { sourcePage: from } : {})}
+              interest={interest ?? (property ? "Property enquiry" : "Contact page callback")}
+              submitLabel={property ? "Enquire About This Property" : "Request a Call Back"}
+            />
+          </div>
+        </div>
+      </section>
+
+      <section className="container-page grid gap-8 pb-16 lg:grid-cols-[0.9fr_1.1fr] lg:items-stretch">
         <div className="rounded-2xl surface-navy p-8 md:p-10">
           <p className="eyebrow">Office Address</p>
           <h2 className="mt-3 font-display text-3xl text-navy-foreground">Shubh Estate Brokers</h2>

@@ -15,6 +15,7 @@ import {
   TrendingUp,
 } from "lucide-react";
 import heroImage from "@/assets/hero-gurugram.jpg";
+import { EnquiryForm } from "@/components/site/EnquiryForm";
 import { FeaturedProjectShowcase } from "@/components/site/FeaturedProjectShowcase";
 import { HomeActionPanel } from "@/components/site/HomeActionPanel";
 import { ListingCard } from "@/components/site/ListingCard";
@@ -229,7 +230,7 @@ function Home() {
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Button asChild variant="gold" size="xl">
-                <Link to="/flats-for-sale-in-gurgaon" onClick={() => trackEvent("homepage_primary_cta", { cta_name: "find_your_property" })}>Find Your Property</Link>
+                <a href="#buyer-requirement" onClick={() => trackEvent("homepage_primary_cta", { cta_name: "find_me_a_property" })}>Find Me a Property in Gurgaon</a>
               </Button>
               <Button asChild variant="goldOutline" size="xl">
                 <Link to="/sell-property-gurgaon" onClick={() => trackEvent("homepage_primary_cta", { cta_name: "get_property_valuation" })}>Get My Property Valuation</Link>
@@ -271,6 +272,31 @@ function Home() {
       </section>
 
       <HomeActionPanel />
+
+      <section id="buyer-requirement" className="scroll-mt-24 border-y border-gold/20 bg-secondary/50 py-16 md:py-20" aria-labelledby="buyer-requirement-title">
+        <div className="container-page grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
+          <div className="lg:sticky lg:top-28">
+            <p className="eyebrow">A shortlist built around your requirement</p>
+            <h2 id="buyer-requirement-title" className="mt-4 font-display text-3xl leading-tight md:text-4xl">
+              Find Me a Property in Gurgaon
+            </h2>
+            <p className="mt-4 max-w-xl text-sm leading-7 text-muted-foreground md:text-base">
+              Tell us what you want to buy, your budget and preferred sectors. Shubh Estate Brokers will review suitable options with you and coordinate the next steps.
+            </p>
+            <ul className="mt-6 space-y-3 text-sm text-muted-foreground">
+              <li className="flex gap-2"><ShieldCheck className="mt-0.5 size-4 shrink-0 text-gold" aria-hidden="true" />Your details go only to the Shubh Estate Brokers enquiry team.</li>
+              <li className="flex gap-2"><ShieldCheck className="mt-0.5 size-4 shrink-0 text-gold" aria-hidden="true" />Home-loan assistance is optional and subject to lender approval.</li>
+            </ul>
+          </div>
+          <div className="rounded-2xl border border-border bg-card p-5 shadow-[var(--shadow-elegant)] sm:p-7">
+            <EnquiryForm
+              buyerRequirement
+              interest="Homepage buyer requirement"
+              submitLabel="Send My Property Requirement"
+            />
+          </div>
+        </div>
+      </section>
 
       <section className="container-page py-16 md:py-20">
         <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">

@@ -74,6 +74,7 @@ import { Route as TermInsuranceVsHomeLoanInsuranceRouteImport } from './routes/t
 import { Route as ToninoLamborghiniResidencesSector71GurgaonRouteImport } from './routes/tonino-lamborghini-residences-sector-71-gurgaon'
 import { Route as UnderConstructionProjectsGurgaonRouteImport } from './routes/under-construction-projects-gurgaon'
 import { Route as WhatsappRouteImport } from './routes/whatsapp'
+import { Route as YashikaGreenSquareSector99aGurgaon3BhkRouteImport } from './routes/yashika-green-square-sector-99a-gurgaon-3-bhk'
 import { Route as ApiEnquiryRouteImport } from './routes/api/enquiry'
 import { Route as ApiSellerSubmissionRouteImport } from './routes/api/seller-submission'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
@@ -477,6 +478,12 @@ const WhatsappRoute = WhatsappRouteImport.update({
   path: '/whatsapp',
   getParentRoute: () => rootRouteImport,
 } as any)
+const YashikaGreenSquareSector99aGurgaon3BhkRoute =
+  YashikaGreenSquareSector99aGurgaon3BhkRouteImport.update({
+    id: '/yashika-green-square-sector-99a-gurgaon-3-bhk',
+    path: '/yashika-green-square-sector-99a-gurgaon-3-bhk',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ApiEnquiryRoute = ApiEnquiryRouteImport.update({
   id: '/api/enquiry',
   path: '/api/enquiry',
@@ -798,6 +805,7 @@ export interface FileRoutesByFullPath {
   '/tonino-lamborghini-residences-sector-71-gurgaon': typeof ToninoLamborghiniResidencesSector71GurgaonRoute
   '/under-construction-projects-gurgaon': typeof UnderConstructionProjectsGurgaonRoute
   '/whatsapp': typeof WhatsappRoute
+  '/yashika-green-square-sector-99a-gurgaon-3-bhk': typeof YashikaGreenSquareSector99aGurgaon3BhkRoute
   '/api/enquiry': typeof ApiEnquiryRoute
   '/api/seller-submission': typeof ApiSellerSubmissionRoute
   '/blog/best-sectors-to-buy-property-in-gurgaon': typeof BlogBestSectorsToBuyPropertyInGurgaonRoute
@@ -908,6 +916,7 @@ export interface FileRoutesByTo {
   '/tonino-lamborghini-residences-sector-71-gurgaon': typeof ToninoLamborghiniResidencesSector71GurgaonRoute
   '/under-construction-projects-gurgaon': typeof UnderConstructionProjectsGurgaonRoute
   '/whatsapp': typeof WhatsappRoute
+  '/yashika-green-square-sector-99a-gurgaon-3-bhk': typeof YashikaGreenSquareSector99aGurgaon3BhkRoute
   '/api/enquiry': typeof ApiEnquiryRoute
   '/api/seller-submission': typeof ApiSellerSubmissionRoute
   '/blog/best-sectors-to-buy-property-in-gurgaon': typeof BlogBestSectorsToBuyPropertyInGurgaonRoute
@@ -1021,6 +1030,7 @@ export interface FileRoutesById {
   '/tonino-lamborghini-residences-sector-71-gurgaon': typeof ToninoLamborghiniResidencesSector71GurgaonRoute
   '/under-construction-projects-gurgaon': typeof UnderConstructionProjectsGurgaonRoute
   '/whatsapp': typeof WhatsappRoute
+  '/yashika-green-square-sector-99a-gurgaon-3-bhk': typeof YashikaGreenSquareSector99aGurgaon3BhkRoute
   '/api/enquiry': typeof ApiEnquiryRoute
   '/api/seller-submission': typeof ApiSellerSubmissionRoute
   '/blog/best-sectors-to-buy-property-in-gurgaon': typeof BlogBestSectorsToBuyPropertyInGurgaonRoute
@@ -1134,6 +1144,7 @@ export interface FileRouteTypes {
     | '/tonino-lamborghini-residences-sector-71-gurgaon'
     | '/under-construction-projects-gurgaon'
     | '/whatsapp'
+    | '/yashika-green-square-sector-99a-gurgaon-3-bhk'
     | '/api/enquiry'
     | '/api/seller-submission'
     | '/blog/best-sectors-to-buy-property-in-gurgaon'
@@ -1244,6 +1255,7 @@ export interface FileRouteTypes {
     | '/tonino-lamborghini-residences-sector-71-gurgaon'
     | '/under-construction-projects-gurgaon'
     | '/whatsapp'
+    | '/yashika-green-square-sector-99a-gurgaon-3-bhk'
     | '/api/enquiry'
     | '/api/seller-submission'
     | '/blog/best-sectors-to-buy-property-in-gurgaon'
@@ -1356,6 +1368,7 @@ export interface FileRouteTypes {
     | '/tonino-lamborghini-residences-sector-71-gurgaon'
     | '/under-construction-projects-gurgaon'
     | '/whatsapp'
+    | '/yashika-green-square-sector-99a-gurgaon-3-bhk'
     | '/api/enquiry'
     | '/api/seller-submission'
     | '/blog/best-sectors-to-buy-property-in-gurgaon'
@@ -1469,6 +1482,7 @@ export interface RootRouteChildren {
   ToninoLamborghiniResidencesSector71GurgaonRoute: typeof ToninoLamborghiniResidencesSector71GurgaonRoute
   UnderConstructionProjectsGurgaonRoute: typeof UnderConstructionProjectsGurgaonRoute
   WhatsappRoute: typeof WhatsappRoute
+  YashikaGreenSquareSector99aGurgaon3BhkRoute: typeof YashikaGreenSquareSector99aGurgaon3BhkRoute
   ApiEnquiryRoute: typeof ApiEnquiryRoute
   ApiSellerSubmissionRoute: typeof ApiSellerSubmissionRoute
   BlogBestSectorsToBuyPropertyInGurgaonRoute: typeof BlogBestSectorsToBuyPropertyInGurgaonRoute
@@ -1942,6 +1956,13 @@ declare module '@tanstack/react-router' {
       path: '/whatsapp'
       fullPath: '/whatsapp'
       preLoaderRoute: typeof WhatsappRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/yashika-green-square-sector-99a-gurgaon-3-bhk': {
+      id: '/yashika-green-square-sector-99a-gurgaon-3-bhk'
+      path: '/yashika-green-square-sector-99a-gurgaon-3-bhk'
+      fullPath: '/yashika-green-square-sector-99a-gurgaon-3-bhk'
+      preLoaderRoute: typeof YashikaGreenSquareSector99aGurgaon3BhkRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/enquiry': {
@@ -2439,6 +2460,8 @@ const rootRouteChildren: RootRouteChildren = {
     ToninoLamborghiniResidencesSector71GurgaonRoute,
   UnderConstructionProjectsGurgaonRoute: UnderConstructionProjectsGurgaonRoute,
   WhatsappRoute: WhatsappRoute,
+  YashikaGreenSquareSector99aGurgaon3BhkRoute:
+    YashikaGreenSquareSector99aGurgaon3BhkRoute,
   ApiEnquiryRoute: ApiEnquiryRoute,
   ApiSellerSubmissionRoute: ApiSellerSubmissionRoute,
   BlogBestSectorsToBuyPropertyInGurgaonRoute:
